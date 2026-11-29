@@ -1,0 +1,802 @@
+﻿doc_id,source,label,title,title_norm,pred_method1,correct_method1,confidence_method1
+AL-culture-108-20180301,Alarabia,culture,رقم قياسي لمصري أنجز 43 ألف صفحة للعربية فمن هو؟,رقم قياسي لمصري انجز 43 الف صفحة للعربية فمن هو,middleEast,False,0.413
+AL-culture-165-20180314,Alarabia,culture,خبر مفاجئ.. انفصال جيجي حديد وزين مالك,خبر مفاجئ انفصال جيجي حديد وزين مالك,internationalNews,False,0.361
+AL-culture-205-20180330,Alarabia,culture,اعترافات مثيرة عن بيع الشعر الشعبي في مواقع التواصل!,اعترافات مثيرة عن بيع الشعر الشعبي في مواقع التواصل,technology,False,0.4164
+AL-culture-248-20180410,Alarabia,culture,"شاهد القذائف ""تنفجر"" بطريقة مختلفة تماماً في بيروت!",شاهد القذائف تنفجر بطريقة مختلفة تماما في بيروت,internationalNews,False,0.5582
+AL-culture-263-20180415,Alarabia,culture,"جبران خليل جبران ""يغادر"" لبنان ويصل الصين!",جبران خليل جبران يغادر لبنان ويصل الصين,internationalNews,False,0.2323
+AL-culture-272-20180503,Alarabia,culture,"مغامرات أطباء بمناطق مضطربة.. في ""حب بلا حدود""",مغامرات اطباء بمناطق مضطربة في حب بلا حدود,middleEast,False,0.5414
+AL-culture-388-20180520,Alarabia,culture,"الأزمات تتوالى في ""لعنة كارما"".. هيفا وهبي تهاجم المنتج",الازمات تتوالى في لعنة كارما هيفا وهبي تهاجم المنتج,sport,False,0.4551
+AL-culture-399-20180521,Alarabia,culture,حزب الله يشن حملة على المخرجة نادين لبكي,حزب الله يشن حملة على المخرجة نادين لبكي,internationalNews,False,0.5243
+AL-culture-426-20180529,Alarabia,culture,شاكيرا تلغي حفلاً فنياً في إسرائيل,شاكيرا تلغي حفلا فنيا في اسرائيل,internationalNews,False,0.501
+AL-culture-462-20180606,Alarabia,culture,أريانا غراندي تعاني من إضرابات نفسية عقب هجوم مانشستر,اريانا غراندي تعاني من اضرابات نفسية عقب هجوم مانشستر,internationalNews,False,0.4696
+AL-culture-50-20140130,Alarabia,culture,"إلى محمود درويش في مخيم اليرموك: ""ما نفع القصيدة؟""",الى محمود درويش في مخيم اليرموك ما نفع القصيدة,middleEast,False,0.8058
+AL-culture-501-20180617,Alarabia,culture,"كلمات مؤثرة في وداع ماهر عصام.. ""أبو قلب طيب""",كلمات مؤثرة في وداع ماهر عصام ابو قلب طيب,sport,False,0.368
+AL-culture-517-20180621,Alarabia,culture,"شاهد كيف مازحت أصالة جمهور الرياض..  ""طاير عقلي""",شاهد كيف مازحت اصالة جمهور الرياض طاير عقلي,internationalNews,False,0.4242
+AL-culture-520-20180622,Alarabia,culture,سترة ميلانيا تحمل رسالة أثارت عاصفة من الانتقادات,سترة ميلانيا تحمل رسالة اثارت عاصفة من الانتقادات,internationalNews,False,0.4394
+AL-culture-533-20180627,Alarabia,culture,اكتشاف قرية سكنها البشر منذ 8 آلاف سنة في الإمارات,اكتشاف قرية سكنها البشر منذ 8 الاف سنة في الامارات,technology,False,0.7064
+AL-culture-544-20180630,Alarabia,culture,زياد الرحباني ينهي قطيعة سنوات مع والدته فيروز,زياد الرحباني ينهي قطيعة سنوات مع والدته فيروز,sport,False,0.5465
+AL-culture-560-20180705,Alarabia,culture,فيديو لأصالة عن موازين.. مفاجأة جديدة ومقاطعة سنوات,فيديو لاصالة عن موازين مفاجاة جديدة ومقاطعة سنوات,technology,False,0.63
+AL-culture-575-20180710,Alarabia,culture,مبتكر شخصية سبايدر مان يتخلى عن الدعوى بمليار دولار,مبتكر شخصية سبايدر مان يتخلى عن الدعوى بمليار دولار,economy,False,0.4791
+AL-culture-586-20180714,Alarabia,culture,"شغف المونديال..""ثري لاينز"" تتصدر سباق أغنيات بريطانيا",شغف المونديال ثري لاينز تتصدر سباق اغنيات بريطانيا,sport,False,0.7637
+AL-culture-62-20121201,Alarabia,culture,أردوغان زعلان,اردوغان زعلان,internationalNews,False,0.9061
+AL-culture-68-20121013,Alarabia,culture,ألفريد نوبل الحب والديناميت وصحوة الضمير,الفريد نوبل الحب والديناميت وصحوة الضمير,internationalNews,False,0.3053
+AL-culture-70-20121011,Alarabia,culture,حسين يا حسين,حسين يا حسين,sport,False,0.8725
+AL-culture-78-20180221,Alarabia,culture,"""عملية انتحارية"" تلملم شظايا السينما بالعراق",عملية انتحارية تلملم شظايا السينما بالعراق,middleEast,False,0.5783
+AL-culture-95-20180226,Alarabia,culture,"لماذا يرفض حماقي الحصول على ""الملح"" من أي شخص؟",لماذا يرفض حماقي الحصول على الملح من اي شخص,technology,False,0.345
+AL-economy-1022-20180713,Alarabia,economy,"ترمب: خطة ماي لبريكست ""ستقتل"" أي اتفاق تجاري مع واشنطن",ترمب خطة ماي لبريكست ستقتل اي اتفاق تجاري مع واشنطن,internationalNews,False,0.8203
+AL-economy-1040-20180717,Alarabia,economy,"""استراتيجية إصلاح"" تهدف لتحقيق طفرة في ""النسيج"" المصري",استراتيجية اصلاح تهدف لتحقيق طفرة في النسيج المصري,middleEast,False,0.4422
+AL-economy-134-20180301,Alarabia,economy,ما هو رهاب الإخفاق.. وكيف يمكن التغلب عليه؟,ما هو رهاب الاخفاق وكيف يمكن التغلب عليه,technology,False,0.4605
+AL-economy-255-20180317,Alarabia,economy,فرنسا تطالب بخطة إصلاح مالية للاتحاد الأوروبي,فرنسا تطالب بخطة اصلاح مالية للاتحاد الاوروبي,internationalNews,False,0.8175
+AL-economy-268-20180319,Alarabia,economy,محمد بن سلمان يعد بالمساواة بالأجور بين الرجال والنساء,محمد بن سلمان يعد بالمساواة بالاجور بين الرجال والنساء,middleEast,False,0.7503
+AL-economy-271-20180319,Alarabia,economy,مفاجأة.. سكان الإمارات يستبدلون سياراتهم كل 3 سنوات,مفاجاة سكان الامارات يستبدلون سياراتهم كل 3 سنوات,technology,False,0.4035
+AL-economy-354-20180331,Alarabia,economy,بالتسلسل الزمني:هكذا بدأت المملكة توطين الإنفاق العسكري,بالتسلسل الزمني هكذا بدات المملكة توطين الانفاق العسكري,middleEast,False,0.3246
+AL-economy-372-20180404,Alarabia,economy,محمد بن سلمان يلتقي أقطاب الإعلام والترفيه الأميركية,محمد بن سلمان يلتقي اقطاب الاعلام والترفيه الاميركية,middleEast,False,0.8048
+AL-economy-514-20180506,Alarabia,economy,هل يحمل البرلمان اللبناني الجديد حلا لأزمة الكهرباء؟,هل يحمل البرلمان اللبناني الجديد حلا لازمة الكهرباء,internationalNews,False,0.632
+AL-economy-520-20180506,Alarabia,economy,لبنان.. الفساد المالي الملف الأصعب أمام الناخبين,لبنان الفساد المالي الملف الاصعب امام الناخبين,internationalNews,False,0.5854
+AL-economy-606-20180517,Alarabia,economy,ماليزيا تلغي ضريبة 6% على السلع وفاء لوعد مهاتير,ماليزيا تلغي ضريبة 6 بالمئة على السلع وفاء لوعد مهاتير,internationalNews,False,0.5496
+AL-economy-609-20180517,Alarabia,economy,"الأوروبي يطلق ""رصاصة"" التصدي لعقوبات أميركية على طهران",الاوروبي يطلق رصاصة التصدي لعقوبات اميركية على طهران,internationalNews,False,0.4567
+AL-economy-625-20180520,Alarabia,economy,هل يساعد هذا القانون شركات أوروبا على البقاء في إيران؟,هل يساعد هذا القانون شركات اوروبا على البقاء في ايران,internationalNews,False,0.72
+AL-economy-670-20180527,Alarabia,economy,البنوك تتنبأ.. فمن سيفوز بكأس العالم 2018؟,البنوك تتنبا فمن سيفوز بكاس العالم 2018,sport,False,0.8069
+AL-economy-717-20180601,Alarabia,economy,"ماكرون وميركل: رسوم أميركا ""غير قانونية"" ونخشى التصعيد",ماكرون وميركل رسوم اميركا غير قانونية ونخشى التصعيد,internationalNews,False,0.8918
+AL-economy-724-20180531,Alarabia,economy,محتالون يخترقون 90 ألف حساب مصرفي ويطلبون فدية غريبة,محتالون يخترقون 90 الف حساب مصرفي ويطلبون فدية غريبة,technology,False,0.3257
+AL-economy-73-20180221,Alarabia,economy,"غوغل لـ ""العربية"": تعليم الأجهزة يجعلها ذكية ومستقلة",غوغل العربية تعليم الاجهزة يجعلها ذكية ومستقلة,technology,False,0.9846
+AL-economy-755-20180606,Alarabia,economy,بوتين يدعو من فيينا إلى رفع العقوبات الأوروبية عن روسيا,بوتين يدعو من فيينا الى رفع العقوبات الاوروبية عن روسيا,internationalNews,False,0.965
+AL-economy-756-20180606,Alarabia,economy,تحقيق يكشف كيف سعى أوباما للالتفاف على عقوبات إيران,تحقيق يكشف كيف سعى اوباما للالتفاف على عقوبات ايران,internationalNews,False,0.6431
+AL-economy-76-20180221,Alarabia,economy,أميركا تتجه لإلغاء عقود بيع الطائرات لإيران,اميركا تتجه لالغاء عقود بيع الطائرات لايران,internationalNews,False,0.6812
+AL-economy-77-20180221,Alarabia,economy,هيئة الطيران تلغي عقد إدارة مطار جدة وتطرحه للمنافسة,هيئة الطيران تلغي عقد ادارة مطار جدة وتطرحه للمنافسة,middleEast,False,0.3284
+AL-economy-8-20180217,Alarabia,economy,"ميركل: اتفاق ""البريكست"" يجب أن يحقق توازنا منصفا",ميركل اتفاق البريكست يجب ان يحقق توازنا منصفا,internationalNews,False,0.5707
+AL-economy-837-20180615,Alarabia,economy,دولة فقدت نصف ناتجها المحلي وتتعهد بالازدهار.. ما هي؟,دولة فقدت نصف ناتجها المحلي وتتعهد بالازدهار ما هي,internationalNews,False,0.3195
+AL-economy-885-20180625,Alarabia,economy,"بالأرقام:نساء سعوديات قبل وبعد ""القيادة""..انفراج ومصاعب",بالارقام نساء سعوديات قبل وبعد القيادة انفراج ومصاعب,middleEast,False,0.3303
+AL-economy-909-20180626,Alarabia,economy,لبنان يطلق الإطار الاستراتيجي للتعليم والتدريب التقني,لبنان يطلق الاطار الاستراتيجي للتعليم والتدريب التقني,middleEast,False,0.4179
+AL-internationalNews-1018-20180506,Alarabia,internationalNews,تعرف على المرشحين من أهل الإعلام والفن بانتخابات لبنان,تعرف على المرشحين من اهل الاعلام والفن بانتخابات لبنان,middleEast,False,0.5289
+AL-internationalNews-1019-20180506,Alarabia,internationalNews,لبنان.. انتخابات تجدد البرلمان وتساهم بالتمديد الرئاسي,لبنان انتخابات تجدد البرلمان وتساهم بالتمديد الرئاسي,middleEast,False,0.9283
+AL-internationalNews-1023-20180506,Alarabia,internationalNews,لبنان.. مرشحة تتعرض للضرب من مناصري منافسيها,لبنان مرشحة تتعرض للضرب من مناصري منافسيها,middleEast,False,0.3933
+AL-internationalNews-1047-20180507,Alarabia,internationalNews,إسرائيل تهدد بقتل الأسد لو سمح لإيران بضربها من سوريا,اسرائيل تهدد بقتل الاسد لو سمح لايران بضربها من سوريا,middleEast,False,0.9961
+AL-internationalNews-1058-20180508,Alarabia,internationalNews,"انتخابات لبنان انتهت.. والجنس اللطيف ""خجول"" في البرلمان",انتخابات لبنان انتهت والجنس اللطيف خجول في البرلمان,middleEast,False,0.5883
+AL-internationalNews-1070-20180508,Alarabia,internationalNews,استطلاع رأي الشباب العربي: الإمارات البلد المفضل لدينا,استطلاع راي الشباب العربي الامارات البلد المفضل لدينا,middleEast,False,0.4297
+AL-internationalNews-1117-20180511,Alarabia,internationalNews,إسرائيل تطالب بطرد الإيرانيين من سوريا.. وطهران تتوعد,اسرائيل تطالب بطرد الايرانيين من سوريا وطهران تتوعد,middleEast,False,0.9946
+AL-internationalNews-1118-20180511,Alarabia,internationalNews,إصابة فلسطيني في احتجاجات على حدود غزة مع إسرائيل,اصابة فلسطيني في احتجاجات على حدود غزة مع اسرائيل,middleEast,False,0.9713
+AL-internationalNews-1139-20180512,Alarabia,internationalNews,"الإمارات.. احتراق 11 سيارة في مواقف ""أوت ليت مول""",الامارات احتراق 11 سيارة في مواقف اوت ليت مول,economy,False,0.3184
+AL-internationalNews-1178-20180515,Alarabia,internationalNews,الكرملين: قلقون جدا من مقتل عشرات الفلسطينيين,الكرملين قلقون جدا من مقتل عشرات الفلسطينيين,middleEast,False,0.5246
+AL-internationalNews-1198-20180516,Alarabia,internationalNews,الجيش اليمني يحرر مواقع جديدة في معقل الحوثيين,الجيش اليمني يحرر مواقع جديدة في معقل الحوثيين,middleEast,False,0.8557
+AL-internationalNews-1199-20180516,Alarabia,internationalNews,المعمري يكشف أسماء مختطفين سعوديين وأجانب لدى الحوثي,المعمري يكشف اسماء مختطفين سعوديين واجانب لدى الحوثي,middleEast,False,0.8834
+AL-internationalNews-1213-20180517,Alarabia,internationalNews,إنذار كاذب يطلق صفارات الإنذار في الجولان,انذار كاذب يطلق صفارات الانذار في الجولان,middleEast,False,0.4211
+AL-internationalNews-1216-20180518,Alarabia,internationalNews,صور مرعبة.. داعش يتوعد ميسي ورونالدو بالذبح,صور مرعبة داعش يتوعد ميسي ورونالدو بالذبح,sport,False,0.5766
+AL-internationalNews-1272-20180522,Alarabia,internationalNews,الجيش اليمني يسيطر على مواقع استراتيجية في باقم,الجيش اليمني يسيطر على مواقع استراتيجية في باقم,middleEast,False,0.5008
+AL-internationalNews-1287-20180523,Alarabia,internationalNews,الحوثي ينتقم من المدنيين ردا على هزائم الساحل الغربي,الحوثي ينتقم من المدنيين ردا على هزائم الساحل الغربي,middleEast,False,0.8686
+AL-internationalNews-1291-20180523,Alarabia,internationalNews,الجيش اليمني يحرر المجمع الحكومي في معقل الحوثيين,الجيش اليمني يحرر المجمع الحكومي في معقل الحوثيين,middleEast,False,0.7718
+AL-internationalNews-1299-20180524,Alarabia,internationalNews,الأمم المتحدة: سلاح حزب الله يعرض لبنان ومواطنيه للخطر,الامم المتحدة سلاح حزب الله يعرض لبنان ومواطنيه للخطر,middleEast,False,0.8301
+AL-internationalNews-1317-20180525,Alarabia,internationalNews,إعصار مكونو يبلغ الدرجة الثانية ويقترب من عُمان,اعصار مكونو يبلغ الدرجة الثانية ويقترب من عمان,middleEast,False,0.5345
+AL-internationalNews-1318-20180525,Alarabia,internationalNews,مع اقتراب إعصار مكونو.. عُمان تمدد إغلاق مطار صلالة,مع اقتراب اعصار مكونو عمان تمدد اغلاق مطار صلالة,middleEast,False,0.8566
+AL-internationalNews-1325-20180525,Alarabia,internationalNews,اليمن.. تحرير مفرق زبيد الاستراتيجي والمناطق المحيطة,اليمن تحرير مفرق زبيد الاستراتيجي والمناطق المحيطة,middleEast,False,0.7428
+AL-internationalNews-1335-20180526,Alarabia,internationalNews,"""القرصنة الروسية"".. إلى الواجهة من جديد",القرصنة الروسية الى الواجهة من جديد,sport,False,0.3591
+AL-internationalNews-1345-20180527,Alarabia,internationalNews,الجيش اليمني يحرر مواقع استراتيجية في حرض,الجيش اليمني يحرر مواقع استراتيجية في حرض,middleEast,False,0.6979
+AL-internationalNews-1369-20180529,Alarabia,internationalNews,السودان: مشاركة جيشنا في اليمن واجب والتزام أخلاقي,السودان مشاركة جيشنا في اليمن واجب والتزام اخلاقي,middleEast,False,0.7026
+AL-internationalNews-1370-20180529,Alarabia,internationalNews,الدفاع الروسية: لم نعترض مقاتلات إسرائيلية فوق لبنان,الدفاع الروسية لم نعترض مقاتلات اسرائيلية فوق لبنان,middleEast,False,0.8858
+AL-internationalNews-1371-20180529,Alarabia,internationalNews,هجوم صاروخي من غزة وإسرائيل تدعو السكان للملاجئ,هجوم صاروخي من غزة واسرائيل تدعو السكان للملاجئ,middleEast,False,0.7484
+AL-internationalNews-1378-20180530,Alarabia,internationalNews,الفصائل في غزة تقبل التهدئة بشرط التزام إسرائيل,الفصائل في غزة تقبل التهدئة بشرط التزام اسرائيل,middleEast,False,0.9047
+AL-internationalNews-1399-20180531,Alarabia,internationalNews,لقاء إسرائيلي ـ روسي.. ومباحثات لإخراج إيران من سوريا,لقاء اسرائيلي روسي ومباحثات لاخراج ايران من سوريا,middleEast,False,0.965
+AL-internationalNews-1429-20180602,Alarabia,internationalNews,صفارات الإنذار تدوي في قرى إسرائيلية قرب حدود غزة,صفارات الانذار تدوي في قرى اسرائيلية قرب حدود غزة,middleEast,False,0.9283
+AL-internationalNews-1453-20180603,Alarabia,internationalNews,اليمن.. ميليشيات الحوثي تعتقل المئات من أبناء الحديدة,اليمن ميليشيات الحوثي تعتقل المئات من ابناء الحديدة,middleEast,False,0.6398
+AL-internationalNews-148-20180221,Alarabia,internationalNews,لبنان.. اعتقال مسؤول مالي بداعش وآخر خطط لتفجير حافلة,لبنان اعتقال مسؤول مالي بداعش واخر خطط لتفجير حافلة,middleEast,False,0.6424
+AL-internationalNews-1493-20180606,Alarabia,internationalNews,الحريري: دعم الأمير محمد بن سلمان محوري لاستقرار لبنان,الحريري دعم الامير محمد بن سلمان محوري لاستقرار لبنان,middleEast,False,0.9602
+AL-internationalNews-1507-20180607,Alarabia,internationalNews,الأمن الأردني يعلن انتهاء الاحتجاجات في العاصمة,الامن الاردني يعلن انتهاء الاحتجاجات في العاصمة,middleEast,False,0.9659
+AL-internationalNews-1510-20180608,Alarabia,internationalNews,بينهم العراقي إياد علاوي.. لبنان ينشر أسماء 411 مجنسا,بينهم العراقي اياد علاوي لبنان ينشر اسماء 411 مجنسا,middleEast,False,0.8756
+AL-internationalNews-1545-20180610,Alarabia,internationalNews,البيان الختامي لمجموعة الـ7 يندد بالحماية التجارية,البيان الختامي لمجموعة 7 يندد بالحماية التجارية,economy,False,0.6072
+AL-internationalNews-1600-20180613,Alarabia,internationalNews,"الحديدة.. بن دغر يعد بالنصر وغريفيث يتحدث عن ""ترتيبات""",الحديدة بن دغر يعد بالنصر وغريفيث يتحدث عن ترتيبات,middleEast,False,0.5449
+AL-internationalNews-1609-20180614,Alarabia,internationalNews,الحديدة.. انتصارات نوعية والميليشيا تفقد السيطرة,الحديدة انتصارات نوعية والميليشيا تفقد السيطرة,middleEast,False,0.825
+AL-internationalNews-1621-20180614,Alarabia,internationalNews,أوروبا ترد على واشنطن وتوافق على فرض رسوم جمركية,اوروبا ترد على واشنطن وتوافق على فرض رسوم جمركية,economy,False,0.6886
+AL-internationalNews-1712-20180620,Alarabia,internationalNews,"يوروبول: رسالة ""داعش"" تغيرت إلى الدعوة للانتقام",يوروبول رسالة داعش تغيرت الى الدعوة للانتقام,middleEast,False,0.3876
+AL-internationalNews-1715-20180621,Alarabia,internationalNews,بالصور.. قتلى الحوثي في صعدة وتقدم كبير للجيش اليمني,بالصور قتلى الحوثي في صعدة وتقدم كبير للجيش اليمني,middleEast,False,0.5376
+AL-internationalNews-1716-20180621,Alarabia,internationalNews,بعد قتل الحوثي ابن ناشط يمني.. الأب يروي التفاصيل,بعد قتل الحوثي ابن ناشط يمني الاب يروي التفاصيل,middleEast,False,0.5847
+AL-internationalNews-1740-20180623,Alarabia,internationalNews,عملية تمشيط واسعة في الحديدة لمنع تسلل الحوثيين,عملية تمشيط واسعة في الحديدة لمنع تسلل الحوثيين,middleEast,False,0.9502
+AL-internationalNews-1756-20180624,Alarabia,internationalNews,"الحديدة.. أنباء عن انشقاقات عسكرية في صفوف ""الحوثي""",الحديدة انباء عن انشقاقات عسكرية في صفوف الحوثي,middleEast,False,0.8993
+AL-internationalNews-1785-20180626,Alarabia,internationalNews,هل صبت قطر  1.45 مليون دولار في جيب لوبيات صهيونية؟,هل صبت قطر 1.45 مليون دولار في جيب لوبيات صهيونية,economy,False,0.7112
+AL-internationalNews-1791-20180628,Alarabia,internationalNews,التحالف يلقي منشورات تحذيرية لسكان الحديدة,التحالف يلقي منشورات تحذيرية لسكان الحديدة,middleEast,False,0.8266
+AL-internationalNews-1796-20180628,Alarabia,internationalNews,الإمارات تطالب قطر أمام محكمة العدل بوقف دعم الإرهاب,الامارات تطالب قطر امام محكمة العدل بوقف دعم الارهاب,middleEast,False,0.9919
+AL-internationalNews-1801-20180629,Alarabia,internationalNews,سجن الحديدة ينتفض ضد ميليشيات الحوثي,سجن الحديدة ينتفض ضد ميليشيات الحوثي,middleEast,False,0.5807
+AL-internationalNews-1809-20180629,Alarabia,internationalNews,بعد صعودها..السويد ترفع الحظر الدبلوماسي على المونديال,بعد صعودها السويد ترفع الحظر الدبلوماسي على المونديال,sport,False,0.8023
+AL-internationalNews-1810-20180629,Alarabia,internationalNews,غزة.. مقتل فلسطينيين اثنين وجرح 300 بنيران إسرائيلية,غزة مقتل فلسطينيين اثنين وجرح 300 بنيران اسرائيلية,middleEast,False,0.6394
+AL-internationalNews-1820-20180709,Alarabia,internationalNews,فتح تستعد لإطلاق مبادرة بهدف إنهاء الانقسام الفلسطيني,فتح تستعد لاطلاق مبادرة بهدف انهاء الانقسام الفلسطيني,middleEast,False,0.5579
+AL-internationalNews-1877-20180710,Alarabia,internationalNews,الجيش يتقدم بصعدة وحجة والتحالف يكثف غاراته ضد الحوثي,الجيش يتقدم بصعدة وحجة والتحالف يكثف غاراته ضد الحوثي,middleEast,False,0.5775
+AL-internationalNews-1888-20180711,Alarabia,internationalNews,الصين: ما من منتصر في حرب تجارية,الصين ما من منتصر في حرب تجارية,economy,False,0.9977
+AL-internationalNews-1896-20180711,Alarabia,internationalNews,حجة.. ضبط 3 قوارب صيد مسلحة تابعة للحوثيين,حجة ضبط 3 قوارب صيد مسلحة تابعة للحوثيين,middleEast,False,0.9812
+AL-internationalNews-1903-20180712,Alarabia,internationalNews,محكمة إسرائيلية تخفف عقوبة إرهابي أحرق عائلة فلسطينية,محكمة اسرائيلية تخفف عقوبة ارهابي احرق عائلة فلسطينية,middleEast,False,0.957
+AL-internationalNews-1915-20180714,Alarabia,internationalNews,قصف إسرائيلي مكثف على غزة.. والفصائل ترد بالصواريخ,قصف اسرائيلي مكثف على غزة والفصائل ترد بالصواريخ,middleEast,False,0.9072
+AL-internationalNews-1926-20180713,Alarabia,internationalNews,صاروخ إسرائيلي يستهدف طائرة مسيرة قرب الجولان,صاروخ اسرائيلي يستهدف طائرة مسيرة قرب الجولان,middleEast,False,0.9448
+AL-internationalNews-1932-20180713,Alarabia,internationalNews,"الإمارات ومصر والبحرين تشيد بخطوات السعودية ضد ""بي آوت""",الامارات ومصر والبحرين تشيد بخطوات السعودية ضد بي اوت,middleEast,False,0.7811
+AL-internationalNews-1943-20180715,Alarabia,internationalNews,محكمة حوثية تصدر أحكاماً بإعدام 3 مواطنين من صعدة,محكمة حوثية تصدر احكاما باعدام 3 مواطنين من صعدة,middleEast,False,0.9655
+AL-internationalNews-1945-20180715,Alarabia,internationalNews,فريق تقييم الحوادث: إجراءات التحالف باليمن قانونية,فريق تقييم الحوادث اجراءات التحالف باليمن قانونية,middleEast,False,0.625
+AL-internationalNews-195-20180225,Alarabia,internationalNews,"في خطوة نادرة.. أبواب ""القيامة"" مغلقة",في خطوة نادرة ابواب القيامة مغلقة,middleEast,False,0.3008
+AL-internationalNews-1951-20180716,Alarabia,internationalNews,"بوتين ""الفخور"": تأشيرات المونديال حتى آخر السنة",بوتين الفخور تاشيرات المونديال حتى اخر السنة,sport,False,0.7361
+AL-internationalNews-1976-20180717,Alarabia,internationalNews,تعز.. الجيش اليمني يستعيد مواقع استراتيجية جديدة,تعز الجيش اليمني يستعيد مواقع استراتيجية جديدة,middleEast,False,0.6133
+AL-internationalNews-1977-20180717,Alarabia,internationalNews,إسرائيل تهدد غزة بعملية عسكرية واسعة بسبب طائرات حارقة,اسرائيل تهدد غزة بعملية عسكرية واسعة بسبب طائرات حارقة,middleEast,False,0.8382
+AL-internationalNews-1996-20180720,Alarabia,internationalNews,شرطة بريطانيا تستخدم الأطفال بعمليات سرية.. وتثير جدلا,شرطة بريطانيا تستخدم الاطفال بعمليات سرية وتثير جدلا,technology,False,0.6909
+AL-internationalNews-200-20180225,Alarabia,internationalNews,وفد حكومي فلسطيني يصل غزة وجلسة وزارية مشتركة الثلاثاء,وفد حكومي فلسطيني يصل غزة وجلسة وزارية مشتركة الثلاثاء,middleEast,False,0.5198
+AL-internationalNews-208-20180225,Alarabia,internationalNews,اليمن.. الجيش ينفذ عملية نوعية في عرض البحر,اليمن الجيش ينفذ عملية نوعية في عرض البحر,middleEast,False,0.5543
+AL-internationalNews-236-20180227,Alarabia,internationalNews,تجدد الاشتباكات بين القبائل والحوثيين في البيضاء,تجدد الاشتباكات بين القبائل والحوثيين في البيضاء,middleEast,False,0.6502
+AL-internationalNews-247-20180227,Alarabia,internationalNews,"حزب الله يروج لحروبه عبر لعبة إلكترونية.. ""شحن وتعبئة""",حزب الله يروج لحروبه عبر لعبة الكترونية شحن وتعبئة,technology,False,0.3429
+AL-internationalNews-256-20180228,Alarabia,internationalNews,الحريري يصل السعودية.. ولقاء مرتقب مع الملك سلمان,الحريري يصل السعودية ولقاء مرتقب مع الملك سلمان,middleEast,False,0.9658
+AL-internationalNews-263-20180228,Alarabia,internationalNews,القصة الكاملة وراء وفاة عامل بريطاني في ملعب قطري,القصة الكاملة وراء وفاة عامل بريطاني في ملعب قطري,middleEast,False,0.3015
+AL-internationalNews-305-20180303,Alarabia,internationalNews,"لبنان.. ضابطة لفقت تهمة ""تعامل مع العدو"" لممثل للانتقام",لبنان ضابطة لفقت تهمة تعامل مع العدو لممثل للانتقام,middleEast,False,0.4071
+AL-internationalNews-317-20180303,Alarabia,internationalNews,هل أثّرت محادثات كوشنر التجارية على سياسة واشنطن؟,هل اثرت محادثات كوشنر التجارية على سياسة واشنطن,economy,False,0.4867
+AL-internationalNews-320-20180303,Alarabia,internationalNews,لماذا اعتذر وزير داخلية لبنان لممثل مسرحي؟,لماذا اعتذر وزير داخلية لبنان لممثل مسرحي,culture,False,0.6755
+AL-internationalNews-332-20180303,Alarabia,internationalNews,"آخرهم الرزامي والقيز.. تساقط قادة ""كتائب الموت"" الحوثية",اخرهم الرزامي والقيز تساقط قادة كتائب الموت الحوثية,middleEast,False,0.8866
+AL-internationalNews-349-20180304,Alarabia,internationalNews,نتنياهو يعتزم دعوة ترمب لحفل تدشين سفارة القدس,نتنياهو يعتزم دعوة ترمب لحفل تدشين سفارة القدس,middleEast,False,0.7651
+AL-internationalNews-362-20180306,Alarabia,internationalNews,فرنسا تحرك العالم لأجل الغوطة.. وماكرون يطرح أولوياته,فرنسا تحرك العالم لاجل الغوطة وماكرون يطرح اولوياته,middleEast,False,0.7976
+AL-internationalNews-386-20180307,Alarabia,internationalNews,اليمن يحذر من كارثة بيئية قبالة سواحل الحديدة,اليمن يحذر من كارثة بيئية قبالة سواحل الحديدة,middleEast,False,0.666
+AL-internationalNews-455-20180313,Alarabia,internationalNews,نصرالله: مكانة الولي الفقيه فوق الدستور اللبناني,نصرالله مكانة الولي الفقيه فوق الدستور اللبناني,middleEast,False,0.7702
+AL-internationalNews-471-20180314,Alarabia,internationalNews,الأحمر للرئيس اليمني: انتهت التحضيرات وننتظر ساعة الصفر,الاحمر للرئيس اليمني انتهت التحضيرات وننتظر ساعة الصفر,middleEast,False,0.6686
+AL-internationalNews-474-20180315,Alarabia,internationalNews,قطر وإيران والإرهاب.. وقصة 23 حقيبة سوداء,قطر وايران والارهاب وقصة 23 حقيبة سوداء,middleEast,False,0.9562
+AL-internationalNews-484-20180315,Alarabia,internationalNews,بيان رئاسي لمجلس الأمن يدين جرائم الحوثيين,بيان رئاسي لمجلس الامن يدين جرائم الحوثيين,middleEast,False,0.9657
+AL-internationalNews-514-20180317,Alarabia,internationalNews,الكويت تتوصل لاتفاق مع الفلبين بشأن العمالة المنزلية,الكويت تتوصل لاتفاق مع الفلبين بشان العمالة المنزلية,middleEast,False,0.5212
+AL-internationalNews-555-20180321,Alarabia,internationalNews,"صنعاء.. لماذا اختفت ""طوابير الغاز"" رغم استمرار الأزمة؟",صنعاء لماذا اختفت طوابير الغاز رغم استمرار الازمة,economy,False,0.5664
+AL-internationalNews-571-20180322,Alarabia,internationalNews,عيد أمهات اليمن.. صرخة لإنقاذ أبنائهن من سجون الحوثي,عيد امهات اليمن صرخة لانقاذ ابنائهن من سجون الحوثي,middleEast,False,0.7773
+AL-internationalNews-576-20180322,Alarabia,internationalNews,بعد قائمة قطر للإرهاب.. قرقاش: الدوحة تؤكد الأدلة ضدها,بعد قائمة قطر للارهاب قرقاش الدوحة تؤكد الادلة ضدها,middleEast,False,0.9748
+AL-internationalNews-614-20180325,Alarabia,internationalNews,"استنفار أمني بروما بسبب ""تونسي يخطط لعملية إرهابية""",استنفار امني بروما بسبب تونسي يخطط لعملية ارهابية,middleEast,False,0.6739
+AL-internationalNews-627-20180326,Alarabia,internationalNews,الشرعية اليمنية: الاستهداف الحوثي للسعودية تحدٍّ صارخ,الشرعية اليمنية الاستهداف الحوثي للسعودية تحد صارخ,middleEast,False,0.9825
+AL-internationalNews-648-20180327,Alarabia,internationalNews,كشف مفاجأة عن متسابق المارثون المدرج بقائمة قطر للإرهاب,كشف مفاجاة عن متسابق المارثون المدرج بقائمة قطر للارهاب,technology,False,0.4053
+AL-internationalNews-7-20180218,Alarabia,internationalNews,"نجاح ""عملية الفيصل"" بتطهير آخر معاقل الإرهاب شرق اليمن",نجاح عملية الفيصل بتطهير اخر معاقل الارهاب شرق اليمن,middleEast,False,0.7178
+AL-internationalNews-702-20180331,Alarabia,internationalNews,الجيش اليمني يسيطر على مرتفعات استراتيجية في صعدة,الجيش اليمني يسيطر على مرتفعات استراتيجية في صعدة,middleEast,False,0.6506
+AL-internationalNews-710-20180331,Alarabia,internationalNews,‏‫تحليق مكثف لأباتشي التحالف على صعدة وحجة,تحليق مكثف لاباتشي التحالف على صعدة وحجة,middleEast,False,0.7996
+AL-internationalNews-719-20180331,Alarabia,internationalNews,لماذا غضب ياسر عرفات بعد مقتل إسحق رابين؟,لماذا غضب ياسر عرفات بعد مقتل اسحق رابين,culture,False,0.3777
+AL-internationalNews-722-20180331,Alarabia,internationalNews,الجيش اليمني يفتح جبهة جديدة في معقل الحوثيين,الجيش اليمني يفتح جبهة جديدة في معقل الحوثيين,middleEast,False,0.6481
+AL-internationalNews-734-20180401,Alarabia,internationalNews,"أمهات المختطفين اليمنيين: محاكمات ""الحوثي"" باطلة",امهات المختطفين اليمنيين محاكمات الحوثي باطلة,middleEast,False,0.5995
+AL-internationalNews-745-20180401,Alarabia,internationalNews,"ما أهمية ""مديرية الظاهر"".. خامس جبهة بمعقل الحوثيين؟",ما اهمية مديرية الظاهر خامس جبهة بمعقل الحوثيين,middleEast,False,0.9519
+AL-internationalNews-79-20131231,Alarabia,internationalNews,بلا أمل...,بلا امل,technology,False,0.446
+AL-internationalNews-793-20180405,Alarabia,internationalNews,اليمن.. مقتل تربوي بالتعذيب الوحشي في سجون الحوثي,اليمن مقتل تربوي بالتعذيب الوحشي في سجون الحوثي,middleEast,False,0.7669
+AL-internationalNews-796-20180405,Alarabia,internationalNews,بعد استهداف الناقلة.. طائرات التحالف تدكّ مواقع الحوثي,بعد استهداف الناقلة طائرات التحالف تدك مواقع الحوثي,middleEast,False,0.8864
+AL-internationalNews-799-20180405,Alarabia,internationalNews,قبل تظاهرة غزة.. إسرائيل تبقي أوامرها بشأن إطلاق النار,قبل تظاهرة غزة اسرائيل تبقي اوامرها بشان اطلاق النار,middleEast,False,0.7624
+AL-internationalNews-8-20180218,Alarabia,internationalNews,القوات المسلحة الإماراتية تعلن مقتل رقيب في اليمن,القوات المسلحة الاماراتية تعلن مقتل رقيب في اليمن,middleEast,False,0.9251
+AL-internationalNews-804-20180405,Alarabia,internationalNews,"منظمة إسرائيلية: ""عفواً يا قائد لا يمكنني إطلاق النار""",منظمة اسرائيلية عفوا يا قائد لا يمكنني اطلاق النار,middleEast,False,0.6903
+AL-internationalNews-812-20180405,Alarabia,internationalNews,البحرين تستضيف أول قاعدة عسكرية بريطانية بالشرق الأوسط,البحرين تستضيف اول قاعدة عسكرية بريطانية بالشرق الاوسط,middleEast,False,0.5651
+AL-internationalNews-834-20180408,Alarabia,internationalNews,إطلاق النار على فلسطيني شرق القدس,اطلاق النار على فلسطيني شرق القدس,middleEast,False,0.9652
+AL-internationalNews-840-20180408,Alarabia,internationalNews,شاهد ما قاله محمد بن راشد للوزراء..ورد رجل الراديو عليه,شاهد ما قاله محمد بن راشد للوزراء ورد رجل الراديو عليه,middleEast,False,0.4597
+AL-internationalNews-861-20180410,Alarabia,internationalNews,بعد هجوم دوما.. 70% من مساعدي ترمب يطالبون بردّ عسكري,بعد هجوم دوما 70 بالمئة من مساعدي ترمب يطالبون برد عسكري,economy,False,0.4205
+AL-internationalNews-880-20180411,Alarabia,internationalNews,دبي.. سجن رجلي أعمال 500 عام بهذه التهمة!,دبي سجن رجلي اعمال 500 عام بهذه التهمة,culture,False,0.6664
+AL-internationalNews-884-20180412,Alarabia,internationalNews,بريطانيا: يجب ردع  نظام الأسد عن استخدام الكيمياوي,بريطانيا يجب ردع نظام الاسد عن استخدام الكيمياوي,middleEast,False,0.4887
+AL-internationalNews-887-20180413,Alarabia,internationalNews,الجبير: أزمة قطر غير مطروحة في القمة العربية,الجبير ازمة قطر غير مطروحة في القمة العربية,middleEast,False,0.9824
+AL-internationalNews-898-20180413,Alarabia,internationalNews,كيمياوي سوريا وصواريخ إيران على طاولة الاتحاد الأوربي,كيمياوي سوريا وصواريخ ايران على طاولة الاتحاد الاوربي,middleEast,False,0.8295
+AL-internationalNews-913-20180414,Alarabia,internationalNews,"فرنسا: إذا تجاوز الأسد ""الخطوط الحمراء"" سنضرب من جديد",فرنسا اذا تجاوز الاسد الخطوط الحمراء سنضرب من جديد,middleEast,False,0.9178
+AL-internationalNews-930-20180415,Alarabia,internationalNews,قرقاش: الملك سلمان قادر على جمع كلمة العرب,قرقاش الملك سلمان قادر على جمع كلمة العرب,middleEast,False,0.9811
+AL-internationalNews-931-20180415,Alarabia,internationalNews,إسرائيل تحذر: سنواصل تحركنا ضد إيران في سوريا,اسرائيل تحذر سنواصل تحركنا ضد ايران في سوريا,middleEast,False,0.9549
+AL-internationalNews-932-20180415,Alarabia,internationalNews,لماذا ترك هذا الستيني منزله ولجأ للعيش في مغارة؟,لماذا ترك هذا الستيني منزله ولجا للعيش في مغارة,culture,False,0.3563
+AL-internationalNews-933-20180415,Alarabia,internationalNews,البيت الأبيض: الأهداف الإيرانية لم تكن في قائمة ضرباتنا,البيت الابيض الاهداف الايرانية لم تكن في قائمة ضرباتنا,middleEast,False,0.7409
+AL-internationalNews-934-20180414,Alarabia,internationalNews,سلطنة عمان: نؤيد الأسباب التي أدت للضربة ضد منشآت الأسد,سلطنة عمان نؤيد الاسباب التي ادت للضربة ضد منشات الاسد,middleEast,False,0.9088
+AL-internationalNews-961-20180503,Alarabia,internationalNews,رداً على هزائمها.. ميليشيا الحوثي تنتقم من المدنيين,ردا على هزائمها ميليشيا الحوثي تنتقم من المدنيين,middleEast,False,0.8795
+AL-internationalNews-966-20180503,Alarabia,internationalNews,‏‫‬الجيش اليمني يكشف عن صواريخ حوثية في صعدة,الجيش اليمني يكشف عن صواريخ حوثية في صعدة,middleEast,False,0.5204
+AL-internationalNews-969-20180502,Alarabia,internationalNews,الجيش اليمني يحرر مواقع استراتيجية جديدة في جبهة باقم,الجيش اليمني يحرر مواقع استراتيجية جديدة في جبهة باقم,middleEast,False,0.6697
+AL-internationalNews-983-20180501,Alarabia,internationalNews,اليمن.. انتزاع 8 مواقع استراتيجية في معقل الحوثيين,اليمن انتزاع 8 مواقع استراتيجية في معقل الحوثيين,middleEast,False,0.8644
+AL-internationalNews-998-20180505,Alarabia,internationalNews,"لبنان يدخل ""الصمت"".. بعد معارك وتخوين و""شتائم""",لبنان يدخل الصمت بعد معارك وتخوين و شتائم,middleEast,False,0.5877
+AL-sport-1088-20180404,Alarabia,sport,سعود جاسم دفنوه ولكن... ليتهم يستفيدون من ميت!!,سعود جاسم دفنوه ولكن ليتهم يستفيدون من ميت,internationalNews,False,0.272
+AL-sport-1137-20180406,Alarabia,sport,الخامسة فارقة,الخامسة فارقة,technology,False,0.4818
+AL-sport-1152-20180407,Alarabia,sport,هكذا هم الأساطير,هكذا هم الاساطير,technology,False,0.4645
+AL-sport-1196-20180409,Alarabia,sport,مسألة وقت,مسالة وقت,internationalNews,False,0.7193
+AL-sport-1250-20180411,Alarabia,sport,"باريس يتلاعب بعقود الرعاية.. و عقوبات ""الأوروبي"" تنتظره",باريس يتلاعب بعقود الرعاية و عقوبات الاوروبي تنتظره,internationalNews,False,0.607
+AL-sport-1286-20180413,Alarabia,sport,هذه المرة نجا المريض الإسبانى..,هذه المرة نجا المريض الاسبانى,technology,False,0.3078
+AL-sport-1298-20180416,Alarabia,sport,ولي العهد يوافق على إطلاق اسمه على كلية الأمن السيبراني,ولي العهد يوافق على اطلاق اسمه على كلية الامن السيبراني,middleEast,False,0.6972
+AL-sport-1528-20180513,Alarabia,sport,محمد عبده: فكرة غنائي في الجوهرة رائعة,محمد عبده فكرة غنائي في الجوهرة رائعة,culture,False,0.9617
+AL-sport-1904-20180610,Alarabia,sport,"الوحدة يضرب الرابطة الأميركية عبر ""تويتر"" ويخطف الأضواء",الوحدة يضرب الرابطة الاميركية عبر تويتر ويخطف الاضواء,technology,False,0.7085
+AL-sport-2025-20180618,Alarabia,sport,الكرملين يعلن عدم حضور بوتين لمباراة روسيا ومصر,الكرملين يعلن عدم حضور بوتين لمباراة روسيا ومصر,internationalNews,False,0.7895
+AL-sport-2089-20180622,Alarabia,sport,مستويات الروس تثير الشكوك.. والطبيب: اجتزنا 300 فحص,مستويات الروس تثير الشكوك والطبيب اجتزنا 300 فحص,economy,False,0.4646
+AL-sport-2179-20180628,Alarabia,sport,جنون الجماهير المكسيكية يصل إلى السفير الكوري,جنون الجماهير المكسيكية يصل الى السفير الكوري,internationalNews,False,0.5842
+AL-sport-2276-20180704,Alarabia,sport,"أليسون.. ابن عائلة ""الحراس"" الذي حفّزه شقيقه",اليسون ابن عائلة الحراس الذي حفزه شقيقه,internationalNews,False,0.4969
+AL-sport-2331-20180714,Alarabia,sport,تجار التجزئة وملاك الفنادق أكبر الرابحين من المونديال,تجار التجزئة وملاك الفنادق اكبر الرابحين من المونديال,economy,False,0.4863
+AL-sport-270-20180226,Alarabia,sport,انتاج فيلم وثائقي يحكي حياة الألماني توني كروس,انتاج فيلم وثائقي يحكي حياة الالماني توني كروس,culture,False,0.9663
+AL-sport-293-20180227,Alarabia,sport,أين الحكماء ؟!,اين الحكماء,technology,False,0.4353
+AL-sport-333-20180301,Alarabia,sport,فيديو.. من هو العراقي صاحب أشهر ترحيب بالمنتخب السعودي؟,فيديو من هو العراقي صاحب اشهر ترحيب بالمنتخب السعودي,middleEast,False,0.4872
+AL-sport-357-20180301,Alarabia,sport,"شاهد.. ""شبيه زيدان"" في أزمة عاطفية حلها في إسبانيا",شاهد شبيه زيدان في ازمة عاطفية حلها في اسبانيا,internationalNews,False,0.6474
+AL-sport-360-20180302,Alarabia,sport,التدريب في الجزائر.. رهانات وإهانات,التدريب في الجزائر رهانات واهانات,internationalNews,False,0.4786
+AL-sport-367-20180302,Alarabia,sport,الرياض تحتضن اجتماع اليونسكو لمكافحة المنشطات,الرياض تحتضن اجتماع اليونسكو لمكافحة المنشطات,middleEast,False,0.3137
+AL-sport-402-20180304,Alarabia,sport,نظرية المؤامرة,نظرية المؤامرة,technology,False,0.6265
+AL-sport-44-20180216,Alarabia,sport,فض المنازعات تلزم الشباب بدفع 1.2 مليون لإسماعيل مغربي,فض المنازعات تلزم الشباب بدفع 1.2 مليون لاسماعيل مغربي,middleEast,False,0.3392
+AL-sport-451-20180306,Alarabia,sport,أقوى من الرصاصة!!,اقوى من الرصاصة,technology,False,0.3649
+AL-sport-54-20180218,Alarabia,sport,«جواهر في الشرطة»,جواهر في الشرطة,internationalNews,False,0.8117
+AL-sport-56-20180217,Alarabia,sport,«الشركات الرياضية» المخاض العسير,الشركات الرياضية المخاض العسير,economy,False,0.8638
+AL-sport-60-20180217,Alarabia,sport,رسالة صندوق,رسالة صندوق,economy,False,0.8314
+AL-sport-71-20180215,Alarabia,sport,4 من 12,4 من 12,internationalNews,False,0.3848
+AL-sport-729-20180319,Alarabia,sport,كلنا العراق,كلنا العراق,middleEast,False,0.992
+AL-sport-773-20180321,Alarabia,sport,نظرية المؤامرة إلى متى؟,نظرية المؤامرة الى متى,technology,False,0.4136
+AL-sport-854-20180325,Alarabia,sport,النائب الطبطبائي يهدد الوزير خالد الروضان بالاستجواب,النائب الطبطبائي يهدد الوزير خالد الروضان بالاستجواب,middleEast,False,0.5389
+AL-sport-86-20180212,Alarabia,sport,شيكابالا.. النجوم لا يفعلون ذلك!,شيكابالا النجوم لا يفعلون ذلك,culture,False,0.5825
+AL-sport-923-20180328,Alarabia,sport,لجنة الاستئناف تلغي إيقاف سلمان الفرج,لجنة الاستئناف تلغي ايقاف سلمان الفرج,middleEast,False,0.4124
+AL-technology-192-20180426,Alarabia,technology,الاتحاد الأوروبي يشرع في مواجهة التضليل عبر الإنترنت,الاتحاد الاوروبي يشرع في مواجهة التضليل عبر الانترنت,internationalNews,False,0.4722
+AL-technology-242-20180513,Alarabia,technology,الأردنية نور الحسن: تطبيق ترجمة يثري المحتوى العربي,الاردنية نور الحسن تطبيق ترجمة يثري المحتوى العربي,middleEast,False,0.8697
+AL-technology-290-20180608,Alarabia,technology,مسابقة زائفة للفوز بقميص منتخب البرازيل على واتساب,مسابقة زائفة للفوز بقميص منتخب البرازيل على واتساب,sport,False,0.9181
+AL-technology-365-20180721,Alarabia,technology,تعاون بين 4 شركات تقنية كبرى لتبسيط نقل البيانات,تعاون بين 4 شركات تقنية كبرى لتبسيط نقل البيانات,economy,False,0.5868
+AL-technology-50-20130410,Alarabia,technology,تقنيات استعبدتنا,تقنيات استعبدتنا,sport,False,0.4111
+AL-technology-76-20180302,Alarabia,technology,لماذا يقف بيل غيتس ضد استخدام العملات الرقمية؟,لماذا يقف بيل غيتس ضد استخدام العملات الرقمية,economy,False,0.8379
+AL-technology-92-20180309,Alarabia,technology,منظمة: تكنولوجيا غربية للتجسس عبر حدود تركيا وسوريا,منظمة تكنولوجيا غربية للتجسس عبر حدود تركيا وسوريا,middleEast,False,0.7611
+BB-culture-110-20180411,BBC,culture,بيل كوسبي دفع 3.4 مليون دولار لتسوية اتهام بالتحرش الجنسي,بيل كوسبي دفع 3.4 مليون دولار لتسوية اتهام بالتحرش الجنسي,economy,False,0.4097
+BB-culture-120-20180420,BBC,culture,الزواج وحقوق المرأة في مصر القديمة,الزواج وحقوق المراة في مصر القديمة,middleEast,False,0.5704
+BB-culture-127-20180424,BBC,culture,"""تفكيك منابر أثرية"" يثير شكوكا بشأن العناية بالآثار في مصر",تفكيك منابر اثرية يثير شكوكا بشان العناية بالاثار في مصر,economy,False,0.4348
+BB-culture-133-20180428,BBC,culture,تعرف على سر التونسي الذي يصنع خبز الرئيس الفرنسي,تعرف على سر التونسي الذي يصنع خبز الرئيس الفرنسي,internationalNews,False,0.5479
+BB-culture-156-20180514,BBC,culture,وفاة مصور جنوب أفريقي لفت أنظار العالم لسياسة الفصل العنصري,وفاة مصور جنوب افريقي لفت انظار العالم لسياسة الفصل العنصري,internationalNews,False,0.5818
+BB-culture-189-20180605,BBC,culture,منظر طبيعي من أعمال فان غوخ الأولى يباع بـ 8.2 ملايين دولار,منظر طبيعي من اعمال فان غوخ الاولى يباع 8.2 ملايين دولار,economy,False,0.424
+BB-culture-199-20180613,BBC,culture,اعترافات سليمان الحلبي تكشف أسرار مقتل كليبر في مصر,اعترافات سليمان الحلبي تكشف اسرار مقتل كليبر في مصر,middleEast,False,0.8485
+BB-culture-214-20180701,BBC,culture,مواقع في السعودية وعُمان على قائمة مواقع اليونسكو الجديدة للتراث العالمي,مواقع في السعودية وعمان على قائمة مواقع اليونسكو الجديدة للتراث العالمي,middleEast,False,0.6459
+BB-culture-219-20180705,BBC,culture,"""زوجتي لا تستطيع مناداتي باسمي في الأماكن العامة""",زوجتي لا تستطيع مناداتي باسمي في الاماكن العامة,internationalNews,False,0.3743
+BB-culture-227-20180712,BBC,culture,"الحكومة الهندية ""تفشل"" في حماية ضريح ""تاج محل"" الأثري",الحكومة الهندية تفشل في حماية ضريح تاج محل الاثري,economy,False,0.6203
+BB-culture-228-20180714,BBC,culture,خمسة أشياء قد لا تعرفها عن كرواتيا,خمسة اشياء قد لا تعرفها عن كرواتيا,technology,False,0.5102
+BB-culture-251-20180806,BBC,culture,"""ويني الدبدوب"" يثير جدلا في الصين",ويني الدبدوب يثير جدلا في الصين,internationalNews,False,0.3743
+BB-culture-26-20180126,BBC,culture,مذيعون في بي بي سي يقبلون خفض أجورهم لتحقيق المساواة مع المذيعات,مذيعون في بي بي سي يقبلون خفض اجورهم لتحقيق المساواة مع المذيعات,internationalNews,False,0.3731
+BB-culture-270-20180819,BBC,culture,نيك جوناس وبريانكا شوبرا يؤكدان خطوبتهما,نيك جوناس وبريانكا شوبرا يؤكدان خطوبتهما,sport,False,0.4928
+BB-culture-301-20181001,BBC,culture,"ملكة جمال العراق السابقة شيماء قاسم""تتلقى تهديدات"" بالقتل",ملكة جمال العراق السابقة شيماء قاسم تتلقى تهديدات بالقتل,middleEast,False,0.703
+BB-culture-304-20180927,BBC,culture,جامعة بغداد تدخل الترتيب العالمي للجامعات، لأول مرة,جامعة بغداد تدخل الترتيب العالمي للجامعات لاول مرة,middleEast,False,0.4357
+BB-culture-313-20180919,BBC,culture,شارع سمسم: لا ميول جنسية للدمى,شارع سمسم لا ميول جنسية للدمى,internationalNews,False,0.7796
+BB-culture-316-20180917,BBC,culture,ميغان ماركل تدعم كتاب طهي لمتطوعات بمركز إسلامي في لندن,ميغان ماركل تدعم كتاب طهي لمتطوعات بمركز اسلامي في لندن,internationalNews,False,0.975
+BB-culture-318-20180916,BBC,culture,"الكشف عن ""أقدم معمل للجعة"" في التاريخ في إسرائيل",الكشف عن اقدم معمل للجعة في التاريخ في اسرائيل,internationalNews,False,0.4243
+BB-culture-327-20181007,BBC,culture,"منتجة أفلام جيمس بوند: شخصية ""العميل 007"" لن تؤديها امرأة",منتجة افلام جيمس بوند شخصية العميل 007 لن تؤديها امراة,internationalNews,False,0.7155
+BB-culture-335-20181015,BBC,culture,"اعتقال يانغ كاي لي نجمة مواقع التواصل الاجتماعي في الصين بتهمة ""إهانة"" النشيد الوطني",اعتقال يانغ كاي لي نجمة مواقع التواصل الاجتماعي في الصين بتهمة اهانة النشيد الوطني,internationalNews,False,0.876
+BB-culture-38-20180221,BBC,culture,كيف انتشرت شائعة وفاة سيلفستر ستالون؟,كيف انتشرت شائعة وفاة سيلفستر ستالون,technology,False,0.4048
+BB-culture-5-20180215,BBC,culture,للنساء فقط: دار نشر بريطانية تخصص عام 2018 لنشر مؤلفات للمرأة,للنساء فقط دار نشر بريطانية تخصص عام 2018 لنشر مؤلفات للمراة,internationalNews,False,0.5863
+BB-culture-55-20180228,BBC,culture,بي بي سي: سنناقش مع السلطات المصرية شكواها من وثائقي عن حقوق الإنسان,بي بي سي سنناقش مع السلطات المصرية شكواها من وثائقي عن حقوق الانسان,middleEast,False,0.7236
+BB-culture-76-20180315,BBC,culture,فنلندا أسعد مكان على الأرض واليمن وسوريا في ذيل قائمة السعادة,فنلندا اسعد مكان على الارض واليمن وسوريا في ذيل قائمة السعادة,middleEast,False,0.6037
+BB-culture-77-20180317,BBC,culture,لوحة عملاقة لبانسكي في نيويورك دفاعا عن رسامة خلف القضبان في تركيا,لوحة عملاقة لبانسكي في نيويورك دفاعا عن رسامة خلف القضبان في تركيا,internationalNews,False,0.5429
+BB-culture-83-20180324,BBC,culture,"عشرة نجوم اقتحموا عالم السياسة: أحدثهم بطلة ""الجنس والمدينة""",عشرة نجوم اقتحموا عالم السياسة احدثهم بطلة الجنس والمدينة,internationalNews,False,0.6381
+BB-culture-92-20180331,BBC,culture,"شوارزنيغر في حالة صحية ""مستقرة"" بعد إجراء جراحة في القلب",شوارزنيغر في حالة صحية مستقرة بعد اجراء جراحة في القلب,technology,False,0.4759
+BB-economy-103-20180413,BBC,economy,"ترامب يعيد النظر في ""الشراكة عبر الأطلسي"" بعد انسحابه منها",ترامب يعيد النظر في الشراكة عبر الاطلسي بعد انسحابه منها,internationalNews,False,0.7878
+BB-economy-113-20180423,BBC,economy,شركة كريم تعلن تعرض أنظمتها لقرصنة إلكترونية,شركة كريم تعلن تعرض انظمتها لقرصنة الكترونية,technology,False,0.628
+BB-economy-153-20180601,BBC,economy,"أوغندا تفرض ضريبة على استخدام فيسبوك وواتس أب ""لوقف النميمة والشائعات""",اوغندا تفرض ضريبة على استخدام فيسبوك وواتس اب لوقف النميمة والشائعات,technology,False,0.9752
+BB-economy-218-20180816,BBC,economy,"""أفقر رئيس سابق في العالم"" يرفض الحصول على راتب تقاعدي",افقر رئيس سابق في العالم يرفض الحصول على راتب تقاعدي,internationalNews,False,0.5369
+BB-economy-223-20180901,BBC,economy,الصين تعالج قصر النظر بمحاربة ألعاب الفيديو,الصين تعالج قصر النظر بمحاربة العاب الفيديو,technology,False,0.8626
+BB-economy-235-20180823,BBC,economy,ملايين الدولارات مقابل منزل في كندا بعد أن احترق عن بكرة أبيه,ملايين الدولارات مقابل منزل في كندا بعد ان احترق عن بكرة ابيه,internationalNews,False,0.3982
+BB-economy-253-20180926,BBC,economy,مانشستر يونايتد يحقق عائدات قياسية هذا العام,مانشستر يونايتد يحقق عائدات قياسية هذا العام,sport,False,0.8568
+BB-economy-36-20180120,BBC,economy,ترامب والديمقراطيون يتبادلون الاتهامات بعد إغلاق مؤسسات الحكومة,ترامب والديمقراطيون يتبادلون الاتهامات بعد اغلاق مؤسسات الحكومة,internationalNews,False,0.7426
+BB-economy-48-20180228,BBC,economy,القضاء الألماني يسمح بحظر سيارات الديزل لمكافحة التلوث,القضاء الالماني يسمح بحظر سيارات الديزل لمكافحة التلوث,technology,False,0.4962
+BB-economy-50-20180303,BBC,economy,انتقادات دولية لخطة ترامب فرض جمارك على واردات أمريكا من الصلب والألومنيوم,انتقادات دولية لخطة ترامب فرض جمارك على واردات امريكا من الصلب والالومنيوم,internationalNews,False,0.3706
+BB-economy-87-20180331,BBC,economy,مجلس الأمن يدرج 21 شركة على قائمة سوداء بسبب علاقتها بكوريا الشمالية,مجلس الامن يدرج 21 شركة على قائمة سوداء بسبب علاقتها بكوريا الشمالية,internationalNews,False,0.9719
+BB-internationalNews-1015-20180831,BBC,internationalNews,"هل تنجح الصين في وضع حد لظاهرة ""الإتجار بالعرائس""؟",هل تنجح الصين في وضع حد لظاهرة الاتجار بالعرائس,economy,False,0.616
+BB-internationalNews-1024-20180830,BBC,internationalNews,"روسيا تحذر من ""عدوان غير شرعي على سوريا""",روسيا تحذر من عدوان غير شرعي على سوريا,middleEast,False,0.9502
+BB-internationalNews-1027-20180829,BBC,internationalNews,ترامب يحذر غوغل وفيسبوك وتويتر ويتهمها بالانحياز ضده,ترامب يحذر غوغل وفيسبوك وتويتر ويتهمها بالانحياز ضده,technology,False,0.9618
+BB-internationalNews-1076-20180910,BBC,internationalNews,اكتشاف صخرتين ضخمتين من الذهب في منجم بأستراليا,اكتشاف صخرتين ضخمتين من الذهب في منجم باستراليا,economy,False,0.42
+BB-internationalNews-1090-20180913,BBC,internationalNews,نجاة طفل بأعجوبة بعد اختراق سيخ لحم رأسه,نجاة طفل باعجوبة بعد اختراق سيخ لحم راسه,technology,False,0.6181
+BB-internationalNews-1142-20181006,BBC,internationalNews,علماء يدينون تعليقات باحث إيطالي نسب الفيزياء إلى الرجال,علماء يدينون تعليقات باحث ايطالي نسب الفيزياء الى الرجال,technology,False,0.8394
+BB-internationalNews-1181-20181011,BBC,internationalNews,البنتاغون يوقف تحليق طائرات F35,البنتاغون يوقف تحليق طائرات f35,middleEast,False,0.4403
+BB-internationalNews-1216-20181019,BBC,internationalNews,السلطات البريطانية تفرج عن الداعية المتشدد أنجم تشودري,السلطات البريطانية تفرج عن الداعية المتشدد انجم تشودري,middleEast,False,0.5757
+BB-internationalNews-198-20180320,BBC,internationalNews,"تحقيق بريطاني في أنشطة شركة ""تشوه السياسيين عبر الانترنت""",تحقيق بريطاني في انشطة شركة تشوه السياسيين عبر الانترنت,economy,False,0.4009
+BB-internationalNews-262-20180401,BBC,internationalNews,مسؤولة روسية: الغرب يحاول حرمان روسيا من استضافة كأس العالم,مسؤولة روسية الغرب يحاول حرمان روسيا من استضافة كاس العالم,sport,False,0.8997
+BB-internationalNews-263-20180401,BBC,internationalNews,نيبالي يتسلق أعلى جبل على وجه الأرض,نيبالي يتسلق اعلى جبل على وجه الارض,technology,False,0.565
+BB-internationalNews-266-20180401,BBC,internationalNews,"أغرب 10 قصص إخبارية حقيقية لكنها تبدو كـ ""كذبة أبريل""",اغرب 10 قصص اخبارية حقيقية لكنها تبدو كذبة ابريل,technology,False,0.3527
+BB-internationalNews-267-20180401,BBC,internationalNews,حكم بإعدام لبناني وسورية لإدانتهما بقتل خادمة فلبينية في الكويت,حكم باعدام لبناني وسورية لادانتهما بقتل خادمة فلبينية في الكويت,middleEast,False,0.9135
+BB-internationalNews-279-20180403,BBC,internationalNews,"عمدة بلدة فرنسية تعتذر عن نكتة ""كذبة أبريل""",عمدة بلدة فرنسية تعتذر عن نكتة كذبة ابريل,culture,False,0.5563
+BB-internationalNews-325-20180411,BBC,internationalNews,حجم القوى العسكرية الأجنبية في سوريا وقرع طبول الحرب,حجم القوى العسكرية الاجنبية في سوريا وقرع طبول الحرب,middleEast,False,0.9717
+BB-internationalNews-328-20180412,BBC,internationalNews,قادة الأجهزة الأمنية الأمريكية يبحثون الضربة العسكرية في سوريا,قادة الاجهزة الامنية الامريكية يبحثون الضربة العسكرية في سوريا,middleEast,False,0.9731
+BB-internationalNews-343-20180416,BBC,internationalNews,روسيا: الخبراء الدوليون يصلون إلى مدينة دوما السورية الأربعاء,روسيا الخبراء الدوليون يصلون الى مدينة دوما السورية الاربعاء,middleEast,False,0.9408
+BB-internationalNews-372-20180421,BBC,internationalNews,"أليسون ماك بطلة مسلسل ""سمولفيل"" الأمريكي أمام المحكمة بتهمة بالاتجار في الجنس",اليسون ماك بطلة مسلسل سمولفيل الامريكي امام المحكمة بتهمة بالاتجار في الجنس,culture,False,0.7418
+BB-internationalNews-448-20180501,BBC,internationalNews,لماذا اصبح الاول من مايو/أيار عيدا لعمال العالم؟,لماذا اصبح الاول من مايو ايار عيدا لعمال العالم,economy,False,0.3545
+BB-internationalNews-554-20180523,BBC,internationalNews,"شركة ألمانية تعتذر عن منشور ""عنصري"" يتعلق بميغان ماركل",شركة المانية تعتذر عن منشور عنصري يتعلق بميغان ماركل,culture,False,0.6185
+BB-internationalNews-559-20180524,BBC,internationalNews,"تكريم ممثلة الأفلام الإباحية ستورمي دانيلز لـ ""شجاعتها""",تكريم ممثلة الافلام الاباحية ستورمي دانيلز شجاعتها,culture,False,0.7411
+BB-internationalNews-640-20180612,BBC,internationalNews,الكشف عن دخل إيفانكا ترامب وزوجها يثير جدلا واسعا,الكشف عن دخل ايفانكا ترامب وزوجها يثير جدلا واسعا,middleEast,False,0.482
+BB-internationalNews-734-20180701,BBC,internationalNews,5 أسباب تدفع الأفغانيات للانتحار.. تعرف عليها,5 اسباب تدفع الافغانيات للانتحار تعرف عليها,economy,False,0.6107
+BB-internationalNews-799-20180714,BBC,internationalNews,"""عشبة القنب المخدرة"" علاج مصرح به للمرة الأولى في بريطانيا",عشبة القنب المخدرة علاج مصرح به للمرة الاولى في بريطانيا,technology,False,0.6726
+BB-internationalNews-819-20180716,BBC,internationalNews,"من هي جماعة ""بوسي رايوت"" التي أوقفت مباراة نهائي كأس العالم بين فرنسا وكرواتيا؟",من هي جماعة بوسي رايوت التي اوقفت مباراة نهائي كاس العالم بين فرنسا وكرواتيا,sport,False,0.9607
+BB-internationalNews-835-20180719,BBC,internationalNews,"الممثلة الهندية ديشباندي توصم بأنها ""نجمة إباحية"" بعد نشر مقطع فيديو جنسي لها",الممثلة الهندية ديشباندي توصم بانها نجمة اباحية بعد نشر مقطع فيديو جنسي لها,culture,False,0.805
+BB-internationalNews-890-20180729,BBC,internationalNews,لماذا تحزن إثيوبيا على مدير مشروع سد النهضة الذي قتل مؤخرا؟,لماذا تحزن اثيوبيا على مدير مشروع سد النهضة الذي قتل مؤخرا,middleEast,False,0.4799
+BB-internationalNews-899-20180730,BBC,internationalNews,"""علي كان"" صاحب هاشتاغ ""أنا اثنان"" المناهض للعنصرية يثير جدلا في ألمانيا",علي كان صاحب هاشتاغ انا اثنان المناهض للعنصرية يثير جدلا في المانيا,culture,False,0.6644
+BB-internationalNews-91-20180303,BBC,internationalNews,جراحون كينيون يجرون عملية جراحية في الدماغ لمريض بالخطأ,جراحون كينيون يجرون عملية جراحية في الدماغ لمريض بالخطا,technology,False,0.4383
+BB-internationalNews-958-20180811,BBC,internationalNews,"اردوغان ""يبحث"" عن حلفاء جدد بعد انهيار الليرة",اردوغان يبحث عن حلفاء جدد بعد انهيار الليرة,economy,False,0.6804
+BB-internationalNews-962-20180812,BBC,internationalNews,وظيفة على جزيرة يونانية خلابة تشترط حب القطط,وظيفة على جزيرة يونانية خلابة تشترط حب القطط,sport,False,0.2562
+BB-middleEast-1003-20180913,BBC,middleEast,توقيع اتفاق سلام جديد لإنهاء الحرب الأهلية في جنوب السودان,توقيع اتفاق سلام جديد لانهاء الحرب الاهلية في جنوب السودان,internationalNews,False,0.8043
+BB-middleEast-1013-20180928,BBC,middleEast,"""ناتو عربي"" .. هل ينجح ترامب في تشكيله؟",ناتو عربي هل ينجح ترامب في تشكيله,internationalNews,False,0.6497
+BB-middleEast-1078-20181009,BBC,middleEast,"أنا كردستان: وثائقي لبي بي سي عن تجربة ""روجآفا""",انا كردستان وثائقي لبي بي سي عن تجربة روجافا,culture,False,0.407
+BB-middleEast-1108-20181016,BBC,middleEast,طالب بريطاني متهم بالتجسس في الإمارات,طالب بريطاني متهم بالتجسس في الامارات,internationalNews,False,0.7688
+BB-middleEast-111-20180228,BBC,middleEast,"كوريا الشمالية ""تزود سوريا بمواد قد تستخدم لإنتاج أسلحة كيماوية""",كوريا الشمالية تزود سوريا بمواد قد تستخدم لانتاج اسلحة كيماوية,internationalNews,False,0.7007
+BB-middleEast-1128-20181019,BBC,middleEast,ليبيا ترفض خطة أوروبية لفتح مراكز للمهاجرين على أراضيها,ليبيا ترفض خطة اوروبية لفتح مراكز للمهاجرين على اراضيها,internationalNews,False,0.9503
+BB-middleEast-130-20180303,BBC,middleEast,البرلمان العراقي يقر موازنة 2018 وسط مقاطعة الأعضاء الأكراد للتصويت,البرلمان العراقي يقر موازنة 2018 وسط مقاطعة الاعضاء الاكراد للتصويت,internationalNews,False,0.4764
+BB-middleEast-146-20180306,BBC,middleEast,"جورج نادر وعلاقته بــ""نفوذ الإمارات"" على ترامب؟",جورج نادر وعلاقته نفوذ الامارات على ترامب,internationalNews,False,0.7126
+BB-middleEast-170-20180310,BBC,middleEast,تعرف على الطائفة الشيرازية التي هاجم أفراد منها السفارة الإيرانية في لندن,تعرف على الطائفة الشيرازية التي هاجم افراد منها السفارة الايرانية في لندن,internationalNews,False,0.6946
+BB-middleEast-183-20180313,BBC,middleEast,انفجار قرب موكب رئيس الحكومة الفلسطينية عقب دخوله قطاع غزة,انفجار قرب موكب رئيس الحكومة الفلسطينية عقب دخوله قطاع غزة,internationalNews,False,0.6308
+BB-middleEast-184-20180313,BBC,middleEast,"لماذا عادت صور ""ملكة الرياضيات"" إلى شوارع طهران؟",لماذا عادت صور ملكة الرياضيات الى شوارع طهران,internationalNews,False,0.3967
+BB-middleEast-189-20180313,BBC,middleEast,"تخصيص أرقام هاتفية في مصر للإبلاغ عن ""الأخبار الكاذبة التي قد تمس بأمن البلاد""",تخصيص ارقام هاتفية في مصر للابلاغ عن الاخبار الكاذبة التي قد تمس بامن البلاد,technology,False,0.4112
+BB-middleEast-23-20180213,BBC,middleEast,محاربات تنظيم الدولة: الورقة الأخيرة؟,محاربات تنظيم الدولة الورقة الاخيرة,technology,False,0.4339
+BB-middleEast-239-20180322,BBC,middleEast,في البحرين: هل لا يزال الحب أقوى من الاختلاف المذهبي؟,في البحرين هل لا يزال الحب اقوى من الاختلاف المذهبي,internationalNews,False,0.6309
+BB-middleEast-273-20180401,BBC,middleEast,ماذا ستفعل طهران في حال خروج ترامب من الاتفاق النووي؟,ماذا ستفعل طهران في حال خروج ترامب من الاتفاق النووي,internationalNews,False,0.7408
+BB-middleEast-286-20180404,BBC,middleEast,بوتين قبل قمة سوريا: خطر تنظيم الدولة الإسلامية مازال قائما,بوتين قبل قمة سوريا خطر تنظيم الدولة الاسلامية مازال قائما,internationalNews,False,0.5459
+BB-middleEast-299-20180406,BBC,middleEast,اندلاع أعمال عنف بين غزة وإسرائيل في يوم آخر من الاحتجاجات,اندلاع اعمال عنف بين غزة واسرائيل في يوم اخر من الاحتجاجات,internationalNews,False,0.4884
+BB-middleEast-390-20180423,BBC,middleEast,اللبنانيون المغتربون يدلون بأصواتهم لأول مرة في الانتخابات,اللبنانيون المغتربون يدلون باصواتهم لاول مرة في الانتخابات,internationalNews,False,0.4777
+BB-middleEast-402-20180424,BBC,middleEast,إسرائيل تتراجع عن خطة لترحيل عشرات الآلاف من المهاجرين الأفارقة غير الشرعيين,اسرائيل تتراجع عن خطة لترحيل عشرات الالاف من المهاجرين الافارقة غير الشرعيين,internationalNews,False,0.6119
+BB-middleEast-423-20180429,BBC,middleEast,"الفلبين تعلن عن ""حظر دائم"" على إرسال العمالة إلى الكويت",الفلبين تعلن عن حظر دائم على ارسال العمالة الى الكويت,internationalNews,False,0.7757
+BB-middleEast-438-20180502,BBC,middleEast,اعتقال إيرانية تعيش في بريطانيا منذ 10 سنوات خلال زيارتها للبلاد,اعتقال ايرانية تعيش في بريطانيا منذ 10 سنوات خلال زيارتها للبلاد,internationalNews,False,0.9157
+BB-middleEast-459-20180506,BBC,middleEast,"مصر: وفاة خالد محي الدين ""آخر الضباط الأحرار""",مصر وفاة خالد محي الدين اخر الضباط الاحرار,culture,False,0.4249
+BB-middleEast-462-20180507,BBC,middleEast,إسرائيل: لن نفرق بين الدولة اللبنانية وحزب الله في أي حرب في المستقبل,اسرائيل لن نفرق بين الدولة اللبنانية وحزب الله في اي حرب في المستقبل,internationalNews,False,0.6115
+BB-middleEast-490-20180511,BBC,middleEast,الكويت والفلبين يوقعان اتفاقية تنهي أزمة العمالة المنزلية بينهما,الكويت والفلبين يوقعان اتفاقية تنهي ازمة العمالة المنزلية بينهما,economy,False,0.77
+BB-middleEast-512-20180518,BBC,middleEast,"ماذا قال القذافي عن ""النموذج الليبي"" الذي أثار الجدل بين واشنطن وبيونغيانغ؟",ماذا قال القذافي عن النموذج الليبي الذي اثار الجدل بين واشنطن وبيونغيانغ,internationalNews,False,0.5283
+BB-middleEast-517-20180519,BBC,middleEast,مفوض الطاقة الأوروبي يُطمئن طهران، والأخيرة تؤكد أن صادراتها النفطية لن تتأثر بقرار ترامب,مفوض الطاقة الاوروبي يطمئن طهران والاخيرة تؤكد ان صادراتها النفطية لن تتاثر بقرار ترامب,economy,False,0.9243
+BB-middleEast-547-20180529,BBC,middleEast,سوريا تعترف رسميا بإقليمين منفصلين عن جورجيا تدعمهما روسيا,سوريا تعترف رسميا باقليمين منفصلين عن جورجيا تدعمهما روسيا,internationalNews,False,0.5683
+BB-middleEast-559-20180601,BBC,middleEast,ملك الأردن يأمر بتجميد الزيادات في أسعار الوقود والكهرباء بعد إضراب النقابات,ملك الاردن يامر بتجميد الزيادات في اسعار الوقود والكهرباء بعد اضراب النقابات,economy,False,0.9285
+BB-middleEast-591-20180606,BBC,middleEast,إقالة وزير الداخلية التونسي بعد أيام من غرق قارب للمهاجرين,اقالة وزير الداخلية التونسي بعد ايام من غرق قارب للمهاجرين,internationalNews,False,0.6982
+BB-middleEast-600-20180608,BBC,middleEast,الصليب الأحمر يسحب 71 عامل إغاثة من اليمن خوفا على سلامتهم,الصليب الاحمر يسحب 71 عامل اغاثة من اليمن خوفا على سلامتهم,internationalNews,False,0.543
+BB-middleEast-61-20180220,BBC,middleEast,مستشفى مصري ينفي التسبب في وفاة سائح بريطاني بسبب النفقات,مستشفى مصري ينفي التسبب في وفاة سائح بريطاني بسبب النفقات,culture,False,0.3426
+BB-middleEast-613-20180613,BBC,middleEast,أم السودانية نورا تروي تفاصيل زيارة ابنتها في السجن لأول مرة,ام السودانية نورا تروي تفاصيل زيارة ابنتها في السجن لاول مرة,internationalNews,False,0.7303
+BB-middleEast-616-20180613,BBC,middleEast,بريطانيا تطلب اجتماعا طارئا لمجلس الأمن لمناقشة الهجوم على ميناء الحديدة اليمني,بريطانيا تطلب اجتماعا طارئا لمجلس الامن لمناقشة الهجوم على ميناء الحديدة اليمني,internationalNews,False,0.5846
+BB-middleEast-623-20180615,BBC,middleEast,الانتخابات التركية: مقتل 3 في اشتباكات قبيل الانتخابات البرلمانية والرئاسية,الانتخابات التركية مقتل 3 في اشتباكات قبيل الانتخابات البرلمانية والرئاسية,internationalNews,False,0.6558
+BB-middleEast-627-20180617,BBC,middleEast,معركة الحديدة.. المبعوث الأممي يجري مباحثات في صنعاء مع استمرار القتال,معركة الحديدة المبعوث الاممي يجري مباحثات في صنعاء مع استمرار القتال,internationalNews,False,0.6016
+BB-middleEast-645-20180621,BBC,middleEast,والد السودانية نورا: تهديدات تمنعني من رؤية ابنتي في سجنها,والد السودانية نورا تهديدات تمنعني من رؤية ابنتي في سجنها,internationalNews,False,0.5106
+BB-middleEast-671-20180627,BBC,middleEast,روحاني يستبعد استقالة حكومته بسبب الاحتجاجات على الوضع الاقتصادي في إيران,روحاني يستبعد استقالة حكومته بسبب الاحتجاجات على الوضع الاقتصادي في ايران,internationalNews,False,0.7711
+BB-middleEast-684-20180702,BBC,middleEast,"بلجيكا تتهم زوجين ""بتدبير تفجير"" في مسيرة لجماعة إيرانية معارضة في فرنسا",بلجيكا تتهم زوجين بتدبير تفجير في مسيرة لجماعة ايرانية معارضة في فرنسا,internationalNews,False,0.9596
+BB-middleEast-685-20180702,BBC,middleEast,"فنانة يمنية تروي على حوائط صنعاء قصصا عن ضحايا الحرب ""الصامتين""",فنانة يمنية تروي على حوائط صنعاء قصصا عن ضحايا الحرب الصامتين,internationalNews,False,0.7931
+BB-middleEast-691-20180703,BBC,middleEast,ديرسم داغ: حكاية أصغر نائبة في تاريخ البرلمان التركي,ديرسم داغ حكاية اصغر نائبة في تاريخ البرلمان التركي,internationalNews,False,0.8911
+BB-middleEast-702-20180706,BBC,middleEast,بين الماء والنار: إيران في عين العاصفة,بين الماء والنار ايران في عين العاصفة,internationalNews,False,0.6294
+BB-middleEast-711-20180707,BBC,middleEast,"""حريق"" تسبب في سقوط الطائرة المصرية فوق المتوسط في 2016",حريق تسبب في سقوط الطائرة المصرية فوق المتوسط في 2016,internationalNews,False,0.5739
+BB-middleEast-719-20180711,BBC,middleEast,تعرف على صهر أردوغان وزير المالية والخزانة برات آلبيراق,تعرف على صهر اردوغان وزير المالية والخزانة برات البيراق,internationalNews,False,0.798
+BB-middleEast-728-20180713,BBC,middleEast,الوليد بن طلال يتعهد بدعم رؤية بن سلمان الاقتصادية,الوليد بن طلال يتعهد بدعم رؤية بن سلمان الاقتصادية,economy,False,0.8493
+BB-middleEast-742-20180716,BBC,middleEast,"وديعة بنكية ""شرط"" الحصول على الجنسية المصرية",وديعة بنكية شرط الحصول على الجنسية المصرية,economy,False,0.3874
+BB-middleEast-753-20180719,BBC,middleEast,تركيا ترفع حالة الطوارئ بعد عامين من محاولة الإنقلاب الفاشلة,تركيا ترفع حالة الطوارئ بعد عامين من محاولة الانقلاب الفاشلة,internationalNews,False,0.8681
+BB-middleEast-787-20180724,BBC,middleEast,هل فتحت بريطانيا حقا باب الهجرة أمام نساء مصر؟,هل فتحت بريطانيا حقا باب الهجرة امام نساء مصر,internationalNews,False,0.6848
+BB-middleEast-815-20180731,BBC,middleEast,ما قصة نجمة جنوب أفريقيا شاشي نايدو التي مُنعت من دخول اسرائيل؟,ما قصة نجمة جنوب افريقيا شاشي نايدو التي منعت من دخول اسرائيل,internationalNews,False,0.64
+BB-middleEast-827-20180802,BBC,middleEast,اعتذار من بي بي سي,اعتذار من بي بي سي,culture,False,0.7159
+BB-middleEast-841-20180807,BBC,middleEast,شابة لبنانية تطلق مشروع رسم على إنستغرام بسبب أنف أختها,شابة لبنانية تطلق مشروع رسم على انستغرام بسبب انف اختها,technology,False,0.6356
+BB-middleEast-847-20180806,BBC,middleEast,السعودية تمهل السفير الكندي 24 ساعة لمغادرة أراضيها,السعودية تمهل السفير الكندي 24 ساعة لمغادرة اراضيها,internationalNews,False,0.5658
+BB-middleEast-854-20180804,BBC,middleEast,حكاية نازانين زاغاري البريطانية المتهمة بالتجسس في إيران,حكاية نازانين زاغاري البريطانية المتهمة بالتجسس في ايران,internationalNews,False,0.9043
+BB-middleEast-855-20180804,BBC,middleEast,أول غرامة لسيدة في الدنمارك بسبب النقاب,اول غرامة لسيدة في الدنمارك بسبب النقاب,internationalNews,False,0.3812
+BB-middleEast-890-20180815,BBC,middleEast,قطر تدعم اقتصاد تركيا باستثمارات مباشرة بقيمة 15 مليار دولار,قطر تدعم اقتصاد تركيا باستثمارات مباشرة بقيمة 15 مليار دولار,economy,False,0.9996
+BB-middleEast-903-20180819,BBC,middleEast,"في تحد لترامب، إيران تكشف عن ""طائرة مقاتلة جديدة محلية الصنع""",في تحد لترامب ايران تكشف عن طائرة مقاتلة جديدة محلية الصنع,internationalNews,False,0.8965
+BB-middleEast-911-20180902,BBC,middleEast,انهيار مدرسة في هجوم انتحاري وسط العاصمة الصومالية مقديشو,انهيار مدرسة في هجوم انتحاري وسط العاصمة الصومالية مقديشو,internationalNews,False,0.7693
+BB-middleEast-962-20180905,BBC,middleEast,"مقص الرقيب في التلفزيون الإيراني ""يطال الجواميس""",مقص الرقيب في التلفزيون الايراني يطال الجواميس,internationalNews,False,0.3912
+BB-sport-117-20180417,BBC,sport,كيف هرب اللاعبون الجزائريون من فرنسا للالتحاق بالثورة قبل 60 عاما,كيف هرب اللاعبون الجزائريون من فرنسا للالتحاق بالثورة قبل 60 عاما,internationalNews,False,0.4326
+BB-sport-190-20180605,BBC,sport,إصابة محمد صلاح في امتحان بكلية الحقوق في سوريا,اصابة محمد صلاح في امتحان بكلية الحقوق في سوريا,middleEast,False,0.6641
+BB-sport-296-20180725,BBC,sport,"أردوغان: ""السلوك العنصري"" الذي تعرض له مسعود أوزيل غير مقبول",اردوغان السلوك العنصري الذي تعرض له مسعود اوزيل غير مقبول,culture,False,0.4477
+BB-sport-338-20180819,BBC,sport,"دعوة لحظر دخول النساء لـ""مكان مقدس"" بملعب كرة قدم في روما",دعوة لحظر دخول النساء مكان مقدس بملعب كرة قدم في روما,middleEast,False,0.622
+BB-sport-48-20180223,BBC,sport,الدوري الأوروبي: مقتل شرطي في اشتباكات بين مشجعي اتليتيك بيلباو وسبارتاك موسكو,الدوري الاوروبي مقتل شرطي في اشتباكات بين مشجعي اتليتيك بيلباو وسبارتاك موسكو,internationalNews,False,0.3909
+BB-technology-160-20180419,BBC,technology,"الآباء ""يندمون على قرار الإنجاب"" كالأمهات",الاباء يندمون على قرار الانجاب كالامهات,internationalNews,False,0.6051
+BB-technology-188-20180502,BBC,technology,لماذا ترتفع معدلات الانتحار بين الشباب في العالم؟,لماذا ترتفع معدلات الانتحار بين الشباب في العالم,economy,False,0.4744
+BB-technology-189-20180503,BBC,technology,محققون: إغلاق شركة كامبريدج أناليتكا لن يوقف التحقيق معها,محققون اغلاق شركة كامبريدج اناليتكا لن يوقف التحقيق معها,internationalNews,False,0.6229
+BB-technology-190-20180504,BBC,technology,مخاوف من عودة تفشي الكوليرا في اليمن خلال شهر رمضان,مخاوف من عودة تفشي الكوليرا في اليمن خلال شهر رمضان,internationalNews,False,0.4075
+BB-technology-200-20180508,BBC,technology,"السلطات البريطانية تطالب ""كيمبردج أناليتيكا"" بتسليم بيانات خاصة بمواطن أمريكي",السلطات البريطانية تطالب كيمبردج اناليتيكا بتسليم بيانات خاصة بمواطن امريكي,internationalNews,False,0.7837
+BB-technology-239-20180526,BBC,technology,أنثى مخلوق غريب تحير خبراء الحياة البرية في أمريكا,انثى مخلوق غريب تحير خبراء الحياة البرية في امريكا,internationalNews,False,0.4139
+BB-technology-273-20180615,BBC,technology,"""لماذا ترغب ابنتي في استئصال الرحم في سن الخامسة عشرة؟""",لماذا ترغب ابنتي في استئصال الرحم في سن الخامسة عشرة,internationalNews,False,0.4179
+BB-technology-295-20180630,BBC,technology,ظهور قرش أبيض عملاق قبالة سواحل اسبانيا لأول مرة منذ 40 عاماً,ظهور قرش ابيض عملاق قبالة سواحل اسبانيا لاول مرة منذ 40 عاما,internationalNews,False,0.3204
+BB-technology-297-20180702,BBC,technology,"للمهددات بالعقم: ""مبيض صناعي"" للحفاظ على الخصوبة",للمهددات بالعقم مبيض صناعي للحفاظ على الخصوبة,internationalNews,False,0.4229
+BB-technology-344-20180807,BBC,technology,الفنانة إليسا تكشف عن تعافيها من سرطان الثدي,الفنانة اليسا تكشف عن تعافيها من سرطان الثدي,culture,False,0.8319
+BB-technology-351-20180810,BBC,technology,تغريم موقع بريطاني باع بيانات مستخدمين لحزب العمال,تغريم موقع بريطاني باع بيانات مستخدمين لحزب العمال,internationalNews,False,0.4619
+BB-technology-358-20180815,BBC,technology,فيسبوك تبرم صفقة لبث مباريات الدوري الإسباني,فيسبوك تبرم صفقة لبث مباريات الدوري الاسباني,sport,False,0.8881
+BB-technology-36-20180202,BBC,technology,ارتفاع أرباح أبل رغم انخفاض مبيعات آي فون إكس,ارتفاع ارباح ابل رغم انخفاض مبيعات اي فون اكس,economy,False,0.8364
+BB-technology-370-20180902,BBC,technology,8 أساليب لتعزيز قدراتك العقلية,8 اساليب لتعزيز قدراتك العقلية,economy,False,0.5071
+BB-technology-386-20180825,BBC,technology,"أول سائق سيارة أجرة "" أصم "" في كوريا الجنوبية",اول سائق سيارة اجرة اصم في كوريا الجنوبية,internationalNews,False,0.9704
+BB-technology-424-20180918,BBC,technology,تطبيق يوفر الطعام للفقراء ويحارب الجوع في نيجيريا,تطبيق يوفر الطعام للفقراء ويحارب الجوع في نيجيريا,internationalNews,False,0.6439
+BB-technology-61-20180304,BBC,technology,هل تتعرض صناعة الهواتف النقالة لعوائق؟,هل تتعرض صناعة الهواتف النقالة لعوائق,economy,False,0.6144
+BB-technology-80-20180314,BBC,technology,ستيفن هوكينغ: نبذة عن السفير الشعبي للعلوم,ستيفن هوكينغ نبذة عن السفير الشعبي للعلوم,internationalNews,False,0.423
+CN-economy-1-20180213,CNN,economy,"شركة ""Vue"" تخطط لافتتاح 30 صالة سينما في السعودية",شركة vue تخطط لافتتاح 30 صالة سينما في السعودية,culture,False,0.664
+CN-economy-157-20180810,CNN,economy,مواهب وشركات ناشئة سعودية تتصدر المشاركات في حكايا مسك 2018,مواهب وشركات ناشئة سعودية تتصدر المشاركات في حكايا مسك 2018,middleEast,False,0.3438
+CN-economy-169-20180812,CNN,economy,"أردوغان: نقول ""مع السلامة"" لمن يفرط بشراكته الاستراتيجية مع تركيا",اردوغان نقول مع السلامة لمن يفرط بشراكته الاستراتيجية مع تركيا,internationalNews,False,0.8816
+CN-economy-172-20180813,CNN,economy,ما حقيقة إعلان أردوغان وضع اليد على ودائع الأتراك؟,ما حقيقة اعلان اردوغان وضع اليد على ودائع الاتراك,internationalNews,False,0.5226
+CN-economy-266-20180906,CNN,economy,أمريكا تعاقب مبرمجا وكيانا كوريا شماليا لضلوعهما في هجمات إلكترونية,امريكا تعاقب مبرمجا وكيانا كوريا شماليا لضلوعهما في هجمات الكترونية,internationalNews,False,0.8939
+CN-economy-28-20180222,CNN,economy,"العسكر لـCNN: منظومة ""الحلال"" السعودية ستؤمن وظائف وقيادة عالمية",العسكر cnn منظومة الحلال السعودية ستؤمن وظائف وقيادة عالمية,middleEast,False,0.6209
+CN-economy-282-20180908,CNN,economy,"ما حكاية ""سلطان الذهب"" الذي تحاكمه إيران؟",ما حكاية سلطان الذهب الذي تحاكمه ايران,middleEast,False,0.657
+CN-economy-312-20180911,CNN,economy,النساء أكثر معاناة من انعدام الأمن الغذائي مقارنة بالرجال,النساء اكثر معاناة من انعدام الامن الغذائي مقارنة بالرجال,technology,False,0.5368
+CN-economy-314-20180911,CNN,economy,11 سبتمبر .. كم كانت تكلفة الإرهاب على أمريكا والعالم؟,11 سبتمبر كم كانت تكلفة الارهاب على امريكا والعالم,internationalNews,False,0.6606
+CN-economy-379-20181008,CNN,economy,تعرضت لخلل أمني ولم تزاحم عمالقة التواصل الاجتماعي.. وقف غوغل بلس,تعرضت لخلل امني ولم تزاحم عمالقة التواصل الاجتماعي وقف غوغل بلس,technology,False,0.9287
+CN-economy-411-20181011,CNN,economy,خامنئي: ضعف القدرة الشرائیة يمس حیاة جزء كبیر من الإيرانيين,خامنئي ضعف القدرة الشرائية يمس حياة جزء كبير من الايرانيين,middleEast,False,0.5788
+CN-economy-413-20181011,CNN,economy,قرقاش: الحملة الشرسة على السعودية متوقعة.. ونجاحها الخيار الأول للمنطقة,قرقاش الحملة الشرسة على السعودية متوقعة ونجاحها الخيار الاول للمنطقة,middleEast,False,0.7039
+CN-economy-449-20181016,CNN,economy,"شركة تحول شيفروليه ""كورفيت"" الى سيارة كهربائية بسرعة جنونية",شركة تحول شيفروليه كورفيت الى سيارة كهربائية بسرعة جنونية,technology,False,0.4537
+CN-economy-48-20180311,CNN,economy,خالد الرميحي لـCNN: البحرين تطور المالية الذكية لنستبق تبدلات العالم,خالد الرميحي cnn البحرين تطور المالية الذكية لنستبق تبدلات العالم,technology,False,0.5559
+CN-economy-52-20180313,CNN,economy,"شاهد.. وصول 3 آلاف بقرة من أمريكا إلى قطر لمواجهة تداعيات ""مقاطعة"" الدول الأربع",شاهد وصول 3 الاف بقرة من امريكا الى قطر لمواجهة تداعيات مقاطعة الدول الاربع,middleEast,False,0.8097
+CN-economy-8-20180209,CNN,economy,أمير قطر يوجه بتقديم 9 ملايين دولار كمساعدات لغزة,امير قطر يوجه بتقديم 9 ملايين دولار كمساعدات لغزة,middleEast,False,0.6498
+CN-economy-89-20180427,CNN,economy,"""صب واي"" بصدد إغلاق 500 فرع بأمريكا",صب واي بصدد اغلاق 500 فرع بامريكا,internationalNews,False,0.5966
+CN-internationalNews-103-20180312,CNN,internationalNews,"كيف ربط الشيرازي ""ولاية الفقيه"" بحكم فرعون قبل اعتقاله بإيران؟",كيف ربط الشيرازي ولاية الفقيه بحكم فرعون قبل اعتقاله بايران,middleEast,False,0.6366
+CN-internationalNews-180-20180324,CNN,internationalNews,يفضل قصف إيران.. من هو مستشار ترامب الجديد للأمن القومي؟,يفضل قصف ايران من هو مستشار ترامب الجديد للامن القومي,middleEast,False,0.8346
+CN-internationalNews-205-20180401,CNN,internationalNews,شاهد.. شاب يصاب بنزيف في الدماغ ويفقد سمعه بسبب لكمة خارج حانة,شاهد شاب يصاب بنزيف في الدماغ ويفقد سمعه بسبب لكمة خارج حانة,sport,False,0.3146
+CN-internationalNews-235-20180411,CNN,internationalNews,اندونيسيا.. عشرات الوفيات جراء تناول خمور فاسدة,اندونيسيا عشرات الوفيات جراء تناول خمور فاسدة,technology,False,0.4168
+CN-internationalNews-330-20180509,CNN,internationalNews,"شاهد.. فرنسا: الاتفاق النووي مع إيران ""لم يمت"" بانسحاب أمريكا",شاهد فرنسا الاتفاق النووي مع ايران لم يمت بانسحاب امريكا,middleEast,False,0.6818
+CN-internationalNews-350-20180513,CNN,internationalNews,محلل إيراني لـCNN: عدم انسحاب طهران من الاتفاق النووي مباشرة مدروس.. وهذه الأسباب,محلل ايراني cnn عدم انسحاب طهران من الاتفاق النووي مباشرة مدروس وهذه الاسباب,middleEast,False,0.6327
+CN-internationalNews-402-20180526,CNN,internationalNews,"""الجاسوس ذو التسعة أرواح"".. نشأ بالسعودية وبات أهم عميل للـMI6 داخل القاعدة",الجاسوس ذو التسعة ارواح نشا بالسعودية وبات اهم عميل mi6 داخل القاعدة,economy,False,0.3604
+CN-internationalNews-41-20180227,CNN,internationalNews,"موقوف ثامن في قضايا ""الفساد"" المتعلقة بنتنياهو",موقوف ثامن في قضايا الفساد المتعلقة بنتنياهو,middleEast,False,0.5723
+CN-internationalNews-434-20180605,CNN,internationalNews,مؤسس ستاربكس يستقيل من منصبه.. فهل يستعد لرئاسة أمريكا؟,مؤسس ستاربكس يستقيل من منصبه فهل يستعد لرئاسة امريكا,economy,False,0.3744
+CN-internationalNews-549-20180901,CNN,internationalNews,هكذا ختم كلينتون كلمته خلال جنازة أريتا فرانكلين,هكذا ختم كلينتون كلمته خلال جنازة اريتا فرانكلين,culture,False,0.7285
+CN-internationalNews-566-20180906,CNN,internationalNews,بيان مشترك من قادة 5 دول بشأن اعتداء سالزبري.. ماذا طلبوا من روسيا؟,بيان مشترك من قادة 5 دول بشان اعتداء سالزبري ماذا طلبوا من روسيا,middleEast,False,0.5464
+CN-internationalNews-623-20180930,CNN,internationalNews,حدث في 30 سبتمبر.. الشيكل عملة إسرائيل وتسليم خاطف الطائرة المصرية,حدث في 30 سبتمبر الشيكل عملة اسرائيل وتسليم خاطف الطائرة المصرية,middleEast,False,0.76
+CN-internationalNews-656-20181008,CNN,internationalNews,رأي: ما الذي سيصادق عليه خامنئي بعد قانون مكافحة تمويل الإرهاب؟,راي ما الذي سيصادق عليه خامنئي بعد قانون مكافحة تمويل الارهاب,middleEast,False,0.8187
+CN-internationalNews-698-20181013,CNN,internationalNews,أم تحمي طفلتها بجسدها من عاصفة البرد,ام تحمي طفلتها بجسدها من عاصفة البرد,technology,False,0.4774
+CN-internationalNews-722-20181017,CNN,internationalNews,دي ميستورا يتنحى عن منصبه: أسباب شخصية بحتة,دي ميستورا يتنحى عن منصبه اسباب شخصية بحتة,sport,False,0.423
+CN-internationalNews-98-20180312,CNN,internationalNews,حكم أبدي.. الرئيس الصيني يعزز نفوذه,حكم ابدي الرئيس الصيني يعزز نفوذه,middleEast,False,0.5234
+CN-middleEast-1000-20180522,CNN,middleEast,السلطة الفلسطينية تلجأ إلى المحكمة الجنائية الدولية لمقاضاة إسرائيل,السلطة الفلسطينية تلجا الى المحكمة الجنائية الدولية لمقاضاة اسرائيل,internationalNews,False,0.8454
+CN-middleEast-1093-20180603,CNN,middleEast,المسعفة رزان النجار.. رحلت وبقيت ابتسامتها على جدران حيها,المسعفة رزان النجار رحلت وبقيت ابتسامتها على جدران حيها,culture,False,0.3898
+CN-middleEast-1127-20180606,CNN,middleEast,"وزير خارجية فرنسا: إيران تخاطر في اللعب بـ ""الخط الأحمر""",وزير خارجية فرنسا ايران تخاطر في اللعب الخط الاحمر,internationalNews,False,0.8831
+CN-middleEast-1156-20180809,CNN,middleEast,"قبل انتهاء ولايته.. رئيس كولومبيا يفجر مفاجأة ويعترف بـ""دولة فلسطين""",قبل انتهاء ولايته رئيس كولومبيا يفجر مفاجاة ويعترف دولة فلسطين,internationalNews,False,0.8366
+CN-middleEast-1160-20180809,CNN,middleEast,شاهد.. لحظة استهداف مركز سعيد المسحال الثقافي في غزة,شاهد لحظة استهداف مركز سعيد المسحال الثقافي في غزة,internationalNews,False,0.8836
+CN-middleEast-1190-20180812,CNN,middleEast,هكذا كسب ترامب ود إسرائيل فقاطعه الفلسطينيون؟,هكذا كسب ترامب ود اسرائيل فقاطعه الفلسطينيون,internationalNews,False,0.6828
+CN-middleEast-121-20180227,CNN,middleEast,"تركيا: قرار التشيك بإطلاق سراح صالح مسلم ""دعم للإرهاب""",تركيا قرار التشيك باطلاق سراح صالح مسلم دعم للارهاب,internationalNews,False,0.8207
+CN-middleEast-1218-20180815,CNN,middleEast,قطر تدعم اقتصاد تركيا بـ15 مليار دولار: نرد الإحسان بأحسن منه,قطر تدعم اقتصاد تركيا 15 مليار دولار نرد الاحسان باحسن منه,economy,False,0.9973
+CN-middleEast-122-20180228,CNN,middleEast,مراسلتنا عن تجربتها لرحلة التهريب إلى أوروبا: الاغتصاب جزء من الخطة,مراسلتنا عن تجربتها لرحلة التهريب الى اوروبا الاغتصاب جزء من الخطة,internationalNews,False,0.7983
+CN-middleEast-123-20180228,CNN,middleEast,بعد الفيتو الروسي.. أمريكا وبريطانيا وفرنسا وألمانيا تحذر إيران من تسليح الحوثي,بعد الفيتو الروسي امريكا وبريطانيا وفرنسا والمانيا تحذر ايران من تسليح الحوثي,internationalNews,False,0.7731
+CN-middleEast-127-20180227,CNN,middleEast,إسرائيل تجمّد قراراتها حول كنائس القدس وممتلكاتها,اسرائيل تجمد قراراتها حول كنائس القدس وممتلكاتها,internationalNews,False,0.4863
+CN-middleEast-1271-20180902,CNN,middleEast,خامنئي يستبعد وقوع حرب ويطالب الجيش بالاستعداد,خامنئي يستبعد وقوع حرب ويطالب الجيش بالاستعداد,internationalNews,False,0.8699
+CN-middleEast-1278-20180902,CNN,middleEast,"آل جابر: هذا ما يؤكده قبول ""التحالف"" لنتائج تقرير الـUN حول اليمن",ال جابر هذا ما يؤكده قبول التحالف لنتائج تقرير un حول اليمن,internationalNews,False,0.8846
+CN-middleEast-1329-20180909,CNN,middleEast,"طليقة القرضاوي تتحدث عن تقرير ""إجبارها على مشاهدة فيلم إباحي ليلة الزفاف""",طليقة القرضاوي تتحدث عن تقرير اجبارها على مشاهدة فيلم اباحي ليلة الزفاف,culture,False,0.8418
+CN-middleEast-1400-20181003,CNN,middleEast,"بوتين: سكريبال ""خدعة"" و""خان"" روسيا",بوتين سكريبال خدعة و خان روسيا,internationalNews,False,0.9944
+CN-middleEast-1422-20181004,CNN,middleEast,علاء مبارك ينشر فيديو عن والده في الذكرى 45 لحرب أكتوبر.. بماذا غرد؟,علاء مبارك ينشر فيديو عن والده في الذكرى 45 لحرب اكتوبر بماذا غرد,internationalNews,False,0.5113
+CN-middleEast-1428-20181006,CNN,middleEast,"السيسي وزوجته يستقبلان ميلانيا ترامب بـ""حفاوة""",السيسي وزوجته يستقبلان ميلانيا ترامب حفاوة,internationalNews,False,0.8751
+CN-middleEast-1567-20181016,CNN,middleEast,ترامب: ليس لدي أطماع مالية في السعودية وروسيا,ترامب ليس لدي اطماع مالية في السعودية وروسيا,economy,False,0.4347
+CN-middleEast-178-20180305,CNN,middleEast,"ضجة في مصر بعد حبس الإعلامي خيري رمضان على خلفية روايته عن ""معاناة زوجة ضابط شرطة""",ضجة في مصر بعد حبس الاعلامي خيري رمضان على خلفية روايته عن معاناة زوجة ضابط شرطة,culture,False,0.7252
+CN-middleEast-205-20180307,CNN,middleEast,معارضون بريطانيون يطالبون بوقف تصدير الأسلحة للرياض بسبب اليمن,معارضون بريطانيون يطالبون بوقف تصدير الاسلحة للرياض بسبب اليمن,internationalNews,False,0.712
+CN-middleEast-208-20180307,CNN,middleEast,رئيسة وزراء بريطانيا: سنناقش حقوق الإنسان مع ولي العهد السعودي,رئيسة وزراء بريطانيا سنناقش حقوق الانسان مع ولي العهد السعودي,internationalNews,False,0.5884
+CN-middleEast-238-20180310,CNN,middleEast,اقتحام السفارة الإيرانية في لندن.. طهران تتهم بريطانيا بالتقصير والتراخي,اقتحام السفارة الايرانية في لندن طهران تتهم بريطانيا بالتقصير والتراخي,internationalNews,False,0.9424
+CN-middleEast-333-20180322,CNN,middleEast,"حماس: مقتل ""المطلوب الرئيسي"" في تفجير موكب رئيس الوزراء.. وعباس يطالبها بتسليم غزة",حماس مقتل المطلوب الرئيسي في تفجير موكب رئيس الوزراء وعباس يطالبها بتسليم غزة,internationalNews,False,0.5448
+CN-middleEast-369-20180325,CNN,middleEast,"مصر عن ترحيل مراسلة ""التايمز"" البريطانية: ارتكبت مخالفتين صارختين",مصر عن ترحيل مراسلة التايمز البريطانية ارتكبت مخالفتين صارختين,culture,False,0.3522
+CN-middleEast-414-20180329,CNN,middleEast,العذبة عن زيارة أمير قطر لروسيا: بوتين يرى بتميم ممثلا للإسلام.. وخلفان يسخر,العذبة عن زيارة امير قطر لروسيا بوتين يرى بتميم ممثلا للاسلام وخلفان يسخر,internationalNews,False,0.8077
+CN-middleEast-5-20180218,CNN,middleEast,"نتنياهو: إيران تسعى إلى ""السيطرة على العالم""",نتنياهو ايران تسعى الى السيطرة على العالم,internationalNews,False,0.6334
+CN-middleEast-504-20180407,CNN,middleEast,رئيس هيئة الترفيه السعودية لـCNN: مجتمعنا منفتح جدا ومدننا الكبرى ستصبح مثل أي مدن عالمية,رئيس هيئة الترفيه السعودية cnn مجتمعنا منفتح جدا ومدننا الكبرى ستصبح مثل اي مدن عالمية,economy,False,0.4926
+CN-middleEast-519-20180408,CNN,middleEast,أردوغان للغرب: وجوهكم تلطخت بدماء الأبرياء.. ولا يحق لكم أن تشتكوا من الإرهاب,اردوغان للغرب وجوهكم تلطخت بدماء الابرياء ولا يحق لكم ان تشتكوا من الارهاب,internationalNews,False,0.4804
+CN-middleEast-543-20180409,CNN,middleEast,ترامب: قرارات حاسمة ستتخذ حول سوريا خلال 24 إلى 48 ساعة,ترامب قرارات حاسمة ستتخذ حول سوريا خلال 24 الى 48 ساعة,internationalNews,False,0.6095
+CN-middleEast-561-20180410,CNN,middleEast,شاهد.. أمير قطر يلتقي بترامب في واشنطن,شاهد امير قطر يلتقي بترامب في واشنطن,internationalNews,False,0.8808
+CN-middleEast-604-20180414,CNN,middleEast,الرئاسة الفرنسية تنشر فيديو لمشاركة مقاتلاتها بضربة سوريا,الرئاسة الفرنسية تنشر فيديو لمشاركة مقاتلاتها بضربة سوريا,internationalNews,False,0.5664
+CN-middleEast-735-20180426,CNN,middleEast,عاصفة غبار كثيف على الرياض.. وناشطون: اللهم إنا نسألك خيرها,عاصفة غبار كثيف على الرياض وناشطون اللهم انا نسالك خيرها,sport,False,0.3445
+CN-middleEast-746-20180427,CNN,middleEast,ترامب: ربما أحضر افتتاح السفارة بالقدس.. ولن أسمح لإيران بأسلحة نووية,ترامب ربما احضر افتتاح السفارة بالقدس ولن اسمح لايران باسلحة نووية,internationalNews,False,0.519
+CN-middleEast-783-20180502,CNN,middleEast,قطر تعلن عن تضامنها مع المغرب بعد قطع العلاقات الدبلوماسية مع إيران,قطر تعلن عن تضامنها مع المغرب بعد قطع العلاقات الدبلوماسية مع ايران,internationalNews,False,0.6561
+CN-middleEast-802-20180503,CNN,middleEast,"السعودية تطلق ""جودة الحياة 2020"" بـ 130 مليار ريال.. إليكم أبرز أهدافه",السعودية تطلق جودة الحياة 2020 130 مليار ريال اليكم ابرز اهدافه,economy,False,0.9562
+CN-middleEast-830-20180507,CNN,middleEast,الحريري: الانتخابات منحتنا 21 مقعدا في البرلمان.. والتحالف مع عون مستمر,الحريري الانتخابات منحتنا 21 مقعدا في البرلمان والتحالف مع عون مستمر,internationalNews,False,0.7723
+CN-middleEast-832-20180507,CNN,middleEast,"ترامب: لا نحتاج لـ""دبلوماسية الظل"" التي اتبعها كيري في الاتفاق النووي",ترامب لا نحتاج دبلوماسية الظل التي اتبعها كيري في الاتفاق النووي,internationalNews,False,0.7583
+CN-middleEast-906-20180513,CNN,middleEast,فريق كرة قدم إسرائيلي يغير اسمه ليحمل اسم الرئيس الأمريكي ترامب,فريق كرة قدم اسرائيلي يغير اسمه ليحمل اسم الرئيس الامريكي ترامب,internationalNews,False,0.5471
+CN-middleEast-917-20180514,CNN,middleEast,صهر ترامب في افتتاح السفارة: الرئيس الأمريكي وعد وأوفى,صهر ترامب في افتتاح السفارة الرئيس الامريكي وعد واوفى,internationalNews,False,0.9545
+CN-middleEast-98-20180225,CNN,middleEast,شاهد.. اعتقال لبناني وزوجته بعد قتل عاملة فلبينية بالكويت,شاهد اعتقال لبناني وزوجته بعد قتل عاملة فلبينية بالكويت,internationalNews,False,0.5102
+CN-sport-133-20180321,CNN,sport,"قطر وسوريا والعراق يجتمعون في بطولة ""الصداقة الدولية""",قطر وسوريا والعراق يجتمعون في بطولة الصداقة الدولية,middleEast,False,0.7514
+CN-sport-170-20180331,CNN,sport,بث مباشر لكأس دبي العالمي للخيول.. السباق الأغنى في العالم,بث مباشر لكاس دبي العالمي للخيول السباق الاغنى في العالم,economy,False,0.5895
+CN-sport-25-20180220,CNN,sport,تقرير: منزل كوتينيو يتعرض للسرقة والشرطة تسحب سيارته في نفس اليوم,تقرير منزل كوتينيو يتعرض للسرقة والشرطة تسحب سيارته في نفس اليوم,internationalNews,False,0.5679
+CN-sport-276-20180507,CNN,sport,إعادة مباراة في دوري الأمير محمد بن سلمان بسبب خطأ تحكيمي,اعادة مباراة في دوري الامير محمد بن سلمان بسبب خطا تحكيمي,middleEast,False,0.4825
+CN-sport-35-20180221,CNN,sport,ماذا قال أحمد المحمدي عن محمد صلاح ومجدي عبد الغني؟,ماذا قال احمد المحمدي عن محمد صلاح ومجدي عبد الغني,culture,False,0.8837
+CN-sport-79-20180307,CNN,sport,متحدث باسم حكومة بريطانيا لـCNN: قد نقاطع المونديال إذا ثبت تورط روسيا بتسميم سكريبال,متحدث باسم حكومة بريطانيا cnn قد نقاطع المونديال اذا ثبت تورط روسيا بتسميم سكريبال,internationalNews,False,0.8056
+CN-sport-96-20180313,CNN,sport,"أبوتريكة ينشر تغريدة بأعلام مصر.. وهنيدي يرد ""ترجع بالسلامة يا حبيب الناس""",ابوتريكة ينشر تغريدة باعلام مصر وهنيدي يرد ترجع بالسلامة يا حبيب الناس,culture,False,0.4003
+CN-technology-1-20180217,CNN,technology,"""بوي"".. حارس مياه منزلك الشخصي",بوي حارس مياه منزلك الشخصي,sport,False,0.4888
+CN-technology-46-20180305,CNN,technology,"تعرفوا على أيمن الحريري.. الملياردير اللبناني وراء تطبيق ""Vero"" الشهير",تعرفوا على ايمن الحريري الملياردير اللبناني وراء تطبيق vero الشهير,internationalNews,False,0.4866
+CN-technology-7-20180210,CNN,technology,شاهد كيف يصنّع الجلد وحرير العناكب بالخميرة!,شاهد كيف يصنع الجلد وحرير العناكب بالخميرة,internationalNews,False,0.4479
+CN-technology-94-20180424,CNN,technology,من صحراء إلى مدينة تضم أكبر شركات التكنولوجيا في الهند,من صحراء الى مدينة تضم اكبر شركات التكنولوجيا في الهند,internationalNews,False,0.7772
+FR-culture-11-20180125,France24,culture,متحف اللوفر في باريس يغلق جناح الفنون الإسلامية تحسبا للفيضانات,متحف اللوفر في باريس يغلق جناح الفنون الاسلامية تحسبا للفيضانات,internationalNews,False,0.7002
+FR-culture-124-20180803,France24,culture,"جثمان الفنانة مي سكاف يوارى الثرى قرب باريس بانتظار العودة إلى ""سوريا العظيمة""",جثمان الفنانة مي سكاف يوارى الثرى قرب باريس بانتظار العودة الى سوريا العظيمة,middleEast,False,0.5915
+FR-culture-32-20180326,France24,culture,الجزائري كمال داود يفوز مناصفة مع كاتب أمريكي بجائزة البحر المتوسط الأدبية الفرنسية,الجزائري كمال داود يفوز مناصفة مع كاتب امريكي بجائزة البحر المتوسط الادبية الفرنسية,internationalNews,False,0.523
+FR-culture-52-20180424,France24,culture,جواد الأسدي: السلطات العربية تقتل المسرح بدم بارد,جواد الاسدي السلطات العربية تقتل المسرح بدم بارد,middleEast,False,0.9108
+FR-internationalNews-1005-20180428,France24,internationalNews,الفيلق الأجنبي.. استثناء فرنسي,الفيلق الاجنبي استثناء فرنسي,technology,False,0.3277
+FR-internationalNews-1019-20180501,France24,internationalNews,الأول من مايو.. ما هي الدول التي تحتفل بعيد العمال وتلك التي تحظره؟,الاول من مايو ما هي الدول التي تحتفل بعيد العمال وتلك التي تحظره,middleEast,False,0.3943
+FR-internationalNews-1041-20180502,France24,internationalNews,المغرب.. المقاطعة الاقتصادية شكل جديد من الاحتجاج!!,المغرب المقاطعة الاقتصادية شكل جديد من الاحتجاج,economy,False,0.5712
+FR-internationalNews-1073-20180504,France24,internationalNews,الاتفاق النووي الإيراني... ومصير المنطقة برمتها؟,الاتفاق النووي الايراني ومصير المنطقة برمتها,middleEast,False,0.8037
+FR-internationalNews-1117-20180507,France24,internationalNews,قلق حيال مكان وجود الشيخة لطيفة آل مكتوم,قلق حيال مكان وجود الشيخة لطيفة ال مكتوم,sport,False,0.3608
+FR-internationalNews-1184-20180511,France24,internationalNews,مهرجان كان.. لقاء مع المخرج المصري أبو بكر شوقي,مهرجان كان لقاء مع المخرج المصري ابو بكر شوقي,culture,False,0.9921
+FR-internationalNews-1185-20180511,France24,internationalNews,الشرق الأوسط والحرب على الأبواب!!,الشرق الاوسط والحرب على الابواب,economy,False,0.6168
+FR-internationalNews-1205-20180512,France24,internationalNews,"شركة ""سناب شات"" تتراجع عن إدخال تعديلات بسبب غضب المستخدمين",شركة سناب شات تتراجع عن ادخال تعديلات بسبب غضب المستخدمين,technology,False,0.9289
+FR-internationalNews-1261-20180515,France24,internationalNews,النزاع الإسرائيلي-الفلسطيني: هل انتهى حل الدولتين؟,النزاع الاسرائيلي الفلسطيني هل انتهى حل الدولتين,middleEast,False,0.7763
+FR-internationalNews-1321-20180518,France24,internationalNews,"الدار البيضاء: نساء يؤكدن تعرضهن ""لاعتداءات جنسية"" من الصحفي المغربي توفيق بوعشرين",الدار البيضاء نساء يؤكدن تعرضهن لاعتداءات جنسية من الصحفي المغربي توفيق بوعشرين,middleEast,False,0.5194
+FR-internationalNews-1384-20180522,France24,internationalNews,"معرض ""ذاكرة حقيبة"" في باريس للفنان السوري علاء حمامة",معرض ذاكرة حقيبة في باريس للفنان السوري علاء حمامة,culture,False,0.9397
+FR-internationalNews-1436-20180525,France24,internationalNews,تشريعات حماية البيانات الشخصية على مواقع التواصل الاجتماعي تدخل حيز التنفيذ,تشريعات حماية البيانات الشخصية على مواقع التواصل الاجتماعي تدخل حيز التنفيذ,technology,False,0.668
+FR-internationalNews-1444-20180525,France24,internationalNews,إخلاء سبيل هارفي واينستين بكفالة بعد أن وجهت له أولى الاتهامات بالاغتصاب,اخلاء سبيل هارفي واينستين بكفالة بعد ان وجهت له اولى الاتهامات بالاغتصاب,culture,False,0.8962
+FR-internationalNews-1471-20180526,France24,internationalNews,"محاور مع فهد العرابي الحارثي: المجتمع و""تحديات التغيير"" في السعودية",محاور مع فهد العرابي الحارثي المجتمع و تحديات التغيير في السعودية,middleEast,False,0.7042
+FR-internationalNews-1480-20180525,France24,internationalNews,برنامج الحكومة الائتلافية الإيطالية المقبلة يقلق أسواق المال والاتحاد الأوروبي,برنامج الحكومة الائتلافية الايطالية المقبلة يقلق اسواق المال والاتحاد الاوروبي,economy,False,0.9415
+FR-internationalNews-1512-20180529,France24,internationalNews,باريس: الأطراف الليبية تتفق على تنظيم انتخابات رئاسية وتشريعية في 10 ديسمبر,باريس الاطراف الليبية تتفق على تنظيم انتخابات رئاسية وتشريعية في 10 ديسمبر,middleEast,False,0.8992
+FR-internationalNews-1771-20180611,France24,internationalNews,سوريا: هل ما زال الائتلاف يمثل السوريين؟,سوريا هل ما زال الائتلاف يمثل السوريين,middleEast,False,0.9834
+FR-internationalNews-1779-20180612,France24,internationalNews,"الجزائر: السجن مع وقف التنفيذ بحق أتباع للطائفة الأحمدية بتهمة ""الإساءة"" للإسلام",الجزائر السجن مع وقف التنفيذ بحق اتباع للطائفة الاحمدية بتهمة الاساءة للاسلام,middleEast,False,0.7899
+FR-internationalNews-1788-20180613,France24,internationalNews,الاتحاد الإسباني يقيل لوبيتيغي من تدريب المنتخب عشية انطلاق مونديال 2018,الاتحاد الاسباني يقيل لوبيتيغي من تدريب المنتخب عشية انطلاق مونديال 2018,sport,False,0.9944
+FR-internationalNews-1794-20180613,France24,internationalNews,لماذا الحُديدة الآن، وما الثمن الإنساني؟,لماذا الحديدة الان وما الثمن الانساني,middleEast,False,0.824
+FR-internationalNews-1796-20180613,France24,internationalNews,المغرب.. قضية بوعشرين: عندما تأكل الصحافة أبناءها,المغرب قضية بوعشرين عندما تاكل الصحافة ابناءها,middleEast,False,0.3441
+FR-internationalNews-1849-20180614,France24,internationalNews,"المرأة والفنون.. ""هـويات دائمة"": حـين تـتـحول قـذائـف الـحرب إلى قطع فنية",المراة والفنون هويات دائمة حين تتحول قذائف حرب الى قطع فنية,culture,False,0.4619
+FR-internationalNews-1850-20180616,France24,internationalNews,مونديال روسيا: المنتخب الفرنسي يستهل مشاركته بفوز صعب على أستراليا,مونديال روسيا المنتخب الفرنسي يستهل مشاركته بفوز صعب على استراليا,sport,False,0.992
+FR-internationalNews-1864-20180615,France24,internationalNews,بطولة كأس العالم 2018: الرابح والخاسر اقتصاديا,بطولة كاس العالم 2018 الرابح والخاسر اقتصاديا,sport,False,0.9512
+FR-internationalNews-1945-20180621,France24,internationalNews,"ليبيا: حفتر يعلن بدء هجوم ""لتطهير"" الهلال النفطي واستعادة منشأتين",ليبيا حفتر يعلن بدء هجوم لتطهير الهلال النفطي واستعادة منشاتين,middleEast,False,0.6809
+FR-internationalNews-1950-20180621,France24,internationalNews,مونديال روسيا: أستراليا تبقي على حظوظها في التأهل إلى ثمن النهائي بعد تعادلها مع الدانمارك,مونديال روسيا استراليا تبقي على حظوظها في التاهل الى ثمن النهائي بعد تعادلها مع الدانمارك,sport,False,0.9766
+FR-internationalNews-20-20180219,France24,internationalNews,المواجهة بين إسرائيل وإيران... وخطر ذلك على المنطقة؟,المواجهة بين اسرائيل وايران وخطر ذلك على المنطقة,middleEast,False,0.8708
+FR-internationalNews-2005-20180625,France24,internationalNews,مباشر: منتخب مصر يواجه نظيره السعودي في رحلة البحث عن فوزه الأول بكأس العالم,مباشر منتخب مصر يواجه نظيره السعودي في رحلة البحث عن فوزه الاول بكاس العالم,sport,False,0.9612
+FR-internationalNews-2052-20180628,France24,internationalNews,المكسيك: انتخابات رئاسية بنكهة المونديال ومرشح اليسار أندرس مانويل الأوفر حظا,المكسيك انتخابات رئاسية بنكهة المونديال ومرشح اليسار اندرس مانويل الاوفر حظا,sport,False,0.4969
+FR-internationalNews-2056-20180628,France24,internationalNews,"نصف مليون فلسطيني سيحرم من الدراسة بسبب أزمة تمويل وكالة ""الأونروا""",نصف مليون فلسطيني سيحرم من الدراسة بسبب ازمة تمويل وكالة الاونروا,middleEast,False,0.8936
+FR-internationalNews-2084-20180630,France24,internationalNews,كندا تفرض رسوما على منتجات أمريكية بينها الفولاذ والألمنيوم,كندا تفرض رسوما على منتجات امريكية بينها الفولاذ والالمنيوم,economy,False,0.889
+FR-internationalNews-2115-20180702,France24,internationalNews,توجيه تهمة ثالثة للمنتج هارفي واينستين في قضية اعتداء جنسي,توجيه تهمة ثالثة للمنتج هارفي واينستين في قضية اعتداء جنسي,culture,False,0.932
+FR-internationalNews-2308-20180715,France24,internationalNews,موغيريني تؤكد من طرابلس على أهمية التعاون الاستراتيجي بين الاتحاد الأوروبي وليبيا,موغيريني تؤكد من طرابلس على اهمية التعاون الاستراتيجي بين الاتحاد الاوروبي وليبيا,middleEast,False,0.8035
+FR-internationalNews-2320-20180715,France24,internationalNews,"محاور مع محمد الخشاني: ""هجرة الشباب العربي"" و""فشل السياسات الأوروبية""",محاور مع محمد الخشاني هجرة الشباب العربي و فشل السياسات الاوروبية,middleEast,False,0.4367
+FR-internationalNews-2369-20180718,France24,internationalNews,كفاح مانديلا ما يزال مؤثرا في العالم,كفاح مانديلا ما يزال مؤثرا في العالم,sport,False,0.3484
+FR-internationalNews-2386-20180719,France24,internationalNews,"رئيس الوزراء المجري المعروف بمواقف ""معادية للسامية"" يزور إسرائيل",رئيس الوزراء المجري المعروف بمواقف معادية للسامية يزور اسرائيل,middleEast,False,0.6209
+FR-internationalNews-2415-20180718,France24,internationalNews,لطيفة العرفاوي: مطربة وممثلة تونسية,لطيفة العرفاوي مطربة وممثلة تونسية,culture,False,0.8047
+FR-internationalNews-2450-20180722,France24,internationalNews,"جولة ""اقتصادية"" تقود الرئيس الصيني إلى السنغال ورواند وجنوب أفريقيا",جولة اقتصادية تقود الرئيس الصيني الى السنغال ورواند وجنوب افريقيا,economy,False,0.6474
+FR-internationalNews-2452-20180722,France24,internationalNews,لأول مرة في التاريخ.. ناسا سترسل مسبارا إلى أقرب مسافة من الشمس,لاول مرة في التاريخ ناسا سترسل مسبارا الى اقرب مسافة من الشمس,technology,False,0.5682
+FR-internationalNews-2471-20180726,France24,internationalNews,الريف: مغربي ... ولكن؟,الريف مغربي ولكن,sport,False,0.3657
+FR-internationalNews-2507-20180729,France24,internationalNews,كمبوديا: إغلاق مراكز الاقتراع مع انتهاء انتخابات قاطعتها المعارضة,كمبوديا اغلاق مراكز الاقتراع مع انتهاء انتخابات قاطعتها المعارضة,middleEast,False,0.5911
+FR-internationalNews-2537-20180731,France24,internationalNews,لا إمكانية لإجراء مفاوضات بين واشنطن وطهران إلا من خلال صدمة عسكرية,لا امكانية لاجراء مفاوضات بين واشنطن وطهران الا من خلال صدمة عسكرية,middleEast,False,0.682
+FR-internationalNews-2598-20180803,France24,internationalNews,"جثمان المعارضة مي سكاف يوارى الثرى قرب باريس بانتظار العودة إلى ""سورية العظيمة""",جثمان المعارضة مي سكاف يوارى الثرى قرب باريس بانتظار العودة الى سورية العظيمة,middleEast,False,0.7325
+FR-internationalNews-2600-20180803,France24,internationalNews,الوكالة الأوروبية للأدوية تحذر من إصابات بالسرطان بسبب مادة دوائية صينية,الوكالة الاوروبية للادوية تحذر من اصابات بالسرطان بسبب مادة دوائية صينية,technology,False,0.6369
+FR-internationalNews-2666-20180810,France24,internationalNews,موريتانيا.. القنوات والإذاعات الخاصة تمتنع عن دفع رسوم تجديد تراخيص عملها,موريتانيا القنوات والاذاعات الخاصة تمتنع عن دفع رسوم تجديد تراخيص عملها,middleEast,False,0.5116
+FR-internationalNews-2708-20180814,France24,internationalNews,فيينا تحصل على لقب المدينة الأنسب للعيش في العالم,فيينا تحصل على لقب المدينة الانسب للعيش في العالم,economy,False,0.5193
+FR-internationalNews-271-20180305,France24,internationalNews,أنقرة تطلب رسميا من ألمانيا توقيف القيادي السوري الكردي صالح مسلم,انقرة تطلب رسميا من المانيا توقيف القيادي السوري الكردي صالح مسلم,middleEast,False,0.6172
+FR-internationalNews-2711-20180814,France24,internationalNews,منع الحفلات الفنية بحجة غياب التنمية.. هل يجس الإسلاميون نبض الجزائريين؟,منع الحفلات الفنية بحجة غياب التنمية هل يجس الاسلاميون نبض الجزائريين,culture,False,0.6567
+FR-internationalNews-2759-20180817,France24,internationalNews,تشريع الحشيش والماريجوانا.. علاج أم حل للبطالة ومصدر للعائدات الضريبية؟,تشريع الحشيش والماريجوانا علاج ام حل للبطالة ومصدر للعائدات الضريبية,technology,False,0.7184
+FR-internationalNews-2764-20180817,France24,internationalNews,الجزائر: بوتفليقة يصدر أمرا بعزل اثنين من كبار قادة الجيش,الجزائر بوتفليقة يصدر امرا بعزل اثنين من كبار قادة الجيش,middleEast,False,0.8757
+FR-internationalNews-2766-20180817,France24,internationalNews,"تونس: مقتل شخص واعتقال 14 آخرين في ""مطاردة"" للحرس البحري لقارب هجرة قبالة صفاقس",تونس مقتل شخص واعتقال 14 اخرين في مطاردة للحرس البحري لقارب هجرة قبالة صفاقس,middleEast,False,0.5703
+FR-internationalNews-2787-20180819,France24,internationalNews,مكة المكرمة تستقبل أكثر من مليوني مسلم لأداء مناسك الحج,مكة المكرمة تستقبل اكثر من مليوني مسلم لاداء مناسك الحج,technology,False,0.3096
+FR-internationalNews-306-20180307,France24,internationalNews,باريس سان جرمان: الشيكات لا تحقق البطولات,باريس سان جرمان الشيكات لا تحقق البطولات,sport,False,0.9731
+FR-internationalNews-359-20180310,France24,internationalNews,مسيرة نسائية حاشدة في تونس للمطالبة بالمساواة في الميراث,مسيرة نسائية حاشدة في تونس للمطالبة بالمساواة في الميراث,middleEast,False,0.7421
+FR-internationalNews-503-20180317,France24,internationalNews,"محاور مع صفوان المصري: لماذا لا يمكن لتونس أن تكون ""نموذجاً عربياً""؟",محاور مع صفوان المصري لماذا لا يمكن لتونس ان تكون نموذجا عربيا,middleEast,False,0.8109
+FR-internationalNews-770-20180417,France24,internationalNews,"هل يمكن استبدال القوات الأمريكية في سوريا بـ""قوات عربية""؟",هل يمكن استبدال القوات الامريكية في سوريا قوات عربية,middleEast,False,0.9844
+FR-internationalNews-931-20180426,France24,internationalNews,فيديو غرافيك: كيف يتم تمويل الإرهاب؟,فيديو غرافيك كيف يتم تمويل الارهاب,middleEast,False,0.5616
+FR-internationalNews-952-20180427,France24,internationalNews,"يهودي على قائمة ""النهضة"" في تونس: دهاء سياسي أم تأكيد على سياسة الانفتاح؟",يهودي على قائمة النهضة في تونس دهاء سياسي ام تاكيد على سياسة الانفتاح,middleEast,False,0.6479
+FR-middleEast-11-20180216,France24,middleEast,تركيا: السجن المؤبد لستة صحافيين بتهمة العلاقة بالانقلاب الفاشل,تركيا السجن المؤبد لستة صحافيين بتهمة العلاقة بالانقلاب الفاشل,internationalNews,False,0.9663
+FR-middleEast-438-20180510,France24,middleEast,مصر: سخط شعبي إثر احتفال إسرائيل بذكرى تأسيسها في فندق بميدان التحرير,مصر سخط شعبي اثر احتفال اسرائيل بذكرى تاسيسها في فندق بميدان التحرير,internationalNews,False,0.5752
+FR-middleEast-663-20180622,France24,middleEast,حين تجد نفسك عالقا في مطار وترفض الدول وشركات الطيران قبولك,حين تجد نفسك عالقا في مطار وترفض الدول وشركات الطيران قبولك,internationalNews,False,0.8823
+FR-middleEast-675-20180624,France24,middleEast,موفدة فرانس 24 في إسطنبول تستطلع آراء الناخبين الأتراك لدى خروجهم من مكاتب الاقتراع,موفدة فرانس 24 في اسطنبول تستطلع اراء الناخبين الاتراك لدى خروجهم من مكاتب الاقتراع,internationalNews,False,0.8315
+FR-middleEast-682-20180624,France24,middleEast,ملايين الأتراك يصوتون في انتخابات رئاسية وتشريعية حاسمة لمستقبل البلاد,ملايين الاتراك يصوتون في انتخابات رئاسية وتشريعية حاسمة لمستقبل البلاد,internationalNews,False,0.6518
+FR-middleEast-684-20180623,France24,middleEast,تركيا: اختتام الحملات الانتخابية على وقع سجال حاد بين أردوغان وإنجيه,تركيا اختتام الحملات الانتخابية على وقع سجال حاد بين اردوغان وانجيه,internationalNews,False,0.8492
+FR-middleEast-887-20180806,France24,middleEast,السعودية تجمد العلاقات التجارية مع كندا وتطلب من سفيرها مغادرة المملكة,السعودية تجمد العلاقات التجارية مع كندا وتطلب من سفيرها مغادرة المملكة,economy,False,0.6501
+FR-middleEast-890-20180805,France24,middleEast,الكاتبة التركية أسلي أردوغان تعتبر أن الوضع في بلادها يشبه ألمانيا قبل النازية,الكاتبة التركية اسلي اردوغان تعتبر ان الوضع في بلادها يشبه المانيا قبل النازية,internationalNews,False,0.9325
+FR-middleEast-894-20180804,France24,middleEast,"الدروز يتظاهرون وسط تل أبيب احتجاجا على قانون ""الدولة القومية""",الدروز يتظاهرون وسط تل ابيب احتجاجا على قانون الدولة القومية,internationalNews,False,0.6188
+SK-economy-103-20180309,SkyNews,economy,"إيران تتغنى بتفوقها على قطر ""غازيا"".. سنتخطاهم قريبا",ايران تتغنى بتفوقها على قطر غازيا سنتخطاهم قريبا,middleEast,False,0.9288
+SK-economy-1030-20180722,SkyNews,economy,"""طلب خاص"" من كوريا الجنوبية للولايات المتحدة",طلب خاص من كوريا الجنوبية للولايات المتحدة,internationalNews,False,0.8003
+SK-economy-1130-20180805,SkyNews,economy,اعتقال مساعد محافظ البنك المركزي الإيراني,اعتقال مساعد محافظ البنك المركزي الايراني,middleEast,False,0.609
+SK-economy-1173-20180812,SkyNews,economy,ترامب يؤيد مقاطعة هارلي ديفيدسون,ترامب يؤيد مقاطعة هارلي ديفيدسون,internationalNews,False,0.4345
+SK-economy-1286-20180904,SkyNews,economy,"الجزائر تسلك ""طريق الحرير """,الجزائر تسلك طريق الحرير,middleEast,False,0.634
+SK-economy-1289-20180904,SkyNews,economy,بلومبيرغ: هل فقدت إدارة أردوغان فرصة حل الأزمة الحادة؟,بلومبيرغ هل فقدت ادارة اردوغان فرصة حل الازمة الحادة,internationalNews,False,0.687
+SK-economy-1313-20180911,SkyNews,economy,خطوة صينية تنذر بانفجار سكاني,خطوة صينية تنذر بانفجار سكاني,internationalNews,False,0.4012
+SK-economy-1342-20180930,SkyNews,economy,باكستان توافق على أول خدمة لإعادة التأمين الإسلامي,باكستان توافق على اول خدمة لاعادة التامين الاسلامي,internationalNews,False,0.9263
+SK-economy-209-20180325,SkyNews,economy,"روسيا تخطط لبناء جسر يربطها بـ""الجار المشاغب""",روسيا تخطط لبناء جسر يربطها الجار المشاغب,internationalNews,False,0.3666
+SK-economy-241-20180329,SkyNews,economy,البرلمان اللبناني يوافق على ميزانية الدولة لعام 2018,البرلمان اللبناني يوافق على ميزانية الدولة لعام 2018,internationalNews,False,0.7592
+SK-economy-296-20180406,SkyNews,economy,"أوروبا ""تلغي"" الفحوصات الإضافية على الفراولة المصرية",اوروبا تلغي الفحوصات الاضافية على الفراولة المصرية,middleEast,False,0.2503
+SK-economy-304-20180408,SkyNews,economy,"قريبا.. ثروة ""لا تصدق"" لواحد بالمئة من سكان الأرض",قريبا ثروة لا تصدق لواحد بالمئة من سكان الارض,technology,False,0.7298
+SK-economy-307-20180408,SkyNews,economy,"تهديدات ترامب تهوي بالريال الإيراني إلى ""الحضيض""",تهديدات ترامب تهوي بالريال الايراني الى الحضيض,internationalNews,False,0.4627
+SK-economy-330-20180411,SkyNews,economy,بالفيديو.. الريال يشعل معركة في البرلمان الإيراني,بالفيديو الريال يشعل معركة في البرلمان الايراني,internationalNews,False,0.4765
+SK-economy-34-20180219,SkyNews,economy,تحذير دولي من تفاقم سوء التغذية في أفريقيا,تحذير دولي من تفاقم سوء التغذية في افريقيا,technology,False,0.3417
+SK-economy-358-20180416,SkyNews,economy,"""أميركان إيرلاينز"" تستأنف الطيران عبر المجال الجوي الروسي",اميركان ايرلاينز تستانف الطيران عبر المجال الجوي الروسي,internationalNews,False,0.8466
+SK-economy-363-20180417,SkyNews,economy,"اتهامات ترامب: روسيا والصين ""تلعبان"" بالعملة",اتهامات ترامب روسيا والصين تلعبان بالعملة,internationalNews,False,0.8568
+SK-economy-366-20180417,SkyNews,economy,"عقوبات أميركية ""تكنولوجية"" على الصين",عقوبات اميركية تكنولوجية على الصين,internationalNews,False,0.522
+SK-economy-370-20180418,SkyNews,economy,"متاعب ""انفصال الجنوب"" تلاحق السودان",متاعب انفصال الجنوب تلاحق السودان,internationalNews,False,0.5053
+SK-economy-4-20180217,SkyNews,economy,"بعد قرن ونصف.. تطوير مصري ""تاريخي"" بالسكك الحديدية",بعد قرن ونصف تطوير مصري تاريخي بالسكك الحديدية,middleEast,False,0.3339
+SK-economy-412-20180424,SkyNews,economy,"في مصر.. أجهزة "" ""جي بي إس"" على عربات بيع الفول",في مصر اجهزة جي بي اس على عربات بيع الفول,middleEast,False,0.3465
+SK-economy-461-20180502,SkyNews,economy,"""كارثة"" تنتظر إيران بحال تنفيذ تهديد ترامب",كارثة تنتظر ايران بحال تنفيذ تهديد ترامب,internationalNews,False,0.7434
+SK-economy-673-20180530,SkyNews,economy,90 بالمئة من الجميد في الأردن.. سوري,90 بالمئة من الجميد في الاردن سوري,middleEast,False,0.8565
+SK-economy-714-20180603,SkyNews,economy,البطاطا المصرية تعود إلى روسيا,البطاطا المصرية تعود الى روسيا,sport,False,0.3495
+SK-economy-715-20180603,SkyNews,economy,"الفقر في ""أميركا ترامب"".. أرقام مخيفة",الفقر في اميركا ترامب ارقام مخيفة,internationalNews,False,0.6289
+SK-economy-728-20180605,SkyNews,economy,"""القطرية"" قد تواجه سنة ثانية من الخسائر.. والقادم أسوأ",القطرية قد تواجه سنة ثانية من الخسائر والقادم اسوا,middleEast,False,0.5971
+SK-economy-736-20180606,SkyNews,economy,"أوروبا تسعى لإعفاءات أميركية من ""عقوبات إيران""",اوروبا تسعى لاعفاءات اميركية من عقوبات ايران,internationalNews,False,0.8086
+SK-economy-750-20180608,SkyNews,economy,"مواجهة ""أوروبية -أميركية"" في قمة الدول السبع الكبرى",مواجهة اوروبية اميركية في قمة الدول السبع الكبرى,internationalNews,False,0.8735
+SK-economy-767-20180612,SkyNews,economy,ترامب يغرد بإنجازاته الاقتصادية.. قبل القمة التاريخية,ترامب يغرد بانجازاته الاقتصادية قبل القمة التاريخية,internationalNews,False,0.9231
+SK-economy-771-20180612,SkyNews,economy,المخا اليمنية تتعافى بعد طرد الحوثيين,المخا اليمنية تتعافى بعد طرد الحوثيين,middleEast,False,0.5389
+SK-economy-784-20180615,SkyNews,economy,لمواجهة زيادة أعدادهم.. نيوزيلندا تفرض ضريبة على السياح,لمواجهة زيادة اعدادهم نيوزيلندا تفرض ضريبة على السياح,internationalNews,False,0.3917
+SK-economy-840-20180624,SkyNews,economy,شركة صينية غامضة تقلق العالم.. وترعب أميركا,شركة صينية غامضة تقلق العالم وترعب اميركا,technology,False,0.4723
+SK-economy-905-20180704,SkyNews,economy,"ميركل تحذر ترامب من ""حرب"" تجارية",ميركل تحذر ترامب من حرب تجارية,internationalNews,False,0.705
+SK-economy-974-20180715,SkyNews,economy,عقوبات ترامب تبعد كوريا الجنوبية عن نفط إيران,عقوبات ترامب تبعد كوريا الجنوبية عن نفط ايران,internationalNews,False,0.7112
+SK-economy-995-20180717,SkyNews,economy,تونس تقر قانون التصريح عن مكاسب المسؤولين,تونس تقر قانون التصريح عن مكاسب المسؤولين,middleEast,False,0.381
+SK-internationalNews-1042-20180420,SkyNews,internationalNews,"خلل فني ""يربك"" جنود الاحتياط بالجيش الإسرائيلي",خلل فني يربك جنود الاحتياط بالجيش الاسرائيلي,middleEast,False,0.8187
+SK-internationalNews-1088-20180422,SkyNews,internationalNews,بالفيديو.. رصاصة تقتل صحفيا على الهواء مباشرة,بالفيديو رصاصة تقتل صحفيا على الهواء مباشرة,technology,False,0.3498
+SK-internationalNews-11-20180218,SkyNews,internationalNews,"تراجع معدل تأييد ماكرون ""لأدنى مستوى"" منذ أكتوبر",تراجع معدل تاييد ماكرون لادنى مستوى منذ اكتوبر,economy,False,0.8536
+SK-internationalNews-1113-20180423,SkyNews,internationalNews,"إسبانيا تنقب عن رفات من زمن ""الحرب الأهلية""",اسبانيا تنقب عن رفات من زمن الحرب الاهلية,sport,False,0.393
+SK-internationalNews-1164-20180425,SkyNews,internationalNews,ماكرون: يجب التصدي لأنشطة إيران بدول الجوار ومنعها من النووي,ماكرون يجب التصدي لانشطة ايران بدول الجوار ومنعها من النووي,middleEast,False,0.7148
+SK-internationalNews-1184-20180426,SkyNews,internationalNews,اعتقال جامعي بريطاني في إيران.. وطهران تؤكد,اعتقال جامعي بريطاني في ايران وطهران تؤكد,middleEast,False,0.483
+SK-internationalNews-1236-20180428,SkyNews,internationalNews,سليماني.. إرهابي عابر للحدود وأكبر القابضين بالصفقة القطرية,سليماني ارهابي عابر للحدود واكبر القابضين بالصفقة القطرية,middleEast,False,0.9016
+SK-internationalNews-1285-20180501,SkyNews,internationalNews,حلم إيران النووي.. سنوات من المراوغة والخداع,حلم ايران النووي سنوات من المراوغة والخداع,middleEast,False,0.6527
+SK-internationalNews-1331-20180503,SkyNews,internationalNews,"تقارير مخابراتية: تحريك ""غير مسبوق"" لصواريخ كروز صينية",تقارير مخابراتية تحريك غير مسبوق لصواريخ كروز صينية,technology,False,0.3963
+SK-internationalNews-1343-20180504,SkyNews,internationalNews,حزب الشعب التركي يعلن مرشحه لمنافسة أردوغان,حزب الشعب التركي يعلن مرشحه لمنافسة اردوغان,middleEast,False,0.5332
+SK-internationalNews-135-20180225,SkyNews,internationalNews,"وفد ""الجار الشمالي"" يطلق احتجاجات بآخر أيام الأولمبياد",وفد الجار الشمالي يطلق احتجاجات باخر ايام الاولمبياد,sport,False,0.4239
+SK-internationalNews-1366-20180505,SkyNews,internationalNews,"في يوم النصر.. روسيا تستعرض صاروخ ""الخنجر"" والدبابة الروبوت",في يوم النصر روسيا تستعرض صاروخ الخنجر والدبابة الروبوت,technology,False,0.793
+SK-internationalNews-146-20180225,SkyNews,internationalNews,"مكافأة بالملايين لمن يعثر على ""الغواصة المفقودة""",مكافاة بالملايين لمن يعثر على الغواصة المفقودة,technology,False,0.368
+SK-internationalNews-1512-20180511,SkyNews,internationalNews,"بومبيو يبدأ محادثات ""محاصرة إيران""",بومبيو يبدا محادثات محاصرة ايران,middleEast,False,0.4953
+SK-internationalNews-1585-20180515,SkyNews,internationalNews,"إصرار ألماني على ""الدرونز"" الإسرائيلية",اصرار الماني على الدرونز الاسرائيلية,middleEast,False,0.643
+SK-internationalNews-1635-20180518,SkyNews,internationalNews,"الإكوادور تعاقب مؤسس ""ويكيليكس""",الاكوادور تعاقب مؤسس ويكيليكس,sport,False,0.5605
+SK-internationalNews-1701-20180521,SkyNews,internationalNews,مصرع جنديين تركيين في هجوم كردي شمالي العراق,مصرع جنديين تركيين في هجوم كردي شمالي العراق,middleEast,False,0.7972
+SK-internationalNews-174-20180228,SkyNews,internationalNews,"طقس ""غريب"" يجعل الدائرة القطبية أدفأ من مناطق بأوروبا",طقس غريب يجعل الدائرة القطبية ادفا من مناطق باوروبا,technology,False,0.3066
+SK-internationalNews-1759-20180524,SkyNews,internationalNews,فضائح جديدة تتكشف.. والمسؤول القطري المشبوه يلوذ بالفرار,فضائح جديدة تتكشف والمسؤول القطري المشبوه يلوذ بالفرار,technology,False,0.4437
+SK-internationalNews-185-20180228,SkyNews,internationalNews,"الرئيس القبرصي: لا مفاوضات في ظل ""الحصار التركي""",الرئيس القبرصي لا مفاوضات في ظل الحصار التركي,middleEast,False,0.5433
+SK-internationalNews-1874-20180530,SkyNews,internationalNews,أخيرا.. تكساس تكشف عن برنامج حماية الطلبة من المسلحين,اخيرا تكساس تكشف عن برنامج حماية الطلبة من المسلحين,technology,False,0.7718
+SK-internationalNews-1942-20180603,SkyNews,internationalNews,بلد يحصل على معونات بريطانية.. ويرعى أرسنال بـ30 مليونا,بلد يحصل على معونات بريطانية ويرعى ارسنال 30 مليونا,sport,False,0.6569
+SK-internationalNews-1955-20180604,SkyNews,internationalNews,أحداث تيانامين.. 29 عاما والحقيقة غائبة,احداث تيانامين 29 عاما والحقيقة غائبة,technology,False,0.3125
+SK-internationalNews-1980-20180605,SkyNews,internationalNews,إسرائيل ترد على تهديدات خامنئي بطريقة غير تقليدية,اسرائيل ترد على تهديدات خامنئي بطريقة غير تقليدية,middleEast,False,0.8276
+SK-internationalNews-2237-20180620,SkyNews,internationalNews,بعد توقف لسقوط صدام.. رحلات موسكو وبغداد تعود,بعد توقف لسقوط صدام رحلات موسكو وبغداد تعود,middleEast,False,0.3321
+SK-internationalNews-2252-20180621,SkyNews,internationalNews,"زوجة رئيس الوزراء الإسرائيلي ""محتالة""",زوجة رئيس الوزراء الاسرائيلي محتالة,middleEast,False,0.5244
+SK-internationalNews-2292-20180625,SkyNews,internationalNews,هبوط الريال الإيراني يشعل التظاهرات.. لقطات توثق غضبا شعبيا,هبوط الريال الايراني يشعل التظاهرات لقطات توثق غضبا شعبيا,middleEast,False,0.4822
+SK-internationalNews-2343-20180626,SkyNews,internationalNews,الشرطة تخلي فندقا بمدينة روسية تستضيف كأس العالم,الشرطة تخلي فندقا بمدينة روسية تستضيف كاس العالم,sport,False,0.6647
+SK-internationalNews-2352-20180627,SkyNews,internationalNews,"إيران تقع في المحظور.. وتتباهى بـ""الكعكة الصفراء""",ايران تقع في المحظور وتتباهى الكعكة الصفراء,middleEast,False,0.5891
+SK-internationalNews-2418-20180701,SkyNews,internationalNews,"دولة تفرض ""ضريبة يومية"" على مستخدمي مواقع التواصل",دولة تفرض ضريبة يومية على مستخدمي مواقع التواصل,technology,False,0.9591
+SK-internationalNews-2454-20180703,SkyNews,internationalNews,"تركيا تدعي اكتشاف ""مقر قيادة"" أتاتورك في سوريا",تركيا تدعي اكتشاف مقر قيادة اتاتورك في سوريا,middleEast,False,0.8219
+SK-internationalNews-25-20180217,SkyNews,internationalNews,رجوي: من حق الإيرانيات إسقاط النظام,رجوي من حق الايرانيات اسقاط النظام,middleEast,False,0.8236
+SK-internationalNews-2551-20180709,SkyNews,internationalNews,"بمرسوم عاجل.. أردوغان ""يسيطر"" على البنك المركزي",بمرسوم عاجل اردوغان يسيطر على البنك المركزي,economy,False,0.7246
+SK-internationalNews-2612-20180712,SkyNews,internationalNews,"بومبيو يطالب ""الحلفاء"" بقطع التمويل عن إيران",بومبيو يطالب الحلفاء بقطع التمويل عن ايران,middleEast,False,0.5752
+SK-internationalNews-2674-20180716,SkyNews,internationalNews,"""اعتقالات إنستغرام"" جديدة في إيران",اعتقالات انستغرام جديدة في ايران,technology,False,0.4195
+SK-internationalNews-2675-20180716,SkyNews,internationalNews,"روسيا ""العظمى"".. ماذا كسبت من المونديال؟",روسيا العظمى ماذا كسبت من المونديال,sport,False,0.9598
+SK-internationalNews-2727-20180719,SkyNews,internationalNews,"""عشيرة بركات"" الإرهابية تقود الأرجنتين لمحاصرة حزب الله",عشيرة بركات الارهابية تقود الارجنتين لمحاصرة حزب الله,middleEast,False,0.6551
+SK-internationalNews-2765-20180721,SkyNews,internationalNews,"فصيل كردستاني يتبنى عملية ""العمق الإيراني""",فصيل كردستاني يتبنى عملية العمق الايراني,middleEast,False,0.5361
+SK-internationalNews-2781-20180722,SkyNews,internationalNews,أوزيل يكسر الصمت في بيان عن صورة أردوغان,اوزيل يكسر الصمت في بيان عن صورة اردوغان,sport,False,0.6126
+SK-internationalNews-2906-20180807,SkyNews,internationalNews,مستشار الأمن القومي: عواقب اقتصادية كبيرة للعقوبات على طهران,مستشار الامن القومي عواقب اقتصادية كبيرة للعقوبات على طهران,economy,False,0.4036
+SK-internationalNews-2913-20180807,SkyNews,internationalNews,إنفوغرافيك.. 10 شركات أجنبية تنسحب من إيران,انفوغرافيك 10 شركات اجنبية تنسحب من ايران,economy,False,0.8509
+SK-internationalNews-2948-20180810,SkyNews,internationalNews,"كتاب جديد يتحدث عن ""عنصرية"" ترامب وألفاظه ""العرقية""",كتاب جديد يتحدث عن عنصرية ترامب والفاظه العرقية,culture,False,0.6014
+SK-internationalNews-2961-20180811,SkyNews,internationalNews,الحرس الثوري الإيراني يقتل 10 مسلحين بمنطقة كردية,الحرس الثوري الايراني يقتل 10 مسلحين بمنطقة كردية,middleEast,False,0.9633
+SK-internationalNews-3014-20180815,SkyNews,internationalNews,أميركا تحذر من أسلحة روسيا الفضائية الجديدة,اميركا تحذر من اسلحة روسيا الفضائية الجديدة,technology,False,0.749
+SK-internationalNews-3027-20180815,SkyNews,internationalNews,لاعب إيطالي سابق ينجو من جسر الموت.. ويصف الكارثة,لاعب ايطالي سابق ينجو من جسر الموت ويصف الكارثة,sport,False,0.764
+SK-internationalNews-3038-20180816,SkyNews,internationalNews,"طائرة ""تركية"" تحوي أحد النظائر تغلق مطار بودابست جزئيا",طائرة تركية تحوي احد النظائر تغلق مطار بودابست جزئيا,middleEast,False,0.5322
+SK-internationalNews-3084-20180819,SkyNews,internationalNews,بكين: ندعم جهود تركيا لحماية أمنها واستقرار اقتصادها,بكين ندعم جهود تركيا لحماية امنها واستقرار اقتصادها,economy,False,0.9063
+SK-internationalNews-3109-20180901,SkyNews,internationalNews,صواريخ إيران في العراق.. واشنطن تندد وتتوعد,صواريخ ايران في العراق واشنطن تندد وتتوعد,middleEast,False,0.8041
+SK-internationalNews-312-20180313,SkyNews,internationalNews,"استياء من التحالف ""القذر"" بين أردوغان والقوميين",استياء من التحالف القذر بين اردوغان والقوميين,middleEast,False,0.649
+SK-internationalNews-3168-20180908,SkyNews,internationalNews,مصرع رئيس وزراء أبخازيا في طريق عودته من سوريا,مصرع رئيس وزراء ابخازيا في طريق عودته من سوريا,middleEast,False,0.9378
+SK-internationalNews-3384-20181009,SkyNews,internationalNews,"نهر دجلة يجف.. والسد التركي يفاقم ""أزمة المدنيين""",نهر دجلة يجف والسد التركي يفاقم ازمة المدنيين,middleEast,False,0.4975
+SK-internationalNews-3422-20181011,SkyNews,internationalNews,"إيران تجاهر بالدفاع عن ""إرهابييها""",ايران تجاهر بالدفاع عن ارهابييها,middleEast,False,0.5221
+SK-internationalNews-3457-20181013,SkyNews,internationalNews,رسالة مجهولة تكشف جثث رضع مخبأة,رسالة مجهولة تكشف جثث رضع مخباة,technology,False,0.5248
+SK-internationalNews-356-20180315,SkyNews,internationalNews,قنبلة عملاقة ترجع للحرب العالمية تثير الهلع في إيطاليا,قنبلة عملاقة ترجع للحرب العالمية تثير الهلع في ايطاليا,economy,False,0.5709
+SK-internationalNews-365-20180315,SkyNews,internationalNews,"السيسي يعانق أبناء ""الأبطال"".. ومستعد للقتال",السيسي يعانق ابناء الابطال ومستعد للقتال,sport,False,0.4811
+SK-internationalNews-421-20180317,SkyNews,internationalNews,5 ملايين دولار لأسرة سجين أميركي بعد اللقطات الصادمة,5 ملايين دولار لاسرة سجين اميركي بعد اللقطات الصادمة,economy,False,0.3347
+SK-internationalNews-437-20180318,SkyNews,internationalNews,قمة مرتقبة بين السيسي والبشير,قمة مرتقبة بين السيسي والبشير,middleEast,False,0.9099
+SK-internationalNews-474-20180320,SkyNews,internationalNews,مؤسس فيسبوك مطلوب للبرلمان البريطاني,مؤسس فيسبوك مطلوب للبرلمان البريطاني,technology,False,0.5965
+SK-internationalNews-612-20180327,SkyNews,internationalNews,"قادة أمنيون سابقون: إسرائيل تعاني مرضا خطيرا بسبب ""بيبي""",قادة امنيون سابقون اسرائيل تعاني مرضا خطيرا بسبب بيبي,middleEast,False,0.6803
+SK-internationalNews-651-20180329,SkyNews,internationalNews,الإكوادور تقطع الاتصالات عن أسانج مؤسس ويكيليكس,الاكوادور تقطع الاتصالات عن اسانج مؤسس ويكيليكس,economy,False,0.4455
+SK-internationalNews-657-20180328,SkyNews,internationalNews,إسرائيل تنتقد ألمانيا في منافستها على مقعد بمجلس الأمن,اسرائيل تنتقد المانيا في منافستها على مقعد بمجلس الامن,middleEast,False,0.7096
+SK-internationalNews-693-20180330,SkyNews,internationalNews,انتفاضة الأحواز مستمرة بوجه القمع الإيراني,انتفاضة الاحواز مستمرة بوجه القمع الايراني,middleEast,False,0.4663
+SK-internationalNews-731-20180402,SkyNews,internationalNews,"ريوس مونت.. رحيل هادئ لـ""ديكتاتور دموي""",ريوس مونت رحيل هادئ ديكتاتور دموي,sport,False,0.5987
+SK-internationalNews-741-20180402,SkyNews,internationalNews,وفاة الزوجة السابقة لنيلسون مانديلا,وفاة الزوجة السابقة لنيلسون مانديلا,culture,False,0.6952
+SK-internationalNews-745-20180402,SkyNews,internationalNews,اقتصاد السودان بخطر.. والبشير يعلنها حربا,اقتصاد السودان بخطر والبشير يعلنها حربا,economy,False,0.9505
+SK-internationalNews-782-20180404,SkyNews,internationalNews,"حساب إلكتروني يكشف دوافع منفذة ""هجوم يوتيوب""",حساب الكتروني يكشف دوافع منفذة هجوم يوتيوب,technology,False,0.9037
+SK-internationalNews-802-20180405,SkyNews,internationalNews,"""قرار الحدود"" يكلف أميركا 120 مليون دولار سنويا",قرار الحدود يكلف اميركا 120 مليون دولار سنويا,economy,False,0.6073
+SK-internationalNews-813-20180405,SkyNews,internationalNews,إنفوغرافيك.. هل تعرف عدد الدول في العالم؟,انفوغرافيك هل تعرف عدد الدول في العالم,technology,False,0.5589
+SK-internationalNews-827-20180406,SkyNews,internationalNews,ماكرون يحث بوتن على استخدام نفوذه لإنهاء الصراع في سوريا,ماكرون يحث بوتن على استخدام نفوذه لانهاء الصراع في سوريا,middleEast,False,0.8178
+SK-internationalNews-839-20180407,SkyNews,internationalNews,زلزال قوته 6.5 درجة في بابوا غينيا الجديدة,زلزال قوته 6.5 درجة في بابوا غينيا الجديدة,technology,False,0.5316
+SK-internationalNews-876-20180410,SkyNews,internationalNews,الاثنين الأسود.. عمالقة المال الروس يفقدون ثروات هائلة,الاثنين الاسود عمالقة المال الروس يفقدون ثروات هائلة,economy,False,0.8144
+SK-internationalNews-924-20180413,SkyNews,internationalNews,أكبر قوة أميركية منذ حرب العراق في طريقها لسوريا,اكبر قوة اميركية منذ حرب العراق في طريقها لسوريا,middleEast,False,0.7105
+SK-middleEast-100-20180226,SkyNews,middleEast,"إسرائيل.. السجن لأول ""يهودي"" حاول الانضمام لداعش",اسرائيل السجن لاول يهودي حاول الانضمام لداعش,internationalNews,False,0.618
+SK-middleEast-1002-20180413,SkyNews,middleEast,"""أي-50 يو"".. ""حائط"" روسيا المنيع بانتظار الصواريخ الأميركية",اي 50 يو حائط روسيا المنيع بانتظار الصواريخ الاميركية,internationalNews,False,0.8885
+SK-middleEast-1082-20180417,SkyNews,middleEast,"مصادر سورية: هجوم الثلاثاء ""إلكتروني"" خدع الرادارات",مصادر سورية هجوم الثلاثاء الكتروني خدع الرادارات,internationalNews,False,0.3975
+SK-middleEast-1116-20180418,SkyNews,middleEast,"ترامب ""يتطلع"" لنقل السفارة إلى القدس الشهر المقبل",ترامب يتطلع لنقل السفارة الى القدس الشهر المقبل,internationalNews,False,0.6178
+SK-middleEast-1137-20180419,SkyNews,middleEast,الأسد يستبق سحب وسام جوقة الشرف ويرده إلى فرنسا,الاسد يستبق سحب وسام جوقة الشرف ويرده الى فرنسا,internationalNews,False,0.7153
+SK-middleEast-117-20180227,SkyNews,middleEast,"الزعيم الكردي لم يأخذ ""المذكرة التركية"" على محمل الجد",الزعيم الكردي لم ياخذ المذكرة التركية على محمل الجد,internationalNews,False,0.4077
+SK-middleEast-1170-20180421,SkyNews,middleEast,أسر حوثيين بينهم قائد.. وتقدم كبير للقوات الشرعية بالبيضاء,اسر حوثيين بينهم قائد وتقدم كبير للقوات الشرعية بالبيضاء,internationalNews,False,0.94
+SK-middleEast-1269-20180426,SkyNews,middleEast,"ماكرون يحذر من تحويل جمعيات خيرية لمنابر ""كراهية""",ماكرون يحذر من تحويل جمعيات خيرية لمنابر كراهية,internationalNews,False,0.7021
+SK-middleEast-1281-20180427,SkyNews,middleEast,دبلوماسي روسي يكشف اعترافات التخريب من داخل النظام القطري,دبلوماسي روسي يكشف اعترافات التخريب من داخل النظام القطري,internationalNews,False,0.5088
+SK-middleEast-1293-20180428,SkyNews,middleEast,عدن تحتضن عرسا جماعيا برعاية الشيخ محمد بن زايد,عدن تحتضن عرسا جماعيا برعاية الشيخ محمد بن زايد,sport,False,0.3405
+SK-middleEast-1297-20180428,SkyNews,middleEast,تحذير من قم: الانتفاضة القادمة ستطيح نظام الملالي,تحذير من قم الانتفاضة القادمة ستطيح نظام الملالي,technology,False,0.7009
+SK-middleEast-1310-20180428,SkyNews,middleEast,تجدد القتال في دارفور.. وواشنطن تعرب عن قلقها,تجدد القتال في دارفور وواشنطن تعرب عن قلقها,internationalNews,False,0.5269
+SK-middleEast-1393-20180502,SkyNews,middleEast,"الأمم المتحدة: تصريحات عباس عن اليهود ""غير مقبولة""",الامم المتحدة تصريحات عباس عن اليهود غير مقبولة,internationalNews,False,0.7066
+SK-middleEast-1396-20180503,SkyNews,middleEast,السودان يغلق 13 بعثة دبلوماسية لترشيد الإنفاق,السودان يغلق 13 بعثة دبلوماسية لترشيد الانفاق,internationalNews,False,0.8128
+SK-middleEast-1397-20180503,SkyNews,middleEast,اختطاف ممرضة ألمانية في الصومال,اختطاف ممرضة المانية في الصومال,internationalNews,False,0.6894
+SK-middleEast-1429-20180505,SkyNews,middleEast,"لبنان.. فيديو ""مسرب"" يفضح مرشح حزب الله للانتخابات النيابية",لبنان فيديو مسرب يفضح مرشح حزب الله للانتخابات النيابية,internationalNews,False,0.525
+SK-middleEast-1478-20180507,SkyNews,middleEast,داعش يغتال مرشحا برلمانيا جنوب الموصل,داعش يغتال مرشحا برلمانيا جنوب الموصل,internationalNews,False,0.9398
+SK-middleEast-1493-20180508,SkyNews,middleEast,موريتانيا.. الإضراب يصيب القطاع الصحي بالشلل,موريتانيا الاضراب يصيب القطاع الصحي بالشلل,economy,False,0.546
+SK-middleEast-150-20180228,SkyNews,middleEast,العثور على كبسولة تحوي مادة مشعة جنوبي بيروت,العثور على كبسولة تحوي مادة مشعة جنوبي بيروت,culture,False,0.4344
+SK-middleEast-1571-20180510,SkyNews,middleEast,أهالي سقطرى ينددون بحكومة بن دغر ويطالبون بحقوقهم,اهالي سقطرى ينددون بحكومة بن دغر ويطالبون بحقوقهم,internationalNews,False,0.4559
+SK-middleEast-1617-20180512,SkyNews,middleEast,انفجار في سفينة تركية تحمل القمح إلى اليمن,انفجار في سفينة تركية تحمل القمح الى اليمن,internationalNews,False,0.9276
+SK-middleEast-1694-20180514,SkyNews,middleEast,بعد يوم دام.. عباس يعلن الإضراب وتنكيس الأعلام,بعد يوم دام عباس يعلن الاضراب وتنكيس الاعلام,internationalNews,False,0.4357
+SK-middleEast-1726-20180515,SkyNews,middleEast,تفاصيل اصطياد الإرهابي الذي أحرق الكساسبة,تفاصيل اصطياد الارهابي الذي احرق الكساسبة,internationalNews,False,0.7619
+SK-middleEast-1731-20180515,SkyNews,middleEast,"ظهور علني نادر لبوتفليقة عند ""المسجد الكبير""",ظهور علني نادر لبوتفليقة عند المسجد الكبير,internationalNews,False,0.3678
+SK-middleEast-1901-20180524,SkyNews,middleEast,"ترجيح مقتل ""جلاد"" داعش الجزائري سليم بن غالم",ترجيح مقتل جلاد داعش الجزائري سليم بن غالم,internationalNews,False,0.667
+SK-middleEast-1960-20180526,SkyNews,middleEast,مناشدات لبوتفليقة لعدم الترشح لولاية خامسة,مناشدات لبوتفليقة لعدم الترشح لولاية خامسة,internationalNews,False,0.7902
+SK-middleEast-1970-20180527,SkyNews,middleEast,"المعارضة التركية تتعهد برفع الطوارئ وإنهاء ""سياسة المغامرة""",المعارضة التركية تتعهد برفع الطوارئ وانهاء سياسة المغامرة,internationalNews,False,0.4766
+SK-middleEast-2004-20180528,SkyNews,middleEast,إنفوغرافيك.. معركة تحرير الحديدة,انفوغرافيك معركة تحرير الحديدة,internationalNews,False,0.6507
+SK-middleEast-2021-20180529,SkyNews,middleEast,"واشنطن خارج مؤتمر نزع السلاح بعد ""المهزلة السورية""",واشنطن خارج مؤتمر نزع السلاح بعد المهزلة السورية,internationalNews,False,0.5659
+SK-middleEast-2125-20180603,SkyNews,middleEast,الرئيس الفلبيني مخاطبا المسؤولين بالكويت: أنا آسف,الرئيس الفلبيني مخاطبا المسؤولين بالكويت انا اسف,internationalNews,False,0.5833
+SK-middleEast-2167-20180605,SkyNews,middleEast,"تصاعد أزمة ""الفيديو المسيء"" لبوتفليقة بعد ""التعليق الأوروبي""",تصاعد ازمة الفيديو المسيء لبوتفليقة بعد التعليق الاوروبي,internationalNews,False,0.4587
+SK-middleEast-2196-20180606,SkyNews,middleEast,بوينغ: لن نسلم إيران أي طائرة,بوينغ لن نسلم ايران اي طائرة,internationalNews,False,0.8509
+SK-middleEast-2231-20180607,SkyNews,middleEast,"الصدر والحكيم وعلاوي يشكلون تحالف ""الأغلبية الأبوية""",الصدر والحكيم وعلاوي يشكلون تحالف الاغلبية الابوية,internationalNews,False,0.4757
+SK-middleEast-2251-20180608,SkyNews,middleEast,مقتل جندي أميركي وجرح أربعة آخرين في الصومال,مقتل جندي اميركي وجرح اربعة اخرين في الصومال,internationalNews,False,0.5527
+SK-middleEast-2344-20180613,SkyNews,middleEast,الحديدة.. كيف يعيش المدنيون تحت سيطرة الحوثيين؟,الحديدة كيف يعيش المدنيون تحت سيطرة الحوثيين,internationalNews,False,0.5754
+SK-middleEast-2407-20180615,SkyNews,middleEast,الحديدة.. جسر إماراتي إغاثي ضخم على وقع معارك التحرير,الحديدة جسر اماراتي اغاثي ضخم على وقع معارك التحرير,internationalNews,False,0.7356
+SK-middleEast-2429-20180616,SkyNews,middleEast,أضرار جسيمة بموانئ نفط ليبية بسبب مليشيا الجضران,اضرار جسيمة بموانئ نفط ليبية بسبب مليشيا الجضران,economy,False,0.8432
+SK-middleEast-2458-20180618,SkyNews,middleEast,زعيم كردي مسجون قد يملك مفتاح الانتخابات التركية,زعيم كردي مسجون قد يملك مفتاح الانتخابات التركية,internationalNews,False,0.822
+SK-middleEast-2501-20180620,SkyNews,middleEast,ضحايا من المدنيين بينهم نساء بقصف حوثي في الحديدة,ضحايا من المدنيين بينهم نساء بقصف حوثي في الحديدة,internationalNews,False,0.5166
+SK-middleEast-2505-20180620,SkyNews,middleEast,الخارجية الأميركية تدين بشدة هجمات على موانئ نفطية ليبية,الخارجية الاميركية تدين بشدة هجمات على موانئ نفطية ليبية,economy,False,0.3551
+SK-middleEast-2529-20180621,SkyNews,middleEast,ما هي أهمية الهلال النفطي في ليبيا؟,ما هي اهمية الهلال النفطي في ليبيا,economy,False,0.7643
+SK-middleEast-2530-20180621,SkyNews,middleEast,رئيس وزراء الجزائر يدعو بوتفليقة للترشح لولاية جديدة,رئيس وزراء الجزائر يدعو بوتفليقة للترشح لولاية جديدة,internationalNews,False,0.652
+SK-middleEast-2551-20180623,SkyNews,middleEast,ميليشيات الحوثي تسرق معدات شركة صينية من ميناء الحديدة,ميليشيات الحوثي تسرق معدات شركة صينية من ميناء الحديدة,internationalNews,False,0.5195
+SK-middleEast-2696-20180702,SkyNews,middleEast,"أستراليا ""تتراجع"" بشأن مساعدات السلطة الفلسطينية",استراليا تتراجع بشان مساعدات السلطة الفلسطينية,internationalNews,False,0.5833
+SK-middleEast-2717-20180702,SkyNews,middleEast,واشنطن تسعى لخفض صادرات النفط الإيراني إلى الصفر,واشنطن تسعى لخفض صادرات النفط الايراني الى الصفر,economy,False,0.9408
+SK-middleEast-2740-20180704,SkyNews,middleEast,تقرير يحذر من السياسة المائية في الشرق الأوسط وشمال أفريقيا,تقرير يحذر من السياسة المائية في الشرق الاوسط وشمال افريقيا,internationalNews,False,0.4097
+SK-middleEast-281-20180314,SkyNews,middleEast,الشرعية تحرر سلسلة جبال رياعين والأدمغ في صنعاء,الشرعية تحرر سلسلة جبال رياعين والادمغ في صنعاء,internationalNews,False,0.6979
+SK-middleEast-2844-20180711,SkyNews,middleEast,"قلق في ""الناتو"" من أنشطة إيران المزعزعة للاستقرار",قلق في الناتو من انشطة ايران المزعزعة للاستقرار,internationalNews,False,0.6884
+SK-middleEast-2895-20180714,SkyNews,middleEast,"أردوغان يبلغ بوتن مخاوفه من ""انهيار أستانة""",اردوغان يبلغ بوتن مخاوفه من انهيار استانة,internationalNews,False,0.9472
+SK-middleEast-2923-20180716,SkyNews,middleEast,"صحيفة أميركية تكشف تفاصيل عملية الـ""موساد"" في قلب طهران",صحيفة اميركية تكشف تفاصيل عملية موساد في قلب طهران,internationalNews,False,0.6145
+SK-middleEast-2924-20180716,SkyNews,middleEast,"مصر تعقب على قرار ""الجنسية والوديعة""",مصر تعقب على قرار الجنسية والوديعة,economy,False,0.5531
+SK-middleEast-2930-20180716,SkyNews,middleEast,الجيش اليمني يفتح جبهة جديدة في صعدة,الجيش اليمني يفتح جبهة جديدة في صعدة,internationalNews,False,0.8433
+SK-middleEast-2979-20180719,SkyNews,middleEast,تركيا تقول إنها رفعت حال الطوارئ المفروضة منذ 2016,تركيا تقول انها رفعت حال الطوارئ المفروضة منذ 2016,internationalNews,False,0.6914
+SK-middleEast-3084-20180723,SkyNews,middleEast,انتهاء هجوم أربيل.. تفاصيل اقتحام دواعش مبنى الحكومة,انتهاء هجوم اربيل تفاصيل اقتحام دواعش مبنى الحكومة,internationalNews,False,0.7507
+SK-middleEast-3133-20180726,SkyNews,middleEast,إرهاب إيران في باب المندب يدق ناقوس الخطر,ارهاب ايران في باب المندب يدق ناقوس الخطر,internationalNews,False,0.4995
+SK-middleEast-3166-20180729,SkyNews,middleEast,بالفيديو.. التحالف يدمر مواقع صواريخ باليستية في صعدة,بالفيديو التحالف يدمر مواقع صواريخ باليستية في صعدة,internationalNews,False,0.6035
+SK-middleEast-3187-20180730,SkyNews,middleEast,الكويت تفحص الشهادات الدراسية لجميع موظفي الدولة,الكويت تفحص الشهادات الدراسية لجميع موظفي الدولة,internationalNews,False,0.3636
+SK-middleEast-3211-20180801,SkyNews,middleEast,"ترامب: أشعر بأن إيران ""ستتحدث معنا في وقت قريب جدا""",ترامب اشعر بان ايران ستتحدث معنا في وقت قريب جدا,internationalNews,False,0.9618
+SK-middleEast-3219-20180801,SkyNews,middleEast,العاهل المغربي يقيل وزير الاقتصاد والمالية,العاهل المغربي يقيل وزير الاقتصاد والمالية,economy,False,0.9258
+SK-middleEast-3270-20180807,SkyNews,middleEast,مصر.. مجلس الوزراء يوافق على قانون حماية البيانات الشخصية,مصر مجلس الوزراء يوافق على قانون حماية البيانات الشخصية,economy,False,0.702
+SK-middleEast-3286-20180808,SkyNews,middleEast,"روسيا تدعم ""الحقوق السيادية"" للسعودية",روسيا تدعم الحقوق السيادية للسعودية,economy,False,0.5884
+SK-middleEast-3313-20180810,SkyNews,middleEast,"الجالية الهندية تفضح ""معسكرات العمل"" البائسة في قطر",الجالية الهندية تفضح معسكرات العمل البائسة في قطر,internationalNews,False,0.608
+SK-middleEast-3321-20180810,SkyNews,middleEast,مقتل مسلحين في هجوم على دورية عسكرية موريتانية,مقتل مسلحين في هجوم على دورية عسكرية موريتانية,internationalNews,False,0.6393
+SK-middleEast-335-20180316,SkyNews,middleEast,لا ناجين بتحطم المروحية الأميركية في العراق,لا ناجين بتحطم المروحية الاميركية في العراق,internationalNews,False,0.4794
+SK-middleEast-3392-20180813,SkyNews,middleEast,أمطار السودان.. تقرير يكشف عدد ضحايا الفيضانات وحجم الدمار,امطار السودان تقرير يكشف عدد ضحايا الفيضانات وحجم الدمار,internationalNews,False,0.4853
+SK-middleEast-3404-20180814,SkyNews,middleEast,كيف تحول الحجاب لأداة سياسية بيد الجماعات المتشددة؟,كيف تحول الحجاب لاداة سياسية بيد الجماعات المتشددة,internationalNews,False,0.405
+SK-middleEast-3423-20180816,SkyNews,middleEast,الضحية والجلاد.. قصة إيزيدية قابلت خاطفها الداعشي بألمانيا,الضحية والجلاد قصة ايزيدية قابلت خاطفها الداعشي بالمانيا,internationalNews,False,0.5096
+SK-middleEast-3466-20180819,SkyNews,middleEast,"إنفوغرافيك.. مناسك الحج من الإحرام حتى ""الوداع""",انفوغرافيك مناسك الحج من الاحرام حتى الوداع,technology,False,0.5404
+SK-middleEast-3488-20180903,SkyNews,middleEast,زيارة دوتيرتي إلى تل أبيب تثير الجدل في إسرائيل,زيارة دوتيرتي الى تل ابيب تثير الجدل في اسرائيل,internationalNews,False,0.5411
+SK-middleEast-3520-20180907,SkyNews,middleEast,مصر تعلن تدشين أول سفينة حربية محلية الصنع,مصر تعلن تدشين اول سفينة حربية محلية الصنع,economy,False,0.5803
+SK-middleEast-3529-20180907,SkyNews,middleEast,ترامب يقر بتعسر الوصول لاتفاق سلام بين إسرائيل والفلسطينيين,ترامب يقر بتعسر الوصول لاتفاق سلام بين اسرائيل والفلسطينيين,internationalNews,False,0.6043
+SK-middleEast-3535-20180906,SkyNews,middleEast,"فرنسا تحتجز عشرات الجزائريين بسبب ""الكوليرا""",فرنسا تحتجز عشرات الجزائريين بسبب الكوليرا,internationalNews,False,0.6655
+SK-middleEast-3572-20180908,SkyNews,middleEast,انتهاء محادثات جنيف.. الحوثيون يتغيبون وغريفيث يقر بالإخفاق,انتهاء محادثات جنيف الحوثيون يتغيبون وغريفيث يقر بالاخفاق,internationalNews,False,0.6435
+SK-middleEast-3582-20180908,SkyNews,middleEast,ألوية العمالقة تحقق مكاسب كبيرة بمديرية الدريهمي,الوية العمالقة تحقق مكاسب كبيرة بمديرية الدريهمي,economy,False,0.4597
+SK-middleEast-3642-20180911,SkyNews,middleEast,"روسيا ترمي ""كرة إدلب"" بمرمى تركيا.. وأميركا تحدد الخط الأحمر",روسيا ترمي كرة ادلب بمرمى تركيا واميركا تحدد الخط الاحمر,internationalNews,False,0.6146
+SK-middleEast-3647-20180911,SkyNews,middleEast,"النظام الإيراني يهدد باغتيال المعارضين ""في الخارج""",النظام الايراني يهدد باغتيال المعارضين في الخارج,internationalNews,False,0.6457
+SK-middleEast-3652-20180912,SkyNews,middleEast,"سجن كويتية حرضت على ""قلب نظام الحكم""",سجن كويتية حرضت على قلب نظام الحكم,internationalNews,False,0.5005
+SK-middleEast-3664-20180912,SkyNews,middleEast,ليبيا.. عقوبات أميركية ودولية تستهدف إبراهيم الجضران,ليبيا عقوبات اميركية ودولية تستهدف ابراهيم الجضران,internationalNews,False,0.5828
+SK-middleEast-371-20180319,SkyNews,middleEast,"إسرائيل تعتقل فرنسيا ""يهرّب"" السلاح من غزة إلى الضفة",اسرائيل تعتقل فرنسيا يهرب السلاح من غزة الى الضفة,internationalNews,False,0.663
+SK-middleEast-3762-20181007,SkyNews,middleEast,"ميليشيات عراقية تبني ""إمبراطورية اقتصادية"" من الخمور",ميليشيات عراقية تبني امبراطورية اقتصادية من الخمور,economy,False,0.4353
+SK-middleEast-3801-20181009,SkyNews,middleEast,مقتل قياديين في ميليشيات الحوثي بصعدة,مقتل قياديين في ميليشيات الحوثي بصعدة,internationalNews,False,0.8206
+SK-middleEast-3873-20181014,SkyNews,middleEast,"مقبرة ""البانوراما"" الجماعية في الرقة تكشف عن جثث جديدة",مقبرة البانوراما الجماعية في الرقة تكشف عن جثث جديدة,technology,False,0.5781
+SK-middleEast-388-20180318,SkyNews,middleEast,"الفيدرالية العربية تستنكر ""جريمة الطالبة المصرية"" ببريطانيا",الفيدرالية العربية تستنكر جريمة الطالبة المصرية ببريطانيا,internationalNews,False,0.4134
+SK-middleEast-3930-20181017,SkyNews,middleEast,تحطم مقاتلة تونسية فوق البحر  المتوسط,تحطم مقاتلة تونسية فوق البحر المتوسط,internationalNews,False,0.8215
+SK-middleEast-445-20180321,SkyNews,middleEast,"اغتصاب وقتل.. ""أهوال أبو غريب"" يرويها أشهر ضحاياه",اغتصاب وقتل اهوال ابو غريب يرويها اشهر ضحاياه,internationalNews,False,0.6068
+SK-middleEast-543-20180325,SkyNews,middleEast,بورسعيد ... المدينة الباسلة تغني للمستقبل,بورسعيد المدينة الباسلة تغني للمستقبل,culture,False,0.2871
+SK-middleEast-545-20180325,SkyNews,middleEast,"اعتقال طلاب بجامعة اسطنبول وصفهم أردوغان بـ""الإرهابيين""",اعتقال طلاب بجامعة اسطنبول وصفهم اردوغان الارهابيين,internationalNews,False,0.8748
+SK-middleEast-568-20180326,SkyNews,middleEast,"بالصور.. ""القنابل الصخرية"" تثبت تورط إيران في اليمن",بالصور القنابل الصخرية تثبت تورط ايران في اليمن,internationalNews,False,0.4776
+SK-middleEast-58-20180225,SkyNews,middleEast,"الحوثيون يدفعون بـ""سجناء الحديدة"" إلى جبهات القتال",الحوثيون يدفعون سجناء الحديدة الى جبهات القتال,internationalNews,False,0.7659
+SK-middleEast-625-20180328,SkyNews,middleEast,مكافأة مالية لكل طالب سعودي خارج البلاد,مكافاة مالية لكل طالب سعودي خارج البلاد,economy,False,0.3322
+SK-middleEast-641-20180329,SkyNews,middleEast,فرنسا: الحوثيون يحصلون على أسلحة من إيران,فرنسا الحوثيون يحصلون على اسلحة من ايران,internationalNews,False,0.8955
+SK-middleEast-650-20180329,SkyNews,middleEast,المياه تغلي تحت كرسي خامنئي.. أزمة جديدة تهدد نظام إيران,المياه تغلي تحت كرسي خامنئي ازمة جديدة تهدد نظام ايران,internationalNews,False,0.6999
+SK-middleEast-66-20180224,SkyNews,middleEast,تحرك في الكونعرس الأميركي لمواجهة وسيلة إعلامية قطرية,تحرك في الكونعرس الاميركي لمواجهة وسيلة اعلامية قطرية,internationalNews,False,0.632
+SK-middleEast-667-20180330,SkyNews,middleEast,إسبانيا.. اعتقال تاجري آثار ليبية على صلة بداعش,اسبانيا اعتقال تاجري اثار ليبية على صلة بداعش,internationalNews,False,0.8772
+SK-middleEast-674-20180330,SkyNews,middleEast,واشنطن: ملتزمون بدعم شركائنا في الدفاع عن أنفسهم,واشنطن ملتزمون بدعم شركائنا في الدفاع عن انفسهم,economy,False,0.4899
+SK-middleEast-708-20180401,SkyNews,middleEast,عشرات المستوطنين يقتحمون باحات المسجد الأقصى,عشرات المستوطنين يقتحمون باحات المسجد الاقصى,internationalNews,False,0.6375
+SK-middleEast-72-20180226,SkyNews,middleEast,"الأمم المتحدة: حان أوان إنهاء هذا ""الجحيم الأرضي""",الامم المتحدة حان اوان انهاء هذا الجحيم الارضي,internationalNews,False,0.7889
+SK-middleEast-726-20180402,SkyNews,middleEast,الحوثيون يختطفون ضابطا متقاعدا انتقد زعيمهم بجرأة,الحوثيون يختطفون ضابطا متقاعدا انتقد زعيمهم بجراة,internationalNews,False,0.6611
+SK-middleEast-742-20180402,SkyNews,middleEast,تركيا والإخوان.. تحالف إحياء السلطان,تركيا والاخوان تحالف احياء السلطان,internationalNews,False,0.5691
+SK-middleEast-763-20180403,SkyNews,middleEast,مليار دولار من السعودية والإمارات لدعم اليمن,مليار دولار من السعودية والامارات لدعم اليمن,economy,False,0.7264
+SK-middleEast-784-20180404,SkyNews,middleEast,إنفوغرافيك.. التهديد الإيراني للملاحة في البحر الأحمر,انفوغرافيك التهديد الايراني للملاحة في البحر الاحمر,economy,False,0.4201
+SK-middleEast-836-20180407,SkyNews,middleEast,"اليمن.. انهيارات ""متسارعة"" للحوثين إثر ضربات ""قاصمة"" للتحالف",اليمن انهيارات متسارعة للحوثين اثر ضربات قاصمة للتحالف,internationalNews,False,0.6523
+SK-middleEast-856-20180408,SkyNews,middleEast,"القبض على 30 ""إخوانيا"" خططوا لاستهداف احتفالات عيد القيامة",القبض على 30 اخوانيا خططوا لاستهداف احتفالات عيد القيامة,internationalNews,False,0.5315
+SK-middleEast-919-20180411,SkyNews,middleEast,"ماركس وشكسبير وغاندي في ""معركة"" مجلس الأمن بشأن سوريا",ماركس وشكسبير وغاندي في معركة مجلس الامن بشان سوريا,internationalNews,False,0.5382
+SK-middleEast-940-20180411,SkyNews,middleEast,صور ترصد تحركا أميركيا قبالة سوريا.. ونذر بمواجهة مع روسيا,صور ترصد تحركا اميركيا قبالة سوريا ونذر بمواجهة مع روسيا,internationalNews,False,0.7761
+SK-middleEast-942-20180411,SkyNews,middleEast,روسيا لترامب: الصواريخ الذكية ينبغي توجيهها للإرهابيين,روسيا لترامب الصواريخ الذكية ينبغي توجيهها للارهابيين,internationalNews,False,0.7756
+SK-middleEast-960-20180412,SkyNews,middleEast,أميركا.. اتهام بلغاري بتصدير قطع غيار محظورة لسوريا,اميركا اتهام بلغاري بتصدير قطع غيار محظورة لسوريا,internationalNews,False,0.5039
+SK-middleEast-98-20180227,SkyNews,middleEast,الصحة العالمية تحذر من تفاقم وباء الكوليرا في اليمن,الصحة العالمية تحذر من تفاقم وباء الكوليرا في اليمن,technology,False,0.925
+SK-middleEast-997-20180413,SkyNews,middleEast,قنبلة في ملعب تقتل 5 مشجعين,قنبلة في ملعب تقتل 5 مشجعين,sport,False,0.7514
+SK-sport-1224-20180518,SkyNews,sport,"بوفون يفتح صفحة جديدة.. و""عروض مثيرة"" تلاحقه",بوفون يفتح صفحة جديدة و عروض مثيرة تلاحقه,internationalNews,False,0.4979
+SK-sport-1317-20180525,SkyNews,sport,ماكرون سيحضر نهائيات المونديال في حالة واحدة,ماكرون سيحضر نهائيات المونديال في حالة واحدة,internationalNews,False,0.4991
+SK-sport-143-20180226,SkyNews,sport,"الدوري الأوروبي.. إجراء تأديبي بسبب ""صيحات القرود""",الدوري الاوروبي اجراء تاديبي بسبب صيحات القرود,middleEast,False,0.392
+SK-sport-149-20180228,SkyNews,sport,"نفاد تذاكر ""ودية"" السعودية والعراق",نفاد تذاكر ودية السعودية والعراق,economy,False,0.5573
+SK-sport-1709-20180617,SkyNews,sport,"ألمانيا تبدأ حملة الدفاع عن اللقب بـ""لطمة مكسيكية""",المانيا تبدا حملة الدفاع عن اللقب لطمة مكسيكية,internationalNews,False,0.6145
+SK-sport-172-20180228,SkyNews,sport,هل تمهد ودية السعودية التاريخية لقرار يفرح الجمهور العراقي؟,هل تمهد ودية السعودية التاريخية لقرار يفرح الجمهور العراقي,middleEast,False,0.3803
+SK-sport-1840-20180625,SkyNews,sport,"تحركات اليابان أربكت ""ماكينات السنغال""",تحركات اليابان اربكت ماكينات السنغال,internationalNews,False,0.4028
+SK-sport-1855-20180624,SkyNews,sport,كروس يتحدث كيف عاند الجميع واتخذ القرار,كروس يتحدث كيف عاند الجميع واتخذ القرار,technology,False,0.4472
+SK-sport-2027-20180704,SkyNews,sport,كومباني يقرّ من هو الفريق الأقوى,كومباني يقر من هو الفريق الاقوى,internationalNews,False,0.7067
+SK-sport-2175-20180713,SkyNews,sport,بعد ملايين المشاهدات.. مفاجأة في فيديو فريق الإطفاء الكرواتي,بعد ملايين المشاهدات مفاجاة في فيديو فريق الاطفاء الكرواتي,technology,False,0.6295
+SK-sport-2221-20180716,SkyNews,sport,كوبر يلخص 3 سنوات في 3 صفحات.. ويثير عاصفة جدل في مصر,كوبر يلخص 3 سنوات في 3 صفحات ويثير عاصفة جدل في مصر,economy,False,0.4406
+SK-sport-2235-20180717,SkyNews,sport,"بالصور.. احتفال ""نحن الأبطال"" في فرنسا",بالصور احتفال نحن الابطال في فرنسا,internationalNews,False,0.701
+SK-sport-2561-20180818,SkyNews,sport,"خليفة ماجر يتعهد بإنهاء ""الفشل الجماعي"" لمحاربي الصحراء",خليفة ماجر يتعهد بانهاء الفشل الجماعي لمحاربي الصحراء,internationalNews,False,0.686
+SK-sport-2647-20180908,SkyNews,sport,"الأزوري.. بداية ""حزينة"" في أسفار العهد الجديد",الازوري بداية حزينة في اسفار العهد الجديد,middleEast,False,0.6305
+SK-sport-2693-20180911,SkyNews,sport,"بعد أزمة ""هتافات صدام حسين"".. الجزائر ترد على العراق",بعد ازمة هتافات صدام حسين الجزائر ترد على العراق,middleEast,False,0.9457
+SK-sport-389-20180322,SkyNews,sport,"جو هارت يبحث مكانه ضمن تشكيلة ""الأسود الثلاثة""",جو هارت يبحث مكانه ضمن تشكيلة الاسود الثلاثة,internationalNews,False,0.4854
+SK-sport-405-20180323,SkyNews,sport,"نسور قرطاج تتخطى إيران بهدف ""صديق""",نسور قرطاج تتخطى ايران بهدف صديق,middleEast,False,0.3404
+SK-sport-481-20180329,SkyNews,sport,"معاقبة رئيس النادي ""البلطجي المسلح"" في اليونان",معاقبة رئيس النادي البلطجي المسلح في اليونان,internationalNews,False,0.8278
+SK-sport-627-20180408,SkyNews,sport,"بالفيديو.. مصري ينطلق إلى روسيا على دراجته لتشجيع ""الفراعنة""",بالفيديو مصري ينطلق الى روسيا على دراجته لتشجيع الفراعنة,culture,False,0.5924
+SK-sport-82-20180223,SkyNews,sport,"صحيفة: صفقة تبادلية ""ضخمة جدا"" بين الريال وتوتنهام",صحيفة صفقة تبادلية ضخمة جدا بين الريال وتوتنهام,economy,False,0.5633
+SK-technology-1087-20180711,SkyNews,technology,"بقايا ""العملاق الأول"" تظهر في الأرجنتين",بقايا العملاق الاول تظهر في الارجنتين,sport,False,0.791
+SK-technology-1142-20180719,SkyNews,technology,ترامب يهاجم الاتحاد الأوروبي دفاعا عن غوغل,ترامب يهاجم الاتحاد الاوروبي دفاعا عن غوغل,internationalNews,False,0.7562
+SK-technology-1144-20180720,SkyNews,technology,مخلوقات ما قبل التاريخ في كهف بالقرم,مخلوقات ما قبل التاريخ في كهف بالقرم,internationalNews,False,0.7183
+SK-technology-1150-20180720,SkyNews,technology,"حتى ""الحيوانات المهددة"" لم تسلم من تدخلات ترامب",حتى الحيوانات المهددة لم تسلم من تدخلات ترامب,internationalNews,False,0.6251
+SK-technology-1171-20180722,SkyNews,technology,ما هي أسباب أكبر موجة حر شهدها العالم حاليا؟,ما هي اسباب اكبر موجة حر شهدها العالم حاليا,economy,False,0.5936
+SK-technology-1277-20180806,SkyNews,technology,انحسار الموجة الحارة الأوروبية عن مركزها والحرائق مستمرة,انحسار الموجة الحارة الاوروبية عن مركزها والحرائق مستمرة,internationalNews,False,0.7537
+SK-technology-1326-20180813,SkyNews,technology,السرطان يفتك بآلاف الأميركيين.. والسبب هجمات 11 سبتمبر,السرطان يفتك بالاف الاميركيين والسبب هجمات 11 سبتمبر,internationalNews,False,0.6981
+SK-technology-1386-20180901,SkyNews,technology,"مصر تستعد لبناء قمر صناعي جديد ""مهم"" أمنيا",مصر تستعد لبناء قمر صناعي جديد مهم امنيا,economy,False,0.7302
+SK-technology-1414-20180906,SkyNews,technology,"سحب مبالغ من حسابات الآلاف بسبب ""خلل""",سحب مبالغ من حسابات الالاف بسبب خلل,internationalNews,False,0.3792
+SK-technology-1439-20180909,SkyNews,technology,"""كريم"" ينافس ""ترحال"" في السودان",كريم ينافس ترحال في السودان,middleEast,False,0.4272
+SK-technology-1441-20180910,SkyNews,technology,"""إعصاران نادران"" في وقت واحد يثيران قلقا علميا",اعصاران نادران في وقت واحد يثيران قلقا علميا,internationalNews,False,0.7158
+SK-technology-1444-20180910,SkyNews,technology,بعد أعوام من مقتل ابنهما.. ثريان يرزقان بحفيد بعملية غريبة,بعد اعوام من مقتل ابنهما ثريان يرزقان بحفيد بعملية غريبة,internationalNews,False,0.7182
+SK-technology-1500-20180929,SkyNews,technology,"خبر رائع لعشاق مكدونالدز.. تغيير ""هائل"" بأهم منتجات",خبر رائع لعشاق مكدونالدز تغيير هائل باهم منتجات,economy,False,0.5091
+SK-technology-1506-20180928,SkyNews,technology,آلات تستبدل النفايات بالمال في تايوان,الات تستبدل النفايات بالمال في تايوان,internationalNews,False,0.2959
+SK-technology-152-20180313,SkyNews,technology,عاصفة شمسية قوية تضرب الأرض,عاصفة شمسية قوية تضرب الارض,internationalNews,False,0.5132
+SK-technology-1543-20181004,SkyNews,technology,العمل جلوسا أم وقوفا؟ الطب يحدد الطريقة الأقل ضررا,العمل جلوسا ام وقوفا الطب يحدد الطريقة الاقل ضررا,economy,False,0.3202
+SK-technology-1556-20181006,SkyNews,technology,"الدبّور الياباني ""السفّاح"" يفتك بـ 12 مليون ""ضحية"" في تركيا",الدبور الياباني السفاح يفتك 12 مليون ضحية في تركيا,internationalNews,False,0.8865
+SK-technology-159-20180314,SkyNews,technology,حقائق مثيرة عن العالم البريطاني الأشهر ستفين هوبيكنغ,حقائق مثيرة عن العالم البريطاني الاشهر ستفين هوبيكنغ,internationalNews,False,0.5533
+SK-technology-1657-20181015,SkyNews,technology,"نبات ستيفيا.. ""حل ثوري"" لنقص موارد مصر المائية",نبات ستيفيا حل ثوري لنقص موارد مصر المائية,economy,False,0.4723
+SK-technology-1661-20181016,SkyNews,technology,"تحذير.. مئات المكملات الغذائية بها ""مواد محظورة""",تحذير مئات المكملات الغذائية بها مواد محظورة,economy,False,0.5031
+SK-technology-202-20180320,SkyNews,technology,"نهاية ""مأساوية"" لآخر ذكور وحيد القرن الأبيض",نهاية ماساوية لاخر ذكور وحيد القرن الابيض,internationalNews,False,0.7306
+SK-technology-235-20180323,SkyNews,technology,"سكولز.. نجم غريب شاهده ""الإنسان الأول""",سكولز نجم غريب شاهده الانسان الاول,sport,False,0.7221
+SK-technology-241-20180325,SkyNews,technology,بكين.. ثالث تحذير في 3 أشهر,بكين ثالث تحذير في 3 اشهر,economy,False,0.6916
+SK-technology-27-20180219,SkyNews,technology,كيف تمنع استغلال حاسوبك في تعدين العملات الرقمية؟,كيف تمنع استغلال حاسوبك في تعدين العملات الرقمية,economy,False,0.9565
+SK-technology-289-20180330,SkyNews,technology,صدع يهدد بشطر أفريقيا إلى قسمين,صدع يهدد بشطر افريقيا الى قسمين,internationalNews,False,0.5204
+SK-technology-396-20180412,SkyNews,technology,الناموسيات..  سلاح جديد لمواجهة الملاريا,الناموسيات سلاح جديد لمواجهة الملاريا,internationalNews,False,0.5142
+SK-technology-420-20180415,SkyNews,technology,حذار.. حدة الطبع في الطفولة مرتبطة بالأفكار الانتحارية,حذار حدة الطبع في الطفولة مرتبطة بالافكار الانتحارية,internationalNews,False,0.493
+SK-technology-506-20180425,SkyNews,technology,أسرار تاريخية تكشفها رفاة حصان مصري في السودان,اسرار تاريخية تكشفها رفاة حصان مصري في السودان,middleEast,False,0.527
+SK-technology-538-20180430,SkyNews,technology,أطعمة تجعلك تتذكر أحلامك,اطعمة تجعلك تتذكر احلامك,culture,False,0.5173
+SK-technology-557-20180502,SkyNews,technology,"البعوض والبراغيث ""تتوحش"" في الولايات المتحدة",البعوض والبراغيث تتوحش في الولايات المتحدة,internationalNews,False,0.5607
+SK-technology-56-20180222,SkyNews,technology,"سيارات الديزل علي طريق ""الحظر"" في ألمانيا",سيارات الديزل علي طريق الحظر في المانيا,economy,False,0.7623
+SK-technology-581-20180505,SkyNews,technology,تفاصيل صادمة عن التلوث.. يقتل 7 ملايين شخص سنويا,تفاصيل صادمة عن التلوث يقتل 7 ملايين شخص سنويا,internationalNews,False,0.417
+SK-technology-649-20180511,SkyNews,technology,"""ميرابي"" يثور بإندونيسيا.. ورماده بارتفاع 5.5 كيلومتر",ميرابي يثور باندونيسيا ورماده بارتفاع 5.5 كيلومتر,internationalNews,False,0.7181
+SK-technology-763-20180525,SkyNews,technology,"تأثير ""ماكونو"" يبدأ في السعودية.. والإمارات خارج مساره",تاثير ماكونو يبدا في السعودية والامارات خارج مساره,middleEast,False,0.8948
+SK-technology-769-20180526,SkyNews,technology,عطل في تويتر بالتزامن مع نهائي أبطال أوروبا,عطل في تويتر بالتزامن مع نهائي ابطال اوروبا,sport,False,0.684
+SK-technology-775-20180527,SkyNews,technology,ارتفاع حصيلة قتلى فيروس نيباه في الهند,ارتفاع حصيلة قتلى فيروس نيباه في الهند,internationalNews,False,0.8657
+SK-technology-782-20180529,SkyNews,technology,معضلة الشعور الدائم بالجوع.. كيف نقضي عليها؟,معضلة الشعور الدائم بالجوع كيف نقضي عليها,middleEast,False,0.3237
+SK-technology-808-20180601,SkyNews,technology,زيادة هائلة في عدد الغوريلات بوسط أفريقيا,زيادة هائلة في عدد الغوريلات بوسط افريقيا,internationalNews,False,0.4125
+SK-technology-83-20180226,SkyNews,technology,"سو 57 .. تاريخ ومواصفات ""أخطر"" المقاتلات الروسية",سو 57 تاريخ ومواصفات اخطر المقاتلات الروسية,internationalNews,False,0.4826
+SK-technology-845-20180606,SkyNews,technology,"""طريقة هندية"" لتحويل عوادم الديزل إلى حبر",طريقة هندية لتحويل عوادم الديزل الى حبر,economy,False,0.4354
+SK-technology-848-20180607,SkyNews,technology,كوريا الشمالية استخدمت تقنيات أميركية في هجماتها الإلكترونية,كوريا الشمالية استخدمت تقنيات اميركية في هجماتها الالكترونية,internationalNews,False,0.8214
+SK-technology-850-20180607,SkyNews,technology,إنجاب طفل من 3 أشخاص,انجاب طفل من 3 اشخاص,internationalNews,False,0.4964
+SK-technology-868-20180609,SkyNews,technology,"بريطانيا ""تتعقب"" آثار لحوم بوجبات نباتية",بريطانيا تتعقب اثار لحوم بوجبات نباتية,internationalNews,False,0.6155
+SK-technology-876-20180611,SkyNews,technology,"صادرات ""هواتف"" كوريا الجنوبية.. بأدنى مستوى",صادرات هواتف كوريا الجنوبية بادنى مستوى,economy,False,0.9187
+SK-technology-883-20180612,SkyNews,technology,"الإعصار ""باد"" يشتد ويهدد سواحل المكسيك",الاعصار باد يشتد ويهدد سواحل المكسيك,internationalNews,False,0.6103
+SK-technology-887-20180612,SkyNews,technology,"روسيا تطور سلاحا ""شعاعيا"" مدمرا",روسيا تطور سلاحا شعاعيا مدمرا,internationalNews,False,0.668
+SK-technology-898-20180613,SkyNews,technology,تقرير بريطاني: مواقع التواصل سهلت عمل الإرهابيين والمجرمين,تقرير بريطاني مواقع التواصل سهلت عمل الارهابيين والمجرمين,internationalNews,False,0.6984
+SK-technology-92-20180226,SkyNews,technology,افتتاح المؤتمر الدولي للهواتف الجوالة في برشلونة,افتتاح المؤتمر الدولي للهواتف الجوالة في برشلونة,sport,False,0.5493
+SK-technology-954-20180621,SkyNews,technology,بسبب الشيخوخة والصحة.. فرنسا هي بطلة العالم,بسبب الشيخوخة والصحة فرنسا هي بطلة العالم,sport,False,0.4018
+SK-technology-970-20180623,SkyNews,technology,بالصور.. اليابان تفصل الشعرة وتفكك المعادن بمرصد مذهل,بالصور اليابان تفصل الشعرة وتفكك المعادن بمرصد مذهل,internationalNews,False,0.3361
+SK-technology-987-20180627,SkyNews,technology,شاهد.. انفجار مذهل لنيزك في سماء روسيا,شاهد انفجار مذهل لنيزك في سماء روسيا,internationalNews,False,0.814
+SK-technology-993-20180626,SkyNews,technology,أدمغة الرجال والنساء.. ما الفارق؟,ادمغة الرجال والنساء ما الفارق,economy,False,0.3176

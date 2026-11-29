@@ -1,0 +1,4 @@
+method,accuracy,macro_f1,errors
+Method 1: TF-IDF + LogReg,0.8156,0.7949,801.0
+Method 2: AraBERTv02 (frozen) + LogReg,0.8515,0.8493,645.0
+difference (Method 2 - Method 1),0.0359,0.0545,-156.0
